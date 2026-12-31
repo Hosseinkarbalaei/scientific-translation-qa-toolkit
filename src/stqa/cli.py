@@ -103,6 +103,17 @@ def glossary_args(q):
     q.add_argument("--domain",action="append",help="Limit glossary domain; repeatable")
     q.add_argument("--no-glossary",action="store_true",help="Disable glossary advisory")
 
+def segment_cmd(args):
+    from .segments import segment_docx
+    source=Path(args.input);dest=Path(args.out)
+    if source.suffix.lower()!=".docx":raise ValueError("DOCX input required for segmentation.")
+    _ensure_distinct([dest],[source],args.force)
+    result=segment_docx(source)
+    _write(dest,_json(result),args.force)
+    print(f"Segments written: {dest.name} ({result['summary']['segment_count']} segments, "
+          f"{result['summary']['protected_count']} protected nodes).")
+    return 0
+
 def web_cmd(args):
     from .web import serve
     return serve(args.port)
@@ -123,6 +134,8 @@ def parser():
     q=g.add_parser("export");q.add_argument("--out",required=True);q.add_argument("--format",choices=["json","csv"],default="json");q.add_argument("--force",action="store_true");q.add_argument("--glossary-file");q.set_defaults(func=glossary_cmd)
     q=g.add_parser("validate");q.add_argument("--glossary-file");q.set_defaults(func=glossary_cmd)
     q=g.add_parser("check");q.add_argument("source");q.add_argument("target");q.add_argument("--out",required=True);q.add_argument("--domain",action="append");q.add_argument("--force",action="store_true");q.add_argument("--glossary-file");q.set_defaults(func=glossary_cmd)
+    q=s.add_parser("segment",help="Inventory DOCX paragraph/run segments and protected nodes, without translating")
+    q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--force",action="store_true");q.set_defaults(func=segment_cmd)
     q=s.add_parser("serve",help="Launch optional local-only QA workspace, not translation")
     q.add_argument("--port",type=int,default=8765);q.set_defaults(func=web_cmd)
     return p
