@@ -1,0 +1,2056 @@
+[
+  {
+    "id": "cs-voltage",
+    "domain": "circuits",
+    "term_en": "voltage",
+    "aliases_en": [
+      "electric potential difference"
+    ],
+    "preferred_fa": [
+      "اختلاف پتانسیل",
+      "ولتاژ"
+    ],
+    "alternatives_fa": [
+      "تنش الکتریکی"
+    ],
+    "definition_en": "Difference in electric potential between two specified points.",
+    "notes_fa": "در متن مدار ولتاژ رایج است؛ با تنش مکانیکی اشتباه نشود.",
+    "context_en": "voltage across a resistor"
+  },
+  {
+    "id": "cs-current",
+    "domain": "circuits",
+    "term_en": "current",
+    "aliases_en": [
+      "electric current"
+    ],
+    "preferred_fa": [
+      "جریان الکتریکی",
+      "جریان"
+    ],
+    "alternatives_fa": [
+      "شدت جریان"
+    ],
+    "definition_en": "Rate of charge transfer through a specified cross-section.",
+    "notes_fa": "در تحلیل مدار «جریان» کافی است؛ جهت قراردادی با حرکت الکترون الزاماً یکی نیست.",
+    "context_en": "branch current"
+  },
+  {
+    "id": "cs-resistance",
+    "domain": "circuits",
+    "term_en": "resistance",
+    "aliases_en": [
+      "electrical resistance"
+    ],
+    "preferred_fa": [
+      "مقاومت الکتریکی",
+      "مقاومت"
+    ],
+    "alternatives_fa": [
+      "مقاومت اهمی"
+    ],
+    "definition_en": "Ratio of voltage to current in an ohmic element, or a specified operating-point resistance.",
+    "notes_fa": "برای پارامتر ماده از مقاومت ویژه استفاده شود، نه مقاومت.",
+    "context_en": "resistor resistance"
+  },
+  {
+    "id": "cs-conductance",
+    "domain": "circuits",
+    "term_en": "conductance",
+    "aliases_en": [
+      "electrical conductance"
+    ],
+    "preferred_fa": [
+      "رسانایی الکتریکی",
+      "رسانایی"
+    ],
+    "alternatives_fa": [
+      "هدایت الکتریکی"
+    ],
+    "definition_en": "Reciprocal of resistance for an ohmic element.",
+    "notes_fa": "با رسانندگی ماده σ تمایز دارد؛ واحد زیمنس است.",
+    "context_en": "parallel conductance"
+  },
+  {
+    "id": "cs-capacitance",
+    "domain": "circuits",
+    "term_en": "capacitance",
+    "aliases_en": [
+      "electric capacitance"
+    ],
+    "preferred_fa": [
+      "ظرفیت خازنی",
+      "ظرفیت الکتریکی"
+    ],
+    "alternatives_fa": [
+      "کاپاسیتانس"
+    ],
+    "definition_en": "Ratio of stored charge to voltage in a linear capacitor.",
+    "notes_fa": "با خازن که نام قطعه است اشتباه نشود؛ در حالت غیرخطی تعریف تفاضلی ممکن است منظور باشد.",
+    "context_en": "junction capacitance"
+  },
+  {
+    "id": "cs-inductance",
+    "domain": "circuits",
+    "term_en": "inductance",
+    "aliases_en": [
+      "self-inductance"
+    ],
+    "preferred_fa": [
+      "اندوکتانس",
+      "خودالقایی"
+    ],
+    "alternatives_fa": [
+      "ضریب خودالقایی"
+    ],
+    "definition_en": "Flux linkage per unit current for a linear magnetic element.",
+    "notes_fa": "در متن سلف پارامتر اندوکتانس است؛ القای متقابل را جداگانه بیان کنید.",
+    "context_en": "coil inductance"
+  },
+  {
+    "id": "cs-impedance",
+    "domain": "circuits",
+    "term_en": "impedance",
+    "aliases_en": [
+      "complex impedance"
+    ],
+    "preferred_fa": [
+      "امپدانس"
+    ],
+    "alternatives_fa": [
+      "مقاومت ظاهری"
+    ],
+    "definition_en": "Complex ratio of voltage phasor to current phasor in sinusoidal steady state.",
+    "notes_fa": "امپدانس شامل مقاومت و راکتانس است؛ صرفاً مقاومت ترجمه نشود.",
+    "context_en": "input impedance"
+  },
+  {
+    "id": "cs-admittance",
+    "domain": "circuits",
+    "term_en": "admittance",
+    "aliases_en": [
+      "complex admittance"
+    ],
+    "preferred_fa": [
+      "ادمیتانس"
+    ],
+    "alternatives_fa": [
+      "پذیرندگی الکتریکی"
+    ],
+    "definition_en": "Reciprocal of complex impedance.",
+    "notes_fa": "در مدار AC مقدار مختلط است؛ با رسانایی بخش حقیقی آن یکی نیست.",
+    "context_en": "load admittance"
+  },
+  {
+    "id": "cs-reactance",
+    "domain": "circuits",
+    "term_en": "reactance",
+    "aliases_en": [
+      "electrical reactance"
+    ],
+    "preferred_fa": [
+      "راکتانس",
+      "مقاومت راکتیو"
+    ],
+    "alternatives_fa": [
+      "واکنش‌پذیری"
+    ],
+    "definition_en": "Imaginary component of impedance associated with reactive energy storage.",
+    "notes_fa": "در متن مدار از راکتانس استفاده شود تا با واکنش‌پذیری شیمیایی اشتباه نشود.",
+    "context_en": "capacitive reactance"
+  },
+  {
+    "id": "cs-susceptance",
+    "domain": "circuits",
+    "term_en": "susceptance",
+    "aliases_en": [],
+    "preferred_fa": [
+      "سوسپتانس",
+      "ادمیتانس راکتیو"
+    ],
+    "alternatives_fa": [
+      "پذیرندگی راکتیو"
+    ],
+    "definition_en": "Imaginary component of complex admittance.",
+    "notes_fa": "علامت آن به نوع عنصر و قرارداد فاز بستگی دارد.",
+    "context_en": "shunt susceptance"
+  },
+  {
+    "id": "cs-kirchhoff-s-current-law",
+    "domain": "circuits",
+    "term_en": "Kirchhoff's current law",
+    "aliases_en": [
+      "KCL",
+      "Kirchhoff current law"
+    ],
+    "preferred_fa": [
+      "قانون جریان کیرشهف"
+    ],
+    "alternatives_fa": [
+      "قانون اول کیرشهف"
+    ],
+    "definition_en": "Sum of currents entering a lumped-circuit node equals the sum leaving it.",
+    "notes_fa": "جهت جریان‌ها باید با قرارداد علامت سازگار باشد.",
+    "context_en": "apply KCL at the node"
+  },
+  {
+    "id": "cs-kirchhoff-s-voltage-law",
+    "domain": "circuits",
+    "term_en": "Kirchhoff's voltage law",
+    "aliases_en": [
+      "KVL",
+      "Kirchhoff voltage law"
+    ],
+    "preferred_fa": [
+      "قانون ولتاژ کیرشهف"
+    ],
+    "alternatives_fa": [
+      "قانون دوم کیرشهف"
+    ],
+    "definition_en": "Algebraic sum of voltages around a closed lumped-circuit loop is zero under usual circuit assumptions.",
+    "notes_fa": "در حلقه با شار زمانی متغیر، مدل و فرض‌ها اهمیت دارند.",
+    "context_en": "apply KVL around the loop"
+  },
+  {
+    "id": "cs-node",
+    "domain": "circuits",
+    "term_en": "node",
+    "aliases_en": [
+      "circuit node"
+    ],
+    "preferred_fa": [
+      "گره"
+    ],
+    "alternatives_fa": [
+      "نقطه اتصال"
+    ],
+    "definition_en": "Set of equipotential interconnections in a circuit model.",
+    "notes_fa": "گره در مدار با گره شبکه ارتباطی یا گره درخت داده یکی نیست.",
+    "context_en": "node voltage"
+  },
+  {
+    "id": "cs-branch",
+    "domain": "circuits",
+    "term_en": "branch",
+    "aliases_en": [
+      "circuit branch"
+    ],
+    "preferred_fa": [
+      "شاخه"
+    ],
+    "alternatives_fa": [
+      "مسیر شاخه"
+    ],
+    "definition_en": "Circuit connection between two nodes containing an element or defined grouping.",
+    "notes_fa": "در روش تحلیل شاخه با حلقه و مش تمایز دارد.",
+    "context_en": "branch equation"
+  },
+  {
+    "id": "cs-mesh",
+    "domain": "circuits",
+    "term_en": "mesh",
+    "aliases_en": [
+      "mesh loop"
+    ],
+    "preferred_fa": [
+      "مش",
+      "حلقه بدون حلقه داخلی"
+    ],
+    "alternatives_fa": [
+      "چشمه مدار"
+    ],
+    "definition_en": "A loop of a planar circuit that encloses no other loop.",
+    "notes_fa": "در تحلیل مش، شبکه توری یا شبکه گسسته‌سازی منظور نیست.",
+    "context_en": "mesh current analysis"
+  },
+  {
+    "id": "cs-thevenin-equivalent",
+    "domain": "circuits",
+    "term_en": "Thevenin equivalent",
+    "aliases_en": [
+      "Thévenin equivalent",
+      "Thevenin circuit"
+    ],
+    "preferred_fa": [
+      "معادل تونن"
+    ],
+    "alternatives_fa": [
+      "مدار معادل توِنین"
+    ],
+    "definition_en": "Linear two-terminal network represented by a voltage source in series with an impedance.",
+    "notes_fa": "با معادل نورتن که منبع جریان موازی دارد تمایز داده شود.",
+    "context_en": "Thevenin equivalent circuit"
+  },
+  {
+    "id": "cs-norton-equivalent",
+    "domain": "circuits",
+    "term_en": "Norton equivalent",
+    "aliases_en": [
+      "Norton circuit"
+    ],
+    "preferred_fa": [
+      "معادل نورتن"
+    ],
+    "alternatives_fa": [
+      "مدار معادل نورتن"
+    ],
+    "definition_en": "Linear two-terminal network represented by a current source in parallel with an impedance.",
+    "notes_fa": "شرایط خطی‌بودن و پایانه‌های انتخابی مهم‌اند.",
+    "context_en": "Norton equivalent current"
+  },
+  {
+    "id": "cs-superposition",
+    "domain": "circuits",
+    "term_en": "superposition",
+    "aliases_en": [
+      "superposition theorem"
+    ],
+    "preferred_fa": [
+      "اصل برهم‌نهی",
+      "قضیه برهم‌نهی"
+    ],
+    "alternatives_fa": [
+      "اصل جمع آثار"
+    ],
+    "definition_en": "Response of a linear system to summed inputs equals the sum of individual responses.",
+    "notes_fa": "در مدار غیرخطی یا جمع مستقیم توان، کاربرد خودکار ندارد.",
+    "context_en": "superposition of source responses"
+  },
+  {
+    "id": "cs-open-circuit",
+    "domain": "circuits",
+    "term_en": "open circuit",
+    "aliases_en": [
+      "open-circuit"
+    ],
+    "preferred_fa": [
+      "مدار باز"
+    ],
+    "alternatives_fa": [
+      "اتصال باز"
+    ],
+    "definition_en": "Model condition of a disconnected path with ideally zero current.",
+    "notes_fa": "ولتاژ مدار باز الزاماً صفر نیست.",
+    "context_en": "open-circuit voltage"
+  },
+  {
+    "id": "cs-short-circuit",
+    "domain": "circuits",
+    "term_en": "short circuit",
+    "aliases_en": [
+      "short-circuit"
+    ],
+    "preferred_fa": [
+      "اتصال کوتاه"
+    ],
+    "alternatives_fa": [
+      "مدار اتصال کوتاه"
+    ],
+    "definition_en": "Model connection with ideally zero voltage difference between terminals.",
+    "notes_fa": "جریان اتصال کوتاه الزاماً صفر یا بی‌نهایت نیست و به مدار بستگی دارد.",
+    "context_en": "short-circuit current"
+  },
+  {
+    "id": "cs-ground",
+    "domain": "circuits",
+    "term_en": "ground",
+    "aliases_en": [
+      "reference ground",
+      "circuit ground"
+    ],
+    "preferred_fa": [
+      "زمین",
+      "گره مرجع"
+    ],
+    "alternatives_fa": [
+      "ارت",
+      "زمین مدار"
+    ],
+    "definition_en": "Node chosen as a voltage reference in a circuit.",
+    "notes_fa": "گره زمین سیگنال الزاماً اتصال حفاظتی به زمین فیزیکی نیست.",
+    "context_en": "connect to signal ground"
+  },
+  {
+    "id": "cs-bias",
+    "domain": "circuits",
+    "term_en": "bias",
+    "aliases_en": [
+      "DC bias"
+    ],
+    "preferred_fa": [
+      "بایاس",
+      "پیش‌ولتاژ"
+    ],
+    "alternatives_fa": [
+      "قطبش"
+    ],
+    "definition_en": "Applied DC conditions that establish a device operating point.",
+    "notes_fa": "در مدار ترانزیستوری با بایاس آماری فرق دارد.",
+    "context_en": "transistor bias"
+  },
+  {
+    "id": "cs-quiescent-point",
+    "domain": "circuits",
+    "term_en": "quiescent point",
+    "aliases_en": [
+      "Q point",
+      "DC operating point"
+    ],
+    "preferred_fa": [
+      "نقطه کار سکون",
+      "نقطه کار DC"
+    ],
+    "alternatives_fa": [
+      "نقطه بایاس"
+    ],
+    "definition_en": "Steady operating condition before application of a varying signal.",
+    "notes_fa": "در تحلیل نقطه کار، سکون به نبود مؤلفه تحریک متغیر اشاره دارد.",
+    "context_en": "Q point of an amplifier"
+  },
+  {
+    "id": "cs-small-signal-analysis",
+    "domain": "circuits",
+    "term_en": "small-signal analysis",
+    "aliases_en": [
+      "incremental analysis"
+    ],
+    "preferred_fa": [
+      "تحلیل سیگنال کوچک"
+    ],
+    "alternatives_fa": [
+      "تحلیل افزایشی"
+    ],
+    "definition_en": "Linearized analysis of sufficiently small variations near an operating point.",
+    "notes_fa": "اعتبار آن به دامنه تغییر و خطی‌سازی موضعی وابسته است.",
+    "context_en": "small-signal transistor model"
+  },
+  {
+    "id": "cs-transconductance",
+    "domain": "circuits",
+    "term_en": "transconductance",
+    "aliases_en": [
+      "g_m",
+      "gm"
+    ],
+    "preferred_fa": [
+      "ترارسانایی",
+      "هدایت انتقالی"
+    ],
+    "alternatives_fa": [
+      "رسانایی متقابل"
+    ],
+    "definition_en": "Incremental change of output current per change in input voltage under specified conditions.",
+    "notes_fa": "برای ترانزیستور معمولاً مشتق جریان درین نسبت به ولتاژ گیت است؛ با رسانایی خروجی فرق دارد.",
+    "context_en": "MOSFET transconductance"
+  },
+  {
+    "id": "cs-gain",
+    "domain": "circuits",
+    "term_en": "gain",
+    "aliases_en": [
+      "amplification factor"
+    ],
+    "preferred_fa": [
+      "بهره"
+    ],
+    "alternatives_fa": [
+      "ضریب تقویت"
+    ],
+    "definition_en": "Ratio of specified output quantity to specified input quantity.",
+    "notes_fa": "نوع بهره ولتاژ، جریان یا توان و خطی یا دسی‌بل بودن را تعیین کنید.",
+    "context_en": "voltage gain"
+  },
+  {
+    "id": "cs-voltage-gain",
+    "domain": "circuits",
+    "term_en": "voltage gain",
+    "aliases_en": [
+      "A_v",
+      "voltage amplification"
+    ],
+    "preferred_fa": [
+      "بهره ولتاژ"
+    ],
+    "alternatives_fa": [
+      "ضریب تقویت ولتاژ"
+    ],
+    "definition_en": "Ratio of output voltage variation to input voltage variation.",
+    "notes_fa": "علامت یا فاز بهره می‌تواند وارونگی را نشان دهد.",
+    "context_en": "inverting voltage gain"
+  },
+  {
+    "id": "cs-common-source-amplifier",
+    "domain": "circuits",
+    "term_en": "common-source amplifier",
+    "aliases_en": [
+      "CS amplifier"
+    ],
+    "preferred_fa": [
+      "تقویت‌کننده سورس مشترک"
+    ],
+    "alternatives_fa": [
+      "تقویت‌کننده منبع مشترک"
+    ],
+    "definition_en": "FET amplifier with the source shared by input and output reference paths.",
+    "notes_fa": "در این کاربرد source به سورس ترانزیستور اشاره دارد، نه منبع تغذیه.",
+    "context_en": "common-source MOS stage"
+  },
+  {
+    "id": "cs-common-emitter-amplifier",
+    "domain": "circuits",
+    "term_en": "common-emitter amplifier",
+    "aliases_en": [
+      "CE amplifier"
+    ],
+    "preferred_fa": [
+      "تقویت‌کننده امیتر مشترک"
+    ],
+    "alternatives_fa": [
+      "تقویت‌کننده گسیلنده مشترک"
+    ],
+    "definition_en": "BJT amplifier with the emitter shared by input and output reference paths.",
+    "notes_fa": "برای BJT است و با سورس مشترک FET جایگزین نشود.",
+    "context_en": "common-emitter stage"
+  },
+  {
+    "id": "cs-source-follower",
+    "domain": "circuits",
+    "term_en": "source follower",
+    "aliases_en": [
+      "common-drain amplifier"
+    ],
+    "preferred_fa": [
+      "پیرو سورس",
+      "تقویت‌کننده درین مشترک"
+    ],
+    "alternatives_fa": [
+      "دنبال‌کننده سورس"
+    ],
+    "definition_en": "FET stage whose output at the source approximately follows the gate input.",
+    "notes_fa": "این مدار را بر اساس بهره نسبتاً نزدیک به یک بشناسید؛ پیرو ایده‌آل نیست.",
+    "context_en": "source follower buffer"
+  },
+  {
+    "id": "cs-emitter-follower",
+    "domain": "circuits",
+    "term_en": "emitter follower",
+    "aliases_en": [
+      "common-collector amplifier"
+    ],
+    "preferred_fa": [
+      "پیرو امیتر",
+      "تقویت‌کننده کلکتور مشترک"
+    ],
+    "alternatives_fa": [
+      "دنبال‌کننده امیتر"
+    ],
+    "definition_en": "BJT stage whose emitter output approximately follows its base input.",
+    "notes_fa": "پیرو امیتر ممکن است افت DC پیوند داشته باشد.",
+    "context_en": "emitter follower buffer"
+  },
+  {
+    "id": "cs-differential-pair",
+    "domain": "circuits",
+    "term_en": "differential pair",
+    "aliases_en": [
+      "long-tailed pair"
+    ],
+    "preferred_fa": [
+      "زوج تفاضلی"
+    ],
+    "alternatives_fa": [
+      "جفت دیفرانسیلی"
+    ],
+    "definition_en": "Two active devices arranged to respond primarily to differences between two inputs.",
+    "notes_fa": "زوج تفاضلی را با سیگنال تفاضلی که نام تحریک است اشتباه نگیرید.",
+    "context_en": "MOS differential pair"
+  },
+  {
+    "id": "cs-current-mirror",
+    "domain": "circuits",
+    "term_en": "current mirror",
+    "aliases_en": [],
+    "preferred_fa": [
+      "آینه جریان"
+    ],
+    "alternatives_fa": [
+      "مدار آینه‌ای جریان"
+    ],
+    "definition_en": "Circuit that reproduces or scales a reference current in another branch.",
+    "notes_fa": "نسبت آینه لزوماً یک نیست و به هندسه و مدار بستگی دارد.",
+    "context_en": "current mirror ratio"
+  },
+  {
+    "id": "cs-operational-amplifier",
+    "domain": "circuits",
+    "term_en": "operational amplifier",
+    "aliases_en": [
+      "op amp",
+      "op-amp"
+    ],
+    "preferred_fa": [
+      "تقویت‌کننده عملیاتی"
+    ],
+    "alternatives_fa": [
+      "آپ‌امپ"
+    ],
+    "definition_en": "High-gain differential amplifier designed for use in feedback configurations.",
+    "notes_fa": "در متن ایده‌آل و واقعی محدودیت‌هایی مانند تغذیه و بهره حلقه باز تفاوت دارند.",
+    "context_en": "ideal op amp"
+  },
+  {
+    "id": "cs-negative-feedback",
+    "domain": "circuits",
+    "term_en": "negative feedback",
+    "aliases_en": [],
+    "preferred_fa": [
+      "بازخورد منفی"
+    ],
+    "alternatives_fa": [
+      "پس‌خور منفی"
+    ],
+    "definition_en": "Feedback whose returned signal opposes a designated input or error variation.",
+    "notes_fa": "منفی‌بودن بازخورد به علامت و فاز حلقه بستگی دارد؛ پایداری را تضمین نمی‌کند.",
+    "context_en": "negative feedback amplifier"
+  },
+  {
+    "id": "cs-loop-gain",
+    "domain": "circuits",
+    "term_en": "loop gain",
+    "aliases_en": [],
+    "preferred_fa": [
+      "بهره حلقه"
+    ],
+    "alternatives_fa": [
+      "تقویت حلقه"
+    ],
+    "definition_en": "Gain accumulated by a perturbation around a feedback loop under a specified sign convention.",
+    "notes_fa": "با بهره حلقه‌بسته و بهره حلقه‌باز تقویت‌کننده تمایز دارد.",
+    "context_en": "feedback loop gain"
+  },
+  {
+    "id": "cs-slew-rate",
+    "domain": "circuits",
+    "term_en": "slew rate",
+    "aliases_en": [
+      "SR"
+    ],
+    "preferred_fa": [
+      "نرخ تغییر ولتاژ خروجی",
+      "نرخ شیب"
+    ],
+    "alternatives_fa": [
+      "سرعت تغییر خروجی"
+    ],
+    "definition_en": "Maximum rate at which an amplifier output voltage can change in specified conditions.",
+    "notes_fa": "یک محدودیت بزرگ‌سیگنال است و با پهنای باند کوچک‌سیگنال یکی نیست.",
+    "context_en": "op-amp slew rate"
+  },
+  {
+    "id": "cs-common-mode-rejection-ratio",
+    "domain": "circuits",
+    "term_en": "common-mode rejection ratio",
+    "aliases_en": [
+      "CMRR"
+    ],
+    "preferred_fa": [
+      "نسبت حذف حالت مشترک"
+    ],
+    "alternatives_fa": [
+      "نسبت رد مد مشترک"
+    ],
+    "definition_en": "Ratio of differential gain to common-mode gain in a differential amplifier.",
+    "notes_fa": "در دسی‌بل یا نسبت خطی بیان می‌شود؛ نوع بیان باید حفظ شود.",
+    "context_en": "CMRR specification"
+  },
+  {
+    "id": "cs-power-supply-rejection-ratio",
+    "domain": "circuits",
+    "term_en": "power supply rejection ratio",
+    "aliases_en": [
+      "PSRR"
+    ],
+    "preferred_fa": [
+      "نسبت حذف تغییرات تغذیه"
+    ],
+    "alternatives_fa": [
+      "نسبت رد منبع تغذیه"
+    ],
+    "definition_en": "Measure of sensitivity of a circuit response to power-supply variation, with definition depending on convention.",
+    "notes_fa": "گاهی ارجاع به ورودی و گاهی خروجی است؛ تعریف و جهت نسبت را مشخص کنید.",
+    "context_en": "PSRR of an amplifier"
+  },
+  {
+    "id": "cs-offset-voltage",
+    "domain": "circuits",
+    "term_en": "offset voltage",
+    "aliases_en": [
+      "input offset voltage"
+    ],
+    "preferred_fa": [
+      "ولتاژ آفست",
+      "ولتاژ جبران ورودی"
+    ],
+    "alternatives_fa": [
+      "ولتاژ انحراف"
+    ],
+    "definition_en": "Equivalent differential input voltage associated with an amplifier offset under specified conditions.",
+    "notes_fa": "آفست ورودی با تغییر DC خروجی و ولتاژ بایاس یکی نیست.",
+    "context_en": "input-referred offset"
+  },
+  {
+    "id": "cs-saturation",
+    "domain": "circuits",
+    "term_en": "saturation",
+    "aliases_en": [
+      "saturation region"
+    ],
+    "preferred_fa": [
+      "ناحیه اشباع",
+      "اشباع"
+    ],
+    "alternatives_fa": [
+      "حالت اشباع"
+    ],
+    "definition_en": "Device operating condition defined by the relevant device model and terminal voltages.",
+    "notes_fa": "اشباع MOSFET و BJT شرایط فیزیکی متفاوت دارند؛ دامنه دستگاه را حفظ کنید.",
+    "context_en": "MOSFET saturation region"
+  },
+  {
+    "id": "cs-cutoff",
+    "domain": "circuits",
+    "term_en": "cutoff",
+    "aliases_en": [
+      "cut-off region"
+    ],
+    "preferred_fa": [
+      "ناحیه قطع",
+      "قطع"
+    ],
+    "alternatives_fa": [
+      "حالت خاموش"
+    ],
+    "definition_en": "Operating region in which intended device conduction is suppressed.",
+    "notes_fa": "قطع ایده‌آل الزاماً به معنی نبود جریان نشتی واقعی نیست.",
+    "context_en": "transistor cutoff"
+  },
+  {
+    "id": "cs-triode-region",
+    "domain": "circuits",
+    "term_en": "triode region",
+    "aliases_en": [
+      "linear region",
+      "ohmic region"
+    ],
+    "preferred_fa": [
+      "ناحیه تریود",
+      "ناحیه خطی"
+    ],
+    "alternatives_fa": [
+      "ناحیه اهمی"
+    ],
+    "definition_en": "MOSFET operating region in which the channel behaves approximately as a controlled resistive path at small drain voltage.",
+    "notes_fa": "ناحیه خطی MOSFET با خطی‌بودن کامل جریان نسبت به همه ولتاژها یکی نیست.",
+    "context_en": "MOSFET linear region"
+  },
+  {
+    "id": "cs-logic-gate",
+    "domain": "circuits",
+    "term_en": "logic gate",
+    "aliases_en": [],
+    "preferred_fa": [
+      "گیت منطقی",
+      "دروازه منطقی"
+    ],
+    "alternatives_fa": [
+      "عنصر منطقی"
+    ],
+    "definition_en": "Circuit implementing a specified Boolean operation on logic inputs.",
+    "notes_fa": "گیت منطقی با پایانه گیت ترانزیستور متفاوت است.",
+    "context_en": "NAND logic gate"
+  },
+  {
+    "id": "cs-noise-margin",
+    "domain": "circuits",
+    "term_en": "noise margin",
+    "aliases_en": [
+      "logic noise margin"
+    ],
+    "preferred_fa": [
+      "حاشیه نویز"
+    ],
+    "alternatives_fa": [
+      "حاشیه ایمنی نویز"
+    ],
+    "definition_en": "Allowed logic-level perturbation derived from compatible input and output voltage limits.",
+    "notes_fa": "حاشیه بالا و پایین معمولاً جداگانه تعریف می‌شوند.",
+    "context_en": "high noise margin"
+  },
+  {
+    "id": "cs-propagation-delay",
+    "domain": "circuits",
+    "term_en": "propagation delay",
+    "aliases_en": [
+      "gate delay",
+      "t_pd"
+    ],
+    "preferred_fa": [
+      "تأخیر انتشار"
+    ],
+    "alternatives_fa": [
+      "تأخیر گیت"
+    ],
+    "definition_en": "Time between specified reference crossings at the input and output of a logic element.",
+    "notes_fa": "آستانه اندازه‌گیری و جهت گذار صعودی یا نزولی را حفظ کنید.",
+    "context_en": "inverter propagation delay"
+  },
+  {
+    "id": "cs-setup-time",
+    "domain": "circuits",
+    "term_en": "setup time",
+    "aliases_en": [],
+    "preferred_fa": [
+      "زمان برپایی",
+      "زمان آماده‌سازی"
+    ],
+    "alternatives_fa": [
+      "زمان ستاپ"
+    ],
+    "definition_en": "Minimum interval for stable input data before a clock sampling event under specified conditions.",
+    "notes_fa": "زمان برپایی قبل از لبه فعال است، نه بعد از آن.",
+    "context_en": "flip-flop setup time"
+  },
+  {
+    "id": "cs-hold-time",
+    "domain": "circuits",
+    "term_en": "hold time",
+    "aliases_en": [],
+    "preferred_fa": [
+      "زمان نگه‌داری"
+    ],
+    "alternatives_fa": [
+      "زمان هلد"
+    ],
+    "definition_en": "Required interval for stable input data after a clock sampling event.",
+    "notes_fa": "با زمان نگه‌داری داده در حافظه غیر فرار متفاوت است.",
+    "context_en": "flip-flop hold time"
+  },
+  {
+    "id": "cs-fan-out",
+    "domain": "circuits",
+    "term_en": "fan-out",
+    "aliases_en": [
+      "fanout"
+    ],
+    "preferred_fa": [
+      "فن‌اوت",
+      "تعداد بارهای خروجی مجاز"
+    ],
+    "alternatives_fa": [
+      "انشعاب خروجی"
+    ],
+    "definition_en": "Number or effective load of logic inputs driven by a specified output.",
+    "notes_fa": "در فناوری‌های مختلف معیار جریان یا ظرفیت خازنی ممکن است مهم باشد.",
+    "context_en": "gate fan-out"
+  },
+  {
+    "id": "cs-latch",
+    "domain": "circuits",
+    "term_en": "latch",
+    "aliases_en": [
+      "level-sensitive latch"
+    ],
+    "preferred_fa": [
+      "لچ",
+      "حافظه سطح‌حساس"
+    ],
+    "alternatives_fa": [
+      "قفل‌کن منطقی"
+    ],
+    "definition_en": "Bistable storage element whose update can depend on an active enable level.",
+    "notes_fa": "با latch-up در CMOS و فلیپ‌فلاپ لبه‌حساس تمایز دارد.",
+    "context_en": "D latch"
+  },
+  {
+    "id": "cs-flip-flop",
+    "domain": "circuits",
+    "term_en": "flip-flop",
+    "aliases_en": [
+      "edge-triggered flip-flop"
+    ],
+    "preferred_fa": [
+      "فلیپ‌فلاپ",
+      "عنصر حافظه لبه‌حساس"
+    ],
+    "alternatives_fa": [
+      "تغییرحالت‌دهنده"
+    ],
+    "definition_en": "Bistable digital storage element that typically updates at a designated clock edge.",
+    "notes_fa": "در ترجمه الکترونیک دیجیتال فلیپ‌فلاپ نام رایج قطعه است.",
+    "context_en": "D flip-flop"
+  },
+  {
+    "id": "cs-metastability",
+    "domain": "circuits",
+    "term_en": "metastability",
+    "aliases_en": [
+      "metastable state"
+    ],
+    "preferred_fa": [
+      "فراپایداری",
+      "حالت شبه‌پایدار"
+    ],
+    "alternatives_fa": [
+      "متاستبیلیتی"
+    ],
+    "definition_en": "Temporary state between stable logic states, often associated with timing violations in a bistable circuit.",
+    "notes_fa": "ممکن است زمان رفع آن نامعین باشد؛ با پایداری معمول مدار یکی نیست.",
+    "context_en": "metastability in a synchronizer"
+  },
+  {
+    "id": "cs-dynamic-power",
+    "domain": "circuits",
+    "term_en": "dynamic power",
+    "aliases_en": [],
+    "preferred_fa": [
+      "توان دینامیکی",
+      "توان کلیدزنی"
+    ],
+    "alternatives_fa": [
+      "توان پویا"
+    ],
+    "definition_en": "Power associated with signal transitions and related switching activity.",
+    "notes_fa": "توان کلیدزنی می‌تواند بخشی از توان دینامیکی باشد؛ قرارداد متن را حفظ کنید.",
+    "context_en": "CMOS switching power"
+  },
+  {
+    "id": "cs-static-power",
+    "domain": "circuits",
+    "term_en": "static power",
+    "aliases_en": [
+      "static power dissipation"
+    ],
+    "preferred_fa": [
+      "توان استاتیکی",
+      "توان حالت ایستا"
+    ],
+    "alternatives_fa": [
+      "توان سکون"
+    ],
+    "definition_en": "Average power under specified steady, non-switching operating conditions.",
+    "notes_fa": "در CMOS واقعی جریان نشتی می‌تواند توان ایستا ایجاد کند.",
+    "context_en": "static leakage power"
+  },
+  {
+    "id": "cs-signal",
+    "domain": "signals",
+    "term_en": "signal",
+    "aliases_en": [],
+    "preferred_fa": [
+      "سیگنال",
+      "علامت"
+    ],
+    "alternatives_fa": [
+      "نشانک"
+    ],
+    "definition_en": "Quantity varying with one or more independent variables and carrying information or representing a process.",
+    "notes_fa": "در متن مهندسی برق سیگنال رایج است؛ علامت ممکن است با sign اشتباه شود.",
+    "context_en": "continuous-time signal"
+  },
+  {
+    "id": "cs-continuous-time-signal",
+    "domain": "signals",
+    "term_en": "continuous-time signal",
+    "aliases_en": [
+      "CT signal"
+    ],
+    "preferred_fa": [
+      "سیگنال زمان‌پیوسته"
+    ],
+    "alternatives_fa": [
+      "سیگنال پیوسته‌زمان"
+    ],
+    "definition_en": "Signal defined over a continuous time variable.",
+    "notes_fa": "پیوستگی دامنه لزوماً شرط زمان‌پیوسته بودن نیست.",
+    "context_en": "continuous-time waveform"
+  },
+  {
+    "id": "cs-discrete-time-signal",
+    "domain": "signals",
+    "term_en": "discrete-time signal",
+    "aliases_en": [
+      "DT signal"
+    ],
+    "preferred_fa": [
+      "سیگنال زمان‌گسسته"
+    ],
+    "alternatives_fa": [
+      "سیگنال گسسته‌زمان"
+    ],
+    "definition_en": "Sequence defined at discrete time indices.",
+    "notes_fa": "گسسته بودن زمان الزاماً به معنای کوانتیزه بودن دامنه نیست.",
+    "context_en": "discrete-time sequence"
+  },
+  {
+    "id": "cs-impulse-response",
+    "domain": "signals",
+    "term_en": "impulse response",
+    "aliases_en": [],
+    "preferred_fa": [
+      "پاسخ ضربه"
+    ],
+    "alternatives_fa": [
+      "پاسخ ایمپالس"
+    ],
+    "definition_en": "Output of a system to its unit impulse input with specified zero initial conditions.",
+    "notes_fa": "ضربه در زمان پیوسته تابع دلتای دیراک و در زمان گسسته دنباله واحد است.",
+    "context_en": "LTI impulse response"
+  },
+  {
+    "id": "cs-step-response",
+    "domain": "signals",
+    "term_en": "step response",
+    "aliases_en": [],
+    "preferred_fa": [
+      "پاسخ پله"
+    ],
+    "alternatives_fa": [
+      "پاسخ پله‌ای"
+    ],
+    "definition_en": "Output of a system to a unit step input under stated initial conditions.",
+    "notes_fa": "با پاسخ ضربه فرق دارد؛ شرایط اولیه در تحلیل مهم است.",
+    "context_en": "unit-step response"
+  },
+  {
+    "id": "cs-convolution",
+    "domain": "signals",
+    "term_en": "convolution",
+    "aliases_en": [
+      "convolution integral",
+      "convolution sum"
+    ],
+    "preferred_fa": [
+      "هم‌پیچی",
+      "کانولوشن"
+    ],
+    "alternatives_fa": [
+      "پیچش"
+    ],
+    "definition_en": "Operation combining shifted products of two functions or sequences by integration or summation.",
+    "notes_fa": "در سیستم LTI خروجی حالت صفر از هم‌پیچی ورودی و پاسخ ضربه به دست می‌آید.",
+    "context_en": "linear convolution"
+  },
+  {
+    "id": "cs-correlation",
+    "domain": "signals",
+    "term_en": "correlation",
+    "aliases_en": [
+      "signal correlation"
+    ],
+    "preferred_fa": [
+      "همبستگی",
+      "همبستگی متقابل"
+    ],
+    "alternatives_fa": [
+      "کورولاسیون"
+    ],
+    "definition_en": "Measure of similarity between two signals as a function of relative shift.",
+    "notes_fa": "در سیگنال مختلط مزدوج‌گیری مهم است؛ با هم‌پیچی یکی نیست.",
+    "context_en": "cross-correlation of sequences"
+  },
+  {
+    "id": "cs-autocorrelation",
+    "domain": "signals",
+    "term_en": "autocorrelation",
+    "aliases_en": [
+      "auto-correlation"
+    ],
+    "preferred_fa": [
+      "خودهمبستگی"
+    ],
+    "alternatives_fa": [
+      "همبستگی خودی"
+    ],
+    "definition_en": "Correlation of a signal with shifted versions of itself under a specified definition.",
+    "notes_fa": "تعریف انرژی، توان یا امیدریاضی بسته به سیگنال متفاوت است.",
+    "context_en": "autocorrelation function"
+  },
+  {
+    "id": "cs-linearity",
+    "domain": "signals",
+    "term_en": "linearity",
+    "aliases_en": [
+      "linear system"
+    ],
+    "preferred_fa": [
+      "خطی‌بودن",
+      "سیستم خطی"
+    ],
+    "alternatives_fa": [
+      "خطی بودن"
+    ],
+    "definition_en": "Property of preserving scaled sums of inputs in a system mapping.",
+    "notes_fa": "خطی‌بودن با تغییرناپذیری زمانی دو ویژگی مستقل است.",
+    "context_en": "test of system linearity"
+  },
+  {
+    "id": "cs-time-invariance",
+    "domain": "signals",
+    "term_en": "time invariance",
+    "aliases_en": [
+      "time-invariant system"
+    ],
+    "preferred_fa": [
+      "تغییرناپذیری زمانی",
+      "ناوردایی زمانی"
+    ],
+    "alternatives_fa": [
+      "استقلال زمانی"
+    ],
+    "definition_en": "Property that shifting the input in time produces the correspondingly shifted output.",
+    "notes_fa": "پارامتر ثابت در زمان به‌تنهایی برای همه توصیف‌های سیستم کافی نیست.",
+    "context_en": "linear time-invariant system"
+  },
+  {
+    "id": "cs-causality",
+    "domain": "signals",
+    "term_en": "causality",
+    "aliases_en": [
+      "causal system"
+    ],
+    "preferred_fa": [
+      "علیت",
+      "سیستم علّی"
+    ],
+    "alternatives_fa": [
+      "سببیت"
+    ],
+    "definition_en": "Property that output at a time does not depend on future input values.",
+    "notes_fa": "علّی بودن به ناحیه همگرایی و فرض مدل نیز وابسته است.",
+    "context_en": "causal impulse response"
+  },
+  {
+    "id": "cs-bibo-stability",
+    "domain": "signals",
+    "term_en": "BIBO stability",
+    "aliases_en": [
+      "bounded-input bounded-output stability"
+    ],
+    "preferred_fa": [
+      "پایداری ورودی کراندار–خروجی کراندار"
+    ],
+    "alternatives_fa": [
+      "پایداری BIBO"
+    ],
+    "definition_en": "Property that every bounded input yields a bounded output.",
+    "notes_fa": "با پایداری داخلی یا مجانبی سیستم الزاماً معادل نیست.",
+    "context_en": "BIBO stable system"
+  },
+  {
+    "id": "cs-fourier-transform",
+    "domain": "signals",
+    "term_en": "Fourier transform",
+    "aliases_en": [
+      "FT"
+    ],
+    "preferred_fa": [
+      "تبدیل فوریه"
+    ],
+    "alternatives_fa": [
+      "ترادیسی فوریه"
+    ],
+    "definition_en": "Representation of a signal by continuous spectral components under a specified transform convention.",
+    "notes_fa": "علامت نمای مختلط و ضریب نرمال‌سازی در دو قرارداد رایج متفاوت‌اند.",
+    "context_en": "continuous Fourier transform"
+  },
+  {
+    "id": "cs-discrete-fourier-transform",
+    "domain": "signals",
+    "term_en": "discrete Fourier transform",
+    "aliases_en": [
+      "DFT"
+    ],
+    "preferred_fa": [
+      "تبدیل فوریه گسسته"
+    ],
+    "alternatives_fa": [
+      "تبدیل DFT"
+    ],
+    "definition_en": "Finite transform mapping a sequence to a set of frequency-indexed coefficients.",
+    "notes_fa": "DFT با DTFT فرق دارد؛ طول تبدیل را حفظ کنید.",
+    "context_en": "N-point DFT"
+  },
+  {
+    "id": "cs-fast-fourier-transform",
+    "domain": "signals",
+    "term_en": "fast Fourier transform",
+    "aliases_en": [
+      "FFT"
+    ],
+    "preferred_fa": [
+      "تبدیل سریع فوریه"
+    ],
+    "alternatives_fa": [
+      "الگوریتم FFT"
+    ],
+    "definition_en": "Family of algorithms for efficiently computing the DFT.",
+    "notes_fa": "FFT الگوریتم محاسبه DFT است، نه تبدیلی مستقل با تعریف متفاوت.",
+    "context_en": "radix-2 FFT"
+  },
+  {
+    "id": "cs-laplace-transform",
+    "domain": "signals",
+    "term_en": "Laplace transform",
+    "aliases_en": [],
+    "preferred_fa": [
+      "تبدیل لاپلاس"
+    ],
+    "alternatives_fa": [
+      "ترادیسی لاپلاس"
+    ],
+    "definition_en": "Integral transform with a complex frequency variable, subject to convergence conditions.",
+    "notes_fa": "تبدیل یک‌طرفه و دوطرفه و ناحیه همگرایی را مشخص کنید.",
+    "context_en": "bilateral Laplace transform"
+  },
+  {
+    "id": "cs-z-transform",
+    "domain": "signals",
+    "term_en": "z-transform",
+    "aliases_en": [
+      "Z transform"
+    ],
+    "preferred_fa": [
+      "تبدیل z"
+    ],
+    "alternatives_fa": [
+      "تبدیل زد"
+    ],
+    "definition_en": "Transform for sequences using powers of a complex variable z.",
+    "notes_fa": "ناحیه همگرایی به تفسیر سیستم و معکوس تبدیل کمک می‌کند.",
+    "context_en": "bilateral z-transform"
+  },
+  {
+    "id": "cs-transfer-function",
+    "domain": "signals",
+    "term_en": "transfer function",
+    "aliases_en": [
+      "system function"
+    ],
+    "preferred_fa": [
+      "تابع انتقال"
+    ],
+    "alternatives_fa": [
+      "تابع تبدیل سیستم"
+    ],
+    "definition_en": "Ratio of transformed output to transformed input for a linear system in zero initial state.",
+    "notes_fa": "در تحلیل حالت اولیه غیرصفر، فقط این نسبت کافی نیست.",
+    "context_en": "transfer function H(s)"
+  },
+  {
+    "id": "cs-pole",
+    "domain": "signals",
+    "term_en": "pole",
+    "aliases_en": [],
+    "preferred_fa": [
+      "قطب"
+    ],
+    "alternatives_fa": [
+      "ریشه مخرج تابع انتقال"
+    ],
+    "definition_en": "Singularity of a rational transfer function after cancellation of common factors.",
+    "notes_fa": "قطب الکتریکی و قطب تابع انتقال مترادف نیستند.",
+    "context_en": "dominant pole"
+  },
+  {
+    "id": "cs-zero",
+    "domain": "signals",
+    "term_en": "zero",
+    "aliases_en": [
+      "transfer-function zero"
+    ],
+    "preferred_fa": [
+      "صفر تابع انتقال",
+      "صفر"
+    ],
+    "alternatives_fa": [
+      "ریشه صورت"
+    ],
+    "definition_en": "Value of the transform variable where the transfer function vanishes, after appropriate cancellation.",
+    "notes_fa": "صفر پاسخ تابع انتقال ممکن است با قطب حذف‌شده متفاوت باشد.",
+    "context_en": "transmission zero"
+  },
+  {
+    "id": "cs-frequency-response",
+    "domain": "signals",
+    "term_en": "frequency response",
+    "aliases_en": [],
+    "preferred_fa": [
+      "پاسخ فرکانسی"
+    ],
+    "alternatives_fa": [
+      "پاسخ بسامدی"
+    ],
+    "definition_en": "Complex response of a system to sinusoidal components across frequency.",
+    "notes_fa": "دامنه و فاز هر دو بخشی از پاسخ فرکانسی‌اند.",
+    "context_en": "frequency response magnitude"
+  },
+  {
+    "id": "cs-phase-response",
+    "domain": "signals",
+    "term_en": "phase response",
+    "aliases_en": [],
+    "preferred_fa": [
+      "پاسخ فاز"
+    ],
+    "alternatives_fa": [
+      "پاسخ فازی"
+    ],
+    "definition_en": "Phase of a frequency response as a function of frequency.",
+    "notes_fa": "فاز پیچیده و فاز بازشده ممکن است در نمودار متفاوت نمایش داده شوند.",
+    "context_en": "unwrapped phase response"
+  },
+  {
+    "id": "cs-group-delay",
+    "domain": "signals",
+    "term_en": "group delay",
+    "aliases_en": [],
+    "preferred_fa": [
+      "تأخیر گروهی"
+    ],
+    "alternatives_fa": [
+      "درنگ گروهی"
+    ],
+    "definition_en": "Negative derivative of unwrapped phase with respect to angular frequency.",
+    "notes_fa": "واحد زمان دارد؛ با تأخیر فاز برای سیستم‌های پاشنده یکسان نیست.",
+    "context_en": "group delay of a filter"
+  },
+  {
+    "id": "cs-sampling",
+    "domain": "signals",
+    "term_en": "sampling",
+    "aliases_en": [
+      "signal sampling"
+    ],
+    "preferred_fa": [
+      "نمونه‌برداری"
+    ],
+    "alternatives_fa": [
+      "نمونه‌گیری"
+    ],
+    "definition_en": "Operation of observing a signal at selected time or spatial positions.",
+    "notes_fa": "با کوانتیزاسیون دامنه عملیات متفاوتی است.",
+    "context_en": "uniform sampling"
+  },
+  {
+    "id": "cs-sampling-frequency",
+    "domain": "signals",
+    "term_en": "sampling frequency",
+    "aliases_en": [
+      "sampling rate",
+      "sample rate"
+    ],
+    "preferred_fa": [
+      "فرکانس نمونه‌برداری",
+      "نرخ نمونه‌برداری"
+    ],
+    "alternatives_fa": [
+      "بسامد نمونه‌برداری"
+    ],
+    "definition_en": "Number of uniformly spaced samples per unit time.",
+    "notes_fa": "واحد رایج هرتز است، نه بیت بر ثانیه.",
+    "context_en": "sampling frequency Fs"
+  },
+  {
+    "id": "cs-nyquist-rate",
+    "domain": "signals",
+    "term_en": "Nyquist rate",
+    "aliases_en": [],
+    "preferred_fa": [
+      "نرخ نایکوئیست"
+    ],
+    "alternatives_fa": [
+      "حداقل نرخ نمونه‌برداری نایکوئیست"
+    ],
+    "definition_en": "Twice the highest frequency for a conventional baseband bandlimited signal in ideal sampling theory.",
+    "notes_fa": "با فرکانس نایکوئیست که نصف نرخ نمونه‌برداری است اشتباه نشود.",
+    "context_en": "Nyquist rate for a low-pass signal"
+  },
+  {
+    "id": "cs-aliasing",
+    "domain": "signals",
+    "term_en": "aliasing",
+    "aliases_en": [],
+    "preferred_fa": [
+      "هم‌پوشانی طیفی",
+      "علیاسینگ"
+    ],
+    "alternatives_fa": [
+      "تاخوردگی طیفی"
+    ],
+    "definition_en": "Indistinguishability of distinct analog frequencies after discrete sampling.",
+    "notes_fa": "راه کاهش آن در مثال پایه محدودکردن پهنای باند پیش از نمونه‌برداری است.",
+    "context_en": "aliasing after undersampling"
+  },
+  {
+    "id": "cs-quantization",
+    "domain": "signals",
+    "term_en": "quantization",
+    "aliases_en": [],
+    "preferred_fa": [
+      "کوانتیزاسیون",
+      "چندیسازی"
+    ],
+    "alternatives_fa": [
+      "گسسته‌سازی دامنه"
+    ],
+    "definition_en": "Mapping values to a finite or countable set of representative levels.",
+    "notes_fa": "با نمونه‌برداری زمان و کدگذاری دودویی تمایز دارد.",
+    "context_en": "ADC quantization"
+  },
+  {
+    "id": "cs-spectral-leakage",
+    "domain": "signals",
+    "term_en": "spectral leakage",
+    "aliases_en": [],
+    "preferred_fa": [
+      "نشت طیفی"
+    ],
+    "alternatives_fa": [
+      "تراوش طیفی"
+    ],
+    "definition_en": "Spread of spectral energy across DFT bins due to finite observation and windowing.",
+    "notes_fa": "با سیگنال نشتی الکتریکی در سخت‌افزار فرق دارد.",
+    "context_en": "spectral leakage in FFT"
+  },
+  {
+    "id": "cs-window-function",
+    "domain": "signals",
+    "term_en": "window function",
+    "aliases_en": [
+      "windowing function"
+    ],
+    "preferred_fa": [
+      "تابع پنجره"
+    ],
+    "alternatives_fa": [
+      "تابع وزن‌دهی پنجره‌ای"
+    ],
+    "definition_en": "Weighting function applied to a finite observation before spectral estimation or processing.",
+    "notes_fa": "پنجره شکل لوب اصلی و فرعی را تغییر می‌دهد؛ همه پنجره‌ها یکسان نیستند.",
+    "context_en": "Hann window function"
+  },
+  {
+    "id": "cs-low-pass-filter",
+    "domain": "signals",
+    "term_en": "low-pass filter",
+    "aliases_en": [
+      "LPF",
+      "low pass filter"
+    ],
+    "preferred_fa": [
+      "فیلتر پایین‌گذر"
+    ],
+    "alternatives_fa": [
+      "صافی پایین‌گذر"
+    ],
+    "definition_en": "Filter that preferentially passes frequencies below a specified range.",
+    "notes_fa": "فرکانس قطع طبق تعریف پاسخ، مثلاً افت ۳ دسی‌بل، تعیین می‌شود.",
+    "context_en": "low-pass anti-alias filter"
+  },
+  {
+    "id": "cs-high-pass-filter",
+    "domain": "signals",
+    "term_en": "high-pass filter",
+    "aliases_en": [
+      "HPF",
+      "high pass filter"
+    ],
+    "preferred_fa": [
+      "فیلتر بالاگذر"
+    ],
+    "alternatives_fa": [
+      "صافی بالاگذر"
+    ],
+    "definition_en": "Filter that preferentially passes higher frequencies and attenuates lower frequencies.",
+    "notes_fa": "مؤلفه DC در بالاگذر ایده‌آل عبور نمی‌کند.",
+    "context_en": "high-pass response"
+  },
+  {
+    "id": "cs-band-pass-filter",
+    "domain": "signals",
+    "term_en": "band-pass filter",
+    "aliases_en": [
+      "BPF",
+      "bandpass filter"
+    ],
+    "preferred_fa": [
+      "فیلتر میان‌گذر"
+    ],
+    "alternatives_fa": [
+      "فیلتر باندگذر"
+    ],
+    "definition_en": "Filter that preferentially passes a frequency band bounded on both sides.",
+    "notes_fa": "با میان‌نگذر یا فیلتر حذف باند متفاوت است.",
+    "context_en": "RF band-pass filter"
+  },
+  {
+    "id": "cs-finite-impulse-response",
+    "domain": "signals",
+    "term_en": "finite impulse response",
+    "aliases_en": [
+      "FIR"
+    ],
+    "preferred_fa": [
+      "پاسخ ضربه محدود"
+    ],
+    "alternatives_fa": [
+      "فیلتر FIR"
+    ],
+    "definition_en": "Impulse response that is nonzero over only finitely many sample indices.",
+    "notes_fa": "FIR بر اساس طول پاسخ ضربه تعریف می‌شود، نه صرفاً شکل پیاده‌سازی.",
+    "context_en": "FIR filter"
+  },
+  {
+    "id": "cs-infinite-impulse-response",
+    "domain": "signals",
+    "term_en": "infinite impulse response",
+    "aliases_en": [
+      "IIR"
+    ],
+    "preferred_fa": [
+      "پاسخ ضربه نامحدود"
+    ],
+    "alternatives_fa": [
+      "فیلتر IIR"
+    ],
+    "definition_en": "Impulse response that can remain nonzero for infinitely many sample indices.",
+    "notes_fa": "IIR می‌تواند پایدار یا ناپایدار باشد؛ طول پاسخ معیار تعریف است.",
+    "context_en": "IIR filter"
+  },
+  {
+    "id": "cs-state-space-representation",
+    "domain": "signals",
+    "term_en": "state-space representation",
+    "aliases_en": [
+      "state space model"
+    ],
+    "preferred_fa": [
+      "نمایش فضای حالت"
+    ],
+    "alternatives_fa": [
+      "مدل فضای حالت"
+    ],
+    "definition_en": "Model using internal state variables and equations governing state evolution and output.",
+    "notes_fa": "متغیر حالت ممکن است معادل مستقیم کمیت فیزیکی نباشد.",
+    "context_en": "state-space model"
+  },
+  {
+    "id": "cs-carrier",
+    "domain": "communications",
+    "term_en": "carrier",
+    "aliases_en": [
+      "carrier wave"
+    ],
+    "preferred_fa": [
+      "حامل",
+      "موج حامل"
+    ],
+    "alternatives_fa": [
+      "سیگنال حامل"
+    ],
+    "definition_en": "Oscillatory waveform whose parameters can be varied to convey information.",
+    "notes_fa": "حامل موج با حامل بار در فیزیک نیمه‌رسانا متفاوت است.",
+    "context_en": "RF carrier"
+  },
+  {
+    "id": "cs-baseband",
+    "domain": "communications",
+    "term_en": "baseband",
+    "aliases_en": [
+      "baseband signal"
+    ],
+    "preferred_fa": [
+      "باند پایه",
+      "بسامد پایه"
+    ],
+    "alternatives_fa": [
+      "سیگنال باند پایه"
+    ],
+    "definition_en": "Signal or frequency range represented near zero frequency before or after translation.",
+    "notes_fa": "سیگنال باند پایه الزاماً شامل مؤلفه DC غیرصفر نیست.",
+    "context_en": "complex baseband envelope"
+  },
+  {
+    "id": "cs-bandwidth",
+    "domain": "communications",
+    "term_en": "bandwidth",
+    "aliases_en": [],
+    "preferred_fa": [
+      "پهنای باند"
+    ],
+    "alternatives_fa": [
+      "عرض باند"
+    ],
+    "definition_en": "Frequency span associated with a signal, channel, or system under a stated convention.",
+    "notes_fa": "پهنای باند اشغالی، معادل نویز و پاسخ ۳ دسی‌بل یکسان نیستند.",
+    "context_en": "channel bandwidth"
+  },
+  {
+    "id": "cs-modulation",
+    "domain": "communications",
+    "term_en": "modulation",
+    "aliases_en": [],
+    "preferred_fa": [
+      "مدولاسیون"
+    ],
+    "alternatives_fa": [
+      "پیمانه‌گری"
+    ],
+    "definition_en": "Variation of a carrier or signaling waveform according to information.",
+    "notes_fa": "نوع پارامتر متغیر؛ دامنه، فرکانس، فاز یا ترکیبی از آن‌ها را مشخص کنید.",
+    "context_en": "digital modulation"
+  },
+  {
+    "id": "cs-demodulation",
+    "domain": "communications",
+    "term_en": "demodulation",
+    "aliases_en": [],
+    "preferred_fa": [
+      "دمدولاسیون",
+      "آشکارسازی مدولاسیون"
+    ],
+    "alternatives_fa": [
+      "واپیمانه‌گری"
+    ],
+    "definition_en": "Recovery of information or symbol estimates from a modulated received waveform.",
+    "notes_fa": "دمدولاسیون با رمزگشایی کد تصحیح خطا یکی نیست.",
+    "context_en": "coherent demodulation"
+  },
+  {
+    "id": "cs-amplitude-modulation",
+    "domain": "communications",
+    "term_en": "amplitude modulation",
+    "aliases_en": [
+      "AM"
+    ],
+    "preferred_fa": [
+      "مدولاسیون دامنه"
+    ],
+    "alternatives_fa": [
+      "پیمانه‌گری دامنه"
+    ],
+    "definition_en": "Modulation in which carrier amplitude varies with the information signal.",
+    "notes_fa": "معمولاً شکل حامل کامل یا حذف‌شده نیاز به مشخص‌سازی دارد.",
+    "context_en": "conventional AM"
+  },
+  {
+    "id": "cs-frequency-modulation",
+    "domain": "communications",
+    "term_en": "frequency modulation",
+    "aliases_en": [
+      "FM"
+    ],
+    "preferred_fa": [
+      "مدولاسیون فرکانس"
+    ],
+    "alternatives_fa": [
+      "پیمانه‌گری بسامد"
+    ],
+    "definition_en": "Modulation in which instantaneous carrier frequency varies with information.",
+    "notes_fa": "انحراف فرکانس و شاخص مدولاسیون دو کمیت متمایزند.",
+    "context_en": "FM deviation"
+  },
+  {
+    "id": "cs-phase-modulation",
+    "domain": "communications",
+    "term_en": "phase modulation",
+    "aliases_en": [
+      "PM"
+    ],
+    "preferred_fa": [
+      "مدولاسیون فاز"
+    ],
+    "alternatives_fa": [
+      "پیمانه‌گری فاز"
+    ],
+    "definition_en": "Modulation in which carrier phase varies with the information signal.",
+    "notes_fa": "با FM مرتبط است اما تعریف متغیر مدوله‌شده متفاوت است.",
+    "context_en": "phase modulation"
+  },
+  {
+    "id": "cs-phase-shift-keying",
+    "domain": "communications",
+    "term_en": "phase-shift keying",
+    "aliases_en": [
+      "PSK"
+    ],
+    "preferred_fa": [
+      "کلیدزنی تغییر فاز"
+    ],
+    "alternatives_fa": [
+      "مدولاسیون کلیدزنی فاز"
+    ],
+    "definition_en": "Digital modulation using a set of carrier phase states to represent symbols.",
+    "notes_fa": "BPSK و QPSK به تعداد حالت‌های فاز اشاره دارند.",
+    "context_en": "QPSK modulation"
+  },
+  {
+    "id": "cs-quadrature-amplitude-modulation",
+    "domain": "communications",
+    "term_en": "quadrature amplitude modulation",
+    "aliases_en": [
+      "QAM"
+    ],
+    "preferred_fa": [
+      "مدولاسیون دامنه متعامد"
+    ],
+    "alternatives_fa": [
+      "مدولاسیون دامنه تربیعی"
+    ],
+    "definition_en": "Digital signaling using combinations of two orthogonal carrier components.",
+    "notes_fa": "تعداد نقاط صورت فلکی و ترتیب نگاشت بیت را حفظ کنید.",
+    "context_en": "16-QAM constellation"
+  },
+  {
+    "id": "cs-constellation-diagram",
+    "domain": "communications",
+    "term_en": "constellation diagram",
+    "aliases_en": [
+      "signal constellation"
+    ],
+    "preferred_fa": [
+      "نمودار صورت فلکی"
+    ],
+    "alternatives_fa": [
+      "شکل خوشه‌ای سیگنال"
+    ],
+    "definition_en": "Representation of signaling states in a signal-space coordinate system.",
+    "notes_fa": "در نمایش I/Q محورها مؤلفه‌های هم‌فاز و متعامدند.",
+    "context_en": "QAM constellation diagram"
+  },
+  {
+    "id": "cs-symbol-rate",
+    "domain": "communications",
+    "term_en": "symbol rate",
+    "aliases_en": [
+      "baud rate"
+    ],
+    "preferred_fa": [
+      "نرخ سمبل",
+      "نرخ نماد"
+    ],
+    "alternatives_fa": [
+      "نرخ باد"
+    ],
+    "definition_en": "Number of transmitted signaling symbols per unit time.",
+    "notes_fa": "واحد baud یا سمبل بر ثانیه است و با نرخ بیت همیشه یکسان نیست.",
+    "context_en": "symbol rate of a modem"
+  },
+  {
+    "id": "cs-bit-rate",
+    "domain": "communications",
+    "term_en": "bit rate",
+    "aliases_en": [
+      "data rate"
+    ],
+    "preferred_fa": [
+      "نرخ بیت"
+    ],
+    "alternatives_fa": [
+      "سرعت انتقال بیت"
+    ],
+    "definition_en": "Number of bits transmitted or conveyed per unit time under a stated counting convention.",
+    "notes_fa": "نرخ خالص داده با نرخ بیت خام به‌علت سربار و کدگذاری فرق دارد.",
+    "context_en": "gross bit rate"
+  },
+  {
+    "id": "cs-signal-to-noise-ratio",
+    "domain": "communications",
+    "term_en": "signal-to-noise ratio",
+    "aliases_en": [
+      "SNR"
+    ],
+    "preferred_fa": [
+      "نسبت سیگنال به نویز"
+    ],
+    "alternatives_fa": [
+      "نسبت علامت به نوفه"
+    ],
+    "definition_en": "Ratio of designated signal power to noise power in a specified bandwidth or measurement.",
+    "notes_fa": "پهنای باند، مرجع و خطی یا دسی‌بل بودن را مشخص کنید.",
+    "context_en": "received SNR"
+  },
+  {
+    "id": "cs-bit-error-rate",
+    "domain": "communications",
+    "term_en": "bit error rate",
+    "aliases_en": [
+      "BER",
+      "bit error ratio"
+    ],
+    "preferred_fa": [
+      "نرخ خطای بیت",
+      "نسبت خطای بیت"
+    ],
+    "alternatives_fa": [
+      "نرخ بیت خطادار"
+    ],
+    "definition_en": "Ratio of incorrectly detected bits to the total observed or modeled transmitted bits.",
+    "notes_fa": "در نتیجه آزمایش تعداد خطا و حجم نمونه برای برآورد عدم قطعیت مهم است.",
+    "context_en": "measured BER"
+  },
+  {
+    "id": "cs-symbol-error-rate",
+    "domain": "communications",
+    "term_en": "symbol error rate",
+    "aliases_en": [
+      "SER",
+      "symbol error ratio"
+    ],
+    "preferred_fa": [
+      "نرخ خطای سمبل",
+      "نسبت خطای نماد"
+    ],
+    "alternatives_fa": [
+      "نرخ خطای نماد"
+    ],
+    "definition_en": "Ratio or probability of incorrect symbol decisions under stated conditions.",
+    "notes_fa": "رابطه SER و BER به نگاشت بیت و نوع خطا وابسته است.",
+    "context_en": "symbol error probability"
+  },
+  {
+    "id": "cs-additive-white-gaussian-noise",
+    "domain": "communications",
+    "term_en": "additive white Gaussian noise",
+    "aliases_en": [
+      "AWGN"
+    ],
+    "preferred_fa": [
+      "نویز سفید گاوسی جمع‌شونده"
+    ],
+    "alternatives_fa": [
+      "نوفه سفید گاوسی افزایشی"
+    ],
+    "definition_en": "Noise model added to the signal, with Gaussian amplitudes and flat spectral density in the idealized band.",
+    "notes_fa": "سفید بودن طیفی با گاوسی بودن توزیع آماری دو ویژگی متفاوت‌اند.",
+    "context_en": "AWGN channel model"
+  },
+  {
+    "id": "cs-channel-capacity",
+    "domain": "communications",
+    "term_en": "channel capacity",
+    "aliases_en": [
+      "Shannon capacity"
+    ],
+    "preferred_fa": [
+      "ظرفیت کانال"
+    ],
+    "alternatives_fa": [
+      "گنجایش کانال"
+    ],
+    "definition_en": "Maximum rate for reliable information transfer under a specified channel model and coding assumptions.",
+    "notes_fa": "ظرفیت شانون حد نظری مدل مشخص است، نه نرخ تضمین‌شده تجهیزات.",
+    "context_en": "AWGN channel capacity"
+  },
+  {
+    "id": "cs-spectral-efficiency",
+    "domain": "communications",
+    "term_en": "spectral efficiency",
+    "aliases_en": [],
+    "preferred_fa": [
+      "بهره‌وری طیفی"
+    ],
+    "alternatives_fa": [
+      "بازده طیفی"
+    ],
+    "definition_en": "Information or bit rate normalized by the designated occupied bandwidth.",
+    "notes_fa": "واحد معمول بیت بر ثانیه بر هرتز است؛ نرخ خالص یا خام را مشخص کنید.",
+    "context_en": "link spectral efficiency"
+  },
+  {
+    "id": "cs-multipath",
+    "domain": "communications",
+    "term_en": "multipath",
+    "aliases_en": [
+      "multipath propagation"
+    ],
+    "preferred_fa": [
+      "انتشار چندمسیره"
+    ],
+    "alternatives_fa": [
+      "چندمسیری"
+    ],
+    "definition_en": "Reception through multiple propagation paths with distinct delays and possibly phases or attenuations.",
+    "notes_fa": "چندمسیره بودن می‌تواند محوشدگی یا تداخل بین سمبلی ایجاد کند.",
+    "context_en": "multipath channel"
+  },
+  {
+    "id": "cs-fading",
+    "domain": "communications",
+    "term_en": "fading",
+    "aliases_en": [
+      "channel fading"
+    ],
+    "preferred_fa": [
+      "محوشدگی",
+      "فیدینگ"
+    ],
+    "alternatives_fa": [
+      "افت‌وخیز کانال"
+    ],
+    "definition_en": "Variation of received channel magnitude or related response across time, position, or frequency.",
+    "notes_fa": "با افت مسیر میانگین تمایز دارد؛ نوع محوشدگی را مشخص کنید.",
+    "context_en": "frequency-selective fading"
+  },
+  {
+    "id": "cs-inter-symbol-interference",
+    "domain": "communications",
+    "term_en": "inter-symbol interference",
+    "aliases_en": [
+      "ISI",
+      "intersymbol interference"
+    ],
+    "preferred_fa": [
+      "تداخل بین‌سمبلی",
+      "تداخل بین‌نمادی"
+    ],
+    "alternatives_fa": [
+      "تداخل بین سمبل‌ها"
+    ],
+    "definition_en": "Contribution of other symbols to the decision statistic for a particular symbol.",
+    "notes_fa": "در مدل پالس ایده‌آل شرط نایکوئیست می‌تواند ISI را در لحظه نمونه‌برداری حذف کند.",
+    "context_en": "ISI after pulse shaping"
+  },
+  {
+    "id": "cs-equalizer",
+    "domain": "communications",
+    "term_en": "equalizer",
+    "aliases_en": [
+      "channel equalizer"
+    ],
+    "preferred_fa": [
+      "همسان‌ساز",
+      "اکولایزر"
+    ],
+    "alternatives_fa": [
+      "متعادل‌کننده کانال"
+    ],
+    "definition_en": "Receiver or transmitter processing used to compensate for designated channel distortion.",
+    "notes_fa": "همسان‌ساز لزوماً نویز را حذف نمی‌کند و ممکن است آن را تقویت کند.",
+    "context_en": "adaptive equalizer"
+  },
+  {
+    "id": "cs-matched-filter",
+    "domain": "communications",
+    "term_en": "matched filter",
+    "aliases_en": [],
+    "preferred_fa": [
+      "فیلتر منطبق"
+    ],
+    "alternatives_fa": [
+      "صافی تطبیق‌یافته"
+    ],
+    "definition_en": "Linear filter matched to a known waveform to optimize a specified detection statistic in ideal white noise.",
+    "notes_fa": "با فیلتر تطبیقی که ضرایب خود را تغییر می‌دهد یکی نیست.",
+    "context_en": "matched-filter receiver"
+  },
+  {
+    "id": "cs-orthogonal-frequency-division-multiplexing",
+    "domain": "communications",
+    "term_en": "orthogonal frequency-division multiplexing",
+    "aliases_en": [
+      "OFDM"
+    ],
+    "preferred_fa": [
+      "تسهیم تقسیم فرکانسی متعامد"
+    ],
+    "alternatives_fa": [
+      "مالتی‌پلکس فرکانسی متعامد"
+    ],
+    "definition_en": "Multicarrier signaling using a collection of orthogonal subcarriers over a symbol interval.",
+    "notes_fa": "فاصله زیرحامل، زمان مفید سمبل و پیشوند چرخه‌ای را متمایز کنید.",
+    "context_en": "OFDM subcarriers"
+  },
+  {
+    "id": "cs-cyclic-prefix",
+    "domain": "communications",
+    "term_en": "cyclic prefix",
+    "aliases_en": [
+      "CP"
+    ],
+    "preferred_fa": [
+      "پیشوند چرخه‌ای"
+    ],
+    "alternatives_fa": [
+      "پیشوند دوری"
+    ],
+    "definition_en": "Prefix formed by copying a designated tail of a multicarrier symbol.",
+    "notes_fa": "در OFDM با شرایط کانال مناسب به مدیریت هم‌پیچی خطی و تداخل کمک می‌کند.",
+    "context_en": "OFDM cyclic prefix"
+  },
+  {
+    "id": "cs-channel-estimation",
+    "domain": "communications",
+    "term_en": "channel estimation",
+    "aliases_en": [],
+    "preferred_fa": [
+      "تخمین کانال"
+    ],
+    "alternatives_fa": [
+      "برآورد کانال"
+    ],
+    "definition_en": "Inference of channel response parameters from observations and known assumptions or pilot signals.",
+    "notes_fa": "برآورد کانال با همسان‌سازی استفاده‌کننده از این برآورد تفاوت دارد.",
+    "context_en": "pilot-based channel estimation"
+  },
+  {
+    "id": "cs-forward-error-correction",
+    "domain": "communications",
+    "term_en": "forward error correction",
+    "aliases_en": [
+      "FEC"
+    ],
+    "preferred_fa": [
+      "تصحیح خطای پیشرو"
+    ],
+    "alternatives_fa": [
+      "اصلاح خطای پیش‌نگر"
+    ],
+    "definition_en": "Use of controlled redundancy so a receiver can correct some errors without requesting retransmission.",
+    "notes_fa": "توان تصحیح و سربار بسته به کد و نرخ کد متفاوت است.",
+    "context_en": "FEC coding"
+  },
+  {
+    "id": "cs-code-rate",
+    "domain": "communications",
+    "term_en": "code rate",
+    "aliases_en": [
+      "coding rate"
+    ],
+    "preferred_fa": [
+      "نرخ کد"
+    ],
+    "alternatives_fa": [
+      "نسبت کدگذاری"
+    ],
+    "definition_en": "Ratio of information symbols or bits to total coded symbols or bits for a defined code.",
+    "notes_fa": "با نرخ بیت انتقال خط یکی نیست؛ تعریف صورت و مخرج باید حفظ شود.",
+    "context_en": "FEC code rate"
+  },
+  {
+    "id": "cs-link-budget",
+    "domain": "communications",
+    "term_en": "link budget",
+    "aliases_en": [],
+    "preferred_fa": [
+      "بودجه لینک",
+      "تراز توان پیوند"
+    ],
+    "alternatives_fa": [
+      "بودجه توان ارتباط"
+    ],
+    "definition_en": "Accounting of transmit power, path gains and losses, and receiver-related margins under stated assumptions.",
+    "notes_fa": "مقادیر مطلق dBm با بهره و افت dB تفاوت دارند؛ جمع جبری را رعایت کنید.",
+    "context_en": "RF link budget"
+  }
+]

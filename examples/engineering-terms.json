@@ -1,0 +1,5785 @@
+{
+  "glossary_version": "0.2.0",
+  "entries": [
+    {
+      "id": "cs-admittance",
+      "domain": "circuits",
+      "term_en": "admittance",
+      "aliases_en": [
+        "complex admittance"
+      ],
+      "preferred_fa": [
+        "ادمیتانس"
+      ],
+      "alternatives_fa": [
+        "پذیرندگی الکتریکی"
+      ],
+      "definition_en": "Reciprocal of complex impedance.",
+      "notes_fa": "در مدار AC مقدار مختلط است؛ با رسانایی بخش حقیقی آن یکی نیست.",
+      "context_en": "load admittance"
+    },
+    {
+      "id": "cs-bias",
+      "domain": "circuits",
+      "term_en": "bias",
+      "aliases_en": [
+        "DC bias"
+      ],
+      "preferred_fa": [
+        "بایاس",
+        "پیش‌ولتاژ"
+      ],
+      "alternatives_fa": [
+        "قطبش"
+      ],
+      "definition_en": "Applied DC conditions that establish a device operating point.",
+      "notes_fa": "در مدار ترانزیستوری با بایاس آماری فرق دارد.",
+      "context_en": "transistor bias"
+    },
+    {
+      "id": "cs-branch",
+      "domain": "circuits",
+      "term_en": "branch",
+      "aliases_en": [
+        "circuit branch"
+      ],
+      "preferred_fa": [
+        "شاخه"
+      ],
+      "alternatives_fa": [
+        "مسیر شاخه"
+      ],
+      "definition_en": "Circuit connection between two nodes containing an element or defined grouping.",
+      "notes_fa": "در روش تحلیل شاخه با حلقه و مش تمایز دارد.",
+      "context_en": "branch equation"
+    },
+    {
+      "id": "cs-capacitance",
+      "domain": "circuits",
+      "term_en": "capacitance",
+      "aliases_en": [
+        "electric capacitance"
+      ],
+      "preferred_fa": [
+        "ظرفیت خازنی",
+        "ظرفیت الکتریکی"
+      ],
+      "alternatives_fa": [
+        "کاپاسیتانس"
+      ],
+      "definition_en": "Ratio of stored charge to voltage in a linear capacitor.",
+      "notes_fa": "با خازن که نام قطعه است اشتباه نشود؛ در حالت غیرخطی تعریف تفاضلی ممکن است منظور باشد.",
+      "context_en": "junction capacitance"
+    },
+    {
+      "id": "cs-common-emitter-amplifier",
+      "domain": "circuits",
+      "term_en": "common-emitter amplifier",
+      "aliases_en": [
+        "CE amplifier"
+      ],
+      "preferred_fa": [
+        "تقویت‌کننده امیتر مشترک"
+      ],
+      "alternatives_fa": [
+        "تقویت‌کننده گسیلنده مشترک"
+      ],
+      "definition_en": "BJT amplifier with the emitter shared by input and output reference paths.",
+      "notes_fa": "برای BJT است و با سورس مشترک FET جایگزین نشود.",
+      "context_en": "common-emitter stage"
+    },
+    {
+      "id": "cs-common-mode-rejection-ratio",
+      "domain": "circuits",
+      "term_en": "common-mode rejection ratio",
+      "aliases_en": [
+        "CMRR"
+      ],
+      "preferred_fa": [
+        "نسبت حذف حالت مشترک"
+      ],
+      "alternatives_fa": [
+        "نسبت رد مد مشترک"
+      ],
+      "definition_en": "Ratio of differential gain to common-mode gain in a differential amplifier.",
+      "notes_fa": "در دسی‌بل یا نسبت خطی بیان می‌شود؛ نوع بیان باید حفظ شود.",
+      "context_en": "CMRR specification"
+    },
+    {
+      "id": "cs-common-source-amplifier",
+      "domain": "circuits",
+      "term_en": "common-source amplifier",
+      "aliases_en": [
+        "CS amplifier"
+      ],
+      "preferred_fa": [
+        "تقویت‌کننده سورس مشترک"
+      ],
+      "alternatives_fa": [
+        "تقویت‌کننده منبع مشترک"
+      ],
+      "definition_en": "FET amplifier with the source shared by input and output reference paths.",
+      "notes_fa": "در این کاربرد source به سورس ترانزیستور اشاره دارد، نه منبع تغذیه.",
+      "context_en": "common-source MOS stage"
+    },
+    {
+      "id": "cs-conductance",
+      "domain": "circuits",
+      "term_en": "conductance",
+      "aliases_en": [
+        "electrical conductance"
+      ],
+      "preferred_fa": [
+        "رسانایی الکتریکی",
+        "رسانایی"
+      ],
+      "alternatives_fa": [
+        "هدایت الکتریکی"
+      ],
+      "definition_en": "Reciprocal of resistance for an ohmic element.",
+      "notes_fa": "با رسانندگی ماده σ تمایز دارد؛ واحد زیمنس است.",
+      "context_en": "parallel conductance"
+    },
+    {
+      "id": "cs-current",
+      "domain": "circuits",
+      "term_en": "current",
+      "aliases_en": [
+        "electric current"
+      ],
+      "preferred_fa": [
+        "جریان الکتریکی",
+        "جریان"
+      ],
+      "alternatives_fa": [
+        "شدت جریان"
+      ],
+      "definition_en": "Rate of charge transfer through a specified cross-section.",
+      "notes_fa": "در تحلیل مدار «جریان» کافی است؛ جهت قراردادی با حرکت الکترون الزاماً یکی نیست.",
+      "context_en": "branch current"
+    },
+    {
+      "id": "cs-current-mirror",
+      "domain": "circuits",
+      "term_en": "current mirror",
+      "aliases_en": [],
+      "preferred_fa": [
+        "آینه جریان"
+      ],
+      "alternatives_fa": [
+        "مدار آینه‌ای جریان"
+      ],
+      "definition_en": "Circuit that reproduces or scales a reference current in another branch.",
+      "notes_fa": "نسبت آینه لزوماً یک نیست و به هندسه و مدار بستگی دارد.",
+      "context_en": "current mirror ratio"
+    },
+    {
+      "id": "cs-cutoff",
+      "domain": "circuits",
+      "term_en": "cutoff",
+      "aliases_en": [
+        "cut-off region"
+      ],
+      "preferred_fa": [
+        "ناحیه قطع",
+        "قطع"
+      ],
+      "alternatives_fa": [
+        "حالت خاموش"
+      ],
+      "definition_en": "Operating region in which intended device conduction is suppressed.",
+      "notes_fa": "قطع ایده‌آل الزاماً به معنی نبود جریان نشتی واقعی نیست.",
+      "context_en": "transistor cutoff"
+    },
+    {
+      "id": "cs-differential-pair",
+      "domain": "circuits",
+      "term_en": "differential pair",
+      "aliases_en": [
+        "long-tailed pair"
+      ],
+      "preferred_fa": [
+        "زوج تفاضلی"
+      ],
+      "alternatives_fa": [
+        "جفت دیفرانسیلی"
+      ],
+      "definition_en": "Two active devices arranged to respond primarily to differences between two inputs.",
+      "notes_fa": "زوج تفاضلی را با سیگنال تفاضلی که نام تحریک است اشتباه نگیرید.",
+      "context_en": "MOS differential pair"
+    },
+    {
+      "id": "cs-dynamic-power",
+      "domain": "circuits",
+      "term_en": "dynamic power",
+      "aliases_en": [],
+      "preferred_fa": [
+        "توان دینامیکی",
+        "توان کلیدزنی"
+      ],
+      "alternatives_fa": [
+        "توان پویا"
+      ],
+      "definition_en": "Power associated with signal transitions and related switching activity.",
+      "notes_fa": "توان کلیدزنی می‌تواند بخشی از توان دینامیکی باشد؛ قرارداد متن را حفظ کنید.",
+      "context_en": "CMOS switching power"
+    },
+    {
+      "id": "cs-emitter-follower",
+      "domain": "circuits",
+      "term_en": "emitter follower",
+      "aliases_en": [
+        "common-collector amplifier"
+      ],
+      "preferred_fa": [
+        "پیرو امیتر",
+        "تقویت‌کننده کلکتور مشترک"
+      ],
+      "alternatives_fa": [
+        "دنبال‌کننده امیتر"
+      ],
+      "definition_en": "BJT stage whose emitter output approximately follows its base input.",
+      "notes_fa": "پیرو امیتر ممکن است افت DC پیوند داشته باشد.",
+      "context_en": "emitter follower buffer"
+    },
+    {
+      "id": "cs-fan-out",
+      "domain": "circuits",
+      "term_en": "fan-out",
+      "aliases_en": [
+        "fanout"
+      ],
+      "preferred_fa": [
+        "فن‌اوت",
+        "تعداد بارهای خروجی مجاز"
+      ],
+      "alternatives_fa": [
+        "انشعاب خروجی"
+      ],
+      "definition_en": "Number or effective load of logic inputs driven by a specified output.",
+      "notes_fa": "در فناوری‌های مختلف معیار جریان یا ظرفیت خازنی ممکن است مهم باشد.",
+      "context_en": "gate fan-out"
+    },
+    {
+      "id": "cs-flip-flop",
+      "domain": "circuits",
+      "term_en": "flip-flop",
+      "aliases_en": [
+        "edge-triggered flip-flop"
+      ],
+      "preferred_fa": [
+        "فلیپ‌فلاپ",
+        "عنصر حافظه لبه‌حساس"
+      ],
+      "alternatives_fa": [
+        "تغییرحالت‌دهنده"
+      ],
+      "definition_en": "Bistable digital storage element that typically updates at a designated clock edge.",
+      "notes_fa": "در ترجمه الکترونیک دیجیتال فلیپ‌فلاپ نام رایج قطعه است.",
+      "context_en": "D flip-flop"
+    },
+    {
+      "id": "cs-gain",
+      "domain": "circuits",
+      "term_en": "gain",
+      "aliases_en": [
+        "amplification factor"
+      ],
+      "preferred_fa": [
+        "بهره"
+      ],
+      "alternatives_fa": [
+        "ضریب تقویت"
+      ],
+      "definition_en": "Ratio of specified output quantity to specified input quantity.",
+      "notes_fa": "نوع بهره ولتاژ، جریان یا توان و خطی یا دسی‌بل بودن را تعیین کنید.",
+      "context_en": "voltage gain"
+    },
+    {
+      "id": "cs-ground",
+      "domain": "circuits",
+      "term_en": "ground",
+      "aliases_en": [
+        "reference ground",
+        "circuit ground"
+      ],
+      "preferred_fa": [
+        "زمین",
+        "گره مرجع"
+      ],
+      "alternatives_fa": [
+        "ارت",
+        "زمین مدار"
+      ],
+      "definition_en": "Node chosen as a voltage reference in a circuit.",
+      "notes_fa": "گره زمین سیگنال الزاماً اتصال حفاظتی به زمین فیزیکی نیست.",
+      "context_en": "connect to signal ground"
+    },
+    {
+      "id": "cs-hold-time",
+      "domain": "circuits",
+      "term_en": "hold time",
+      "aliases_en": [],
+      "preferred_fa": [
+        "زمان نگه‌داری"
+      ],
+      "alternatives_fa": [
+        "زمان هلد"
+      ],
+      "definition_en": "Required interval for stable input data after a clock sampling event.",
+      "notes_fa": "با زمان نگه‌داری داده در حافظه غیر فرار متفاوت است.",
+      "context_en": "flip-flop hold time"
+    },
+    {
+      "id": "cs-impedance",
+      "domain": "circuits",
+      "term_en": "impedance",
+      "aliases_en": [
+        "complex impedance"
+      ],
+      "preferred_fa": [
+        "امپدانس"
+      ],
+      "alternatives_fa": [
+        "مقاومت ظاهری"
+      ],
+      "definition_en": "Complex ratio of voltage phasor to current phasor in sinusoidal steady state.",
+      "notes_fa": "امپدانس شامل مقاومت و راکتانس است؛ صرفاً مقاومت ترجمه نشود.",
+      "context_en": "input impedance"
+    },
+    {
+      "id": "cs-inductance",
+      "domain": "circuits",
+      "term_en": "inductance",
+      "aliases_en": [
+        "self-inductance"
+      ],
+      "preferred_fa": [
+        "اندوکتانس",
+        "خودالقایی"
+      ],
+      "alternatives_fa": [
+        "ضریب خودالقایی"
+      ],
+      "definition_en": "Flux linkage per unit current for a linear magnetic element.",
+      "notes_fa": "در متن سلف پارامتر اندوکتانس است؛ القای متقابل را جداگانه بیان کنید.",
+      "context_en": "coil inductance"
+    },
+    {
+      "id": "cs-kirchhoff-s-current-law",
+      "domain": "circuits",
+      "term_en": "Kirchhoff's current law",
+      "aliases_en": [
+        "KCL",
+        "Kirchhoff current law"
+      ],
+      "preferred_fa": [
+        "قانون جریان کیرشهف"
+      ],
+      "alternatives_fa": [
+        "قانون اول کیرشهف"
+      ],
+      "definition_en": "Sum of currents entering a lumped-circuit node equals the sum leaving it.",
+      "notes_fa": "جهت جریان‌ها باید با قرارداد علامت سازگار باشد.",
+      "context_en": "apply KCL at the node"
+    },
+    {
+      "id": "cs-kirchhoff-s-voltage-law",
+      "domain": "circuits",
+      "term_en": "Kirchhoff's voltage law",
+      "aliases_en": [
+        "KVL",
+        "Kirchhoff voltage law"
+      ],
+      "preferred_fa": [
+        "قانون ولتاژ کیرشهف"
+      ],
+      "alternatives_fa": [
+        "قانون دوم کیرشهف"
+      ],
+      "definition_en": "Algebraic sum of voltages around a closed lumped-circuit loop is zero under usual circuit assumptions.",
+      "notes_fa": "در حلقه با شار زمانی متغیر، مدل و فرض‌ها اهمیت دارند.",
+      "context_en": "apply KVL around the loop"
+    },
+    {
+      "id": "cs-latch",
+      "domain": "circuits",
+      "term_en": "latch",
+      "aliases_en": [
+        "level-sensitive latch"
+      ],
+      "preferred_fa": [
+        "لچ",
+        "حافظه سطح‌حساس"
+      ],
+      "alternatives_fa": [
+        "قفل‌کن منطقی"
+      ],
+      "definition_en": "Bistable storage element whose update can depend on an active enable level.",
+      "notes_fa": "با latch-up در CMOS و فلیپ‌فلاپ لبه‌حساس تمایز دارد.",
+      "context_en": "D latch"
+    },
+    {
+      "id": "cs-logic-gate",
+      "domain": "circuits",
+      "term_en": "logic gate",
+      "aliases_en": [],
+      "preferred_fa": [
+        "گیت منطقی",
+        "دروازه منطقی"
+      ],
+      "alternatives_fa": [
+        "عنصر منطقی"
+      ],
+      "definition_en": "Circuit implementing a specified Boolean operation on logic inputs.",
+      "notes_fa": "گیت منطقی با پایانه گیت ترانزیستور متفاوت است.",
+      "context_en": "NAND logic gate"
+    },
+    {
+      "id": "cs-loop-gain",
+      "domain": "circuits",
+      "term_en": "loop gain",
+      "aliases_en": [],
+      "preferred_fa": [
+        "بهره حلقه"
+      ],
+      "alternatives_fa": [
+        "تقویت حلقه"
+      ],
+      "definition_en": "Gain accumulated by a perturbation around a feedback loop under a specified sign convention.",
+      "notes_fa": "با بهره حلقه‌بسته و بهره حلقه‌باز تقویت‌کننده تمایز دارد.",
+      "context_en": "feedback loop gain"
+    },
+    {
+      "id": "cs-mesh",
+      "domain": "circuits",
+      "term_en": "mesh",
+      "aliases_en": [
+        "mesh loop"
+      ],
+      "preferred_fa": [
+        "مش",
+        "حلقه بدون حلقه داخلی"
+      ],
+      "alternatives_fa": [
+        "چشمه مدار"
+      ],
+      "definition_en": "A loop of a planar circuit that encloses no other loop.",
+      "notes_fa": "در تحلیل مش، شبکه توری یا شبکه گسسته‌سازی منظور نیست.",
+      "context_en": "mesh current analysis"
+    },
+    {
+      "id": "cs-metastability",
+      "domain": "circuits",
+      "term_en": "metastability",
+      "aliases_en": [
+        "metastable state"
+      ],
+      "preferred_fa": [
+        "فراپایداری",
+        "حالت شبه‌پایدار"
+      ],
+      "alternatives_fa": [
+        "متاستبیلیتی"
+      ],
+      "definition_en": "Temporary state between stable logic states, often associated with timing violations in a bistable circuit.",
+      "notes_fa": "ممکن است زمان رفع آن نامعین باشد؛ با پایداری معمول مدار یکی نیست.",
+      "context_en": "metastability in a synchronizer"
+    },
+    {
+      "id": "cs-negative-feedback",
+      "domain": "circuits",
+      "term_en": "negative feedback",
+      "aliases_en": [],
+      "preferred_fa": [
+        "بازخورد منفی"
+      ],
+      "alternatives_fa": [
+        "پس‌خور منفی"
+      ],
+      "definition_en": "Feedback whose returned signal opposes a designated input or error variation.",
+      "notes_fa": "منفی‌بودن بازخورد به علامت و فاز حلقه بستگی دارد؛ پایداری را تضمین نمی‌کند.",
+      "context_en": "negative feedback amplifier"
+    },
+    {
+      "id": "cs-node",
+      "domain": "circuits",
+      "term_en": "node",
+      "aliases_en": [
+        "circuit node"
+      ],
+      "preferred_fa": [
+        "گره"
+      ],
+      "alternatives_fa": [
+        "نقطه اتصال"
+      ],
+      "definition_en": "Set of equipotential interconnections in a circuit model.",
+      "notes_fa": "گره در مدار با گره شبکه ارتباطی یا گره درخت داده یکی نیست.",
+      "context_en": "node voltage"
+    },
+    {
+      "id": "cs-noise-margin",
+      "domain": "circuits",
+      "term_en": "noise margin",
+      "aliases_en": [
+        "logic noise margin"
+      ],
+      "preferred_fa": [
+        "حاشیه نویز"
+      ],
+      "alternatives_fa": [
+        "حاشیه ایمنی نویز"
+      ],
+      "definition_en": "Allowed logic-level perturbation derived from compatible input and output voltage limits.",
+      "notes_fa": "حاشیه بالا و پایین معمولاً جداگانه تعریف می‌شوند.",
+      "context_en": "high noise margin"
+    },
+    {
+      "id": "cs-norton-equivalent",
+      "domain": "circuits",
+      "term_en": "Norton equivalent",
+      "aliases_en": [
+        "Norton circuit"
+      ],
+      "preferred_fa": [
+        "معادل نورتن"
+      ],
+      "alternatives_fa": [
+        "مدار معادل نورتن"
+      ],
+      "definition_en": "Linear two-terminal network represented by a current source in parallel with an impedance.",
+      "notes_fa": "شرایط خطی‌بودن و پایانه‌های انتخابی مهم‌اند.",
+      "context_en": "Norton equivalent current"
+    },
+    {
+      "id": "cs-offset-voltage",
+      "domain": "circuits",
+      "term_en": "offset voltage",
+      "aliases_en": [
+        "input offset voltage"
+      ],
+      "preferred_fa": [
+        "ولتاژ آفست",
+        "ولتاژ جبران ورودی"
+      ],
+      "alternatives_fa": [
+        "ولتاژ انحراف"
+      ],
+      "definition_en": "Equivalent differential input voltage associated with an amplifier offset under specified conditions.",
+      "notes_fa": "آفست ورودی با تغییر DC خروجی و ولتاژ بایاس یکی نیست.",
+      "context_en": "input-referred offset"
+    },
+    {
+      "id": "cs-open-circuit",
+      "domain": "circuits",
+      "term_en": "open circuit",
+      "aliases_en": [
+        "open-circuit"
+      ],
+      "preferred_fa": [
+        "مدار باز"
+      ],
+      "alternatives_fa": [
+        "اتصال باز"
+      ],
+      "definition_en": "Model condition of a disconnected path with ideally zero current.",
+      "notes_fa": "ولتاژ مدار باز الزاماً صفر نیست.",
+      "context_en": "open-circuit voltage"
+    },
+    {
+      "id": "cs-operational-amplifier",
+      "domain": "circuits",
+      "term_en": "operational amplifier",
+      "aliases_en": [
+        "op amp",
+        "op-amp"
+      ],
+      "preferred_fa": [
+        "تقویت‌کننده عملیاتی"
+      ],
+      "alternatives_fa": [
+        "آپ‌امپ"
+      ],
+      "definition_en": "High-gain differential amplifier designed for use in feedback configurations.",
+      "notes_fa": "در متن ایده‌آل و واقعی محدودیت‌هایی مانند تغذیه و بهره حلقه باز تفاوت دارند.",
+      "context_en": "ideal op amp"
+    },
+    {
+      "id": "cs-power-supply-rejection-ratio",
+      "domain": "circuits",
+      "term_en": "power supply rejection ratio",
+      "aliases_en": [
+        "PSRR"
+      ],
+      "preferred_fa": [
+        "نسبت حذف تغییرات تغذیه"
+      ],
+      "alternatives_fa": [
+        "نسبت رد منبع تغذیه"
+      ],
+      "definition_en": "Measure of sensitivity of a circuit response to power-supply variation, with definition depending on convention.",
+      "notes_fa": "گاهی ارجاع به ورودی و گاهی خروجی است؛ تعریف و جهت نسبت را مشخص کنید.",
+      "context_en": "PSRR of an amplifier"
+    },
+    {
+      "id": "cs-propagation-delay",
+      "domain": "circuits",
+      "term_en": "propagation delay",
+      "aliases_en": [
+        "gate delay",
+        "t_pd"
+      ],
+      "preferred_fa": [
+        "تأخیر انتشار"
+      ],
+      "alternatives_fa": [
+        "تأخیر گیت"
+      ],
+      "definition_en": "Time between specified reference crossings at the input and output of a logic element.",
+      "notes_fa": "آستانه اندازه‌گیری و جهت گذار صعودی یا نزولی را حفظ کنید.",
+      "context_en": "inverter propagation delay"
+    },
+    {
+      "id": "cs-quiescent-point",
+      "domain": "circuits",
+      "term_en": "quiescent point",
+      "aliases_en": [
+        "Q point",
+        "DC operating point"
+      ],
+      "preferred_fa": [
+        "نقطه کار سکون",
+        "نقطه کار DC"
+      ],
+      "alternatives_fa": [
+        "نقطه بایاس"
+      ],
+      "definition_en": "Steady operating condition before application of a varying signal.",
+      "notes_fa": "در تحلیل نقطه کار، سکون به نبود مؤلفه تحریک متغیر اشاره دارد.",
+      "context_en": "Q point of an amplifier"
+    },
+    {
+      "id": "cs-reactance",
+      "domain": "circuits",
+      "term_en": "reactance",
+      "aliases_en": [
+        "electrical reactance"
+      ],
+      "preferred_fa": [
+        "راکتانس",
+        "مقاومت راکتیو"
+      ],
+      "alternatives_fa": [
+        "واکنش‌پذیری"
+      ],
+      "definition_en": "Imaginary component of impedance associated with reactive energy storage.",
+      "notes_fa": "در متن مدار از راکتانس استفاده شود تا با واکنش‌پذیری شیمیایی اشتباه نشود.",
+      "context_en": "capacitive reactance"
+    },
+    {
+      "id": "cs-resistance",
+      "domain": "circuits",
+      "term_en": "resistance",
+      "aliases_en": [
+        "electrical resistance"
+      ],
+      "preferred_fa": [
+        "مقاومت الکتریکی",
+        "مقاومت"
+      ],
+      "alternatives_fa": [
+        "مقاومت اهمی"
+      ],
+      "definition_en": "Ratio of voltage to current in an ohmic element, or a specified operating-point resistance.",
+      "notes_fa": "برای پارامتر ماده از مقاومت ویژه استفاده شود، نه مقاومت.",
+      "context_en": "resistor resistance"
+    },
+    {
+      "id": "cs-saturation",
+      "domain": "circuits",
+      "term_en": "saturation",
+      "aliases_en": [
+        "saturation region"
+      ],
+      "preferred_fa": [
+        "ناحیه اشباع",
+        "اشباع"
+      ],
+      "alternatives_fa": [
+        "حالت اشباع"
+      ],
+      "definition_en": "Device operating condition defined by the relevant device model and terminal voltages.",
+      "notes_fa": "اشباع MOSFET و BJT شرایط فیزیکی متفاوت دارند؛ دامنه دستگاه را حفظ کنید.",
+      "context_en": "MOSFET saturation region"
+    },
+    {
+      "id": "cs-setup-time",
+      "domain": "circuits",
+      "term_en": "setup time",
+      "aliases_en": [],
+      "preferred_fa": [
+        "زمان برپایی",
+        "زمان آماده‌سازی"
+      ],
+      "alternatives_fa": [
+        "زمان ستاپ"
+      ],
+      "definition_en": "Minimum interval for stable input data before a clock sampling event under specified conditions.",
+      "notes_fa": "زمان برپایی قبل از لبه فعال است، نه بعد از آن.",
+      "context_en": "flip-flop setup time"
+    },
+    {
+      "id": "cs-short-circuit",
+      "domain": "circuits",
+      "term_en": "short circuit",
+      "aliases_en": [
+        "short-circuit"
+      ],
+      "preferred_fa": [
+        "اتصال کوتاه"
+      ],
+      "alternatives_fa": [
+        "مدار اتصال کوتاه"
+      ],
+      "definition_en": "Model connection with ideally zero voltage difference between terminals.",
+      "notes_fa": "جریان اتصال کوتاه الزاماً صفر یا بی‌نهایت نیست و به مدار بستگی دارد.",
+      "context_en": "short-circuit current"
+    },
+    {
+      "id": "cs-slew-rate",
+      "domain": "circuits",
+      "term_en": "slew rate",
+      "aliases_en": [
+        "SR"
+      ],
+      "preferred_fa": [
+        "نرخ تغییر ولتاژ خروجی",
+        "نرخ شیب"
+      ],
+      "alternatives_fa": [
+        "سرعت تغییر خروجی"
+      ],
+      "definition_en": "Maximum rate at which an amplifier output voltage can change in specified conditions.",
+      "notes_fa": "یک محدودیت بزرگ‌سیگنال است و با پهنای باند کوچک‌سیگنال یکی نیست.",
+      "context_en": "op-amp slew rate"
+    },
+    {
+      "id": "cs-small-signal-analysis",
+      "domain": "circuits",
+      "term_en": "small-signal analysis",
+      "aliases_en": [
+        "incremental analysis"
+      ],
+      "preferred_fa": [
+        "تحلیل سیگنال کوچک"
+      ],
+      "alternatives_fa": [
+        "تحلیل افزایشی"
+      ],
+      "definition_en": "Linearized analysis of sufficiently small variations near an operating point.",
+      "notes_fa": "اعتبار آن به دامنه تغییر و خطی‌سازی موضعی وابسته است.",
+      "context_en": "small-signal transistor model"
+    },
+    {
+      "id": "cs-source-follower",
+      "domain": "circuits",
+      "term_en": "source follower",
+      "aliases_en": [
+        "common-drain amplifier"
+      ],
+      "preferred_fa": [
+        "پیرو سورس",
+        "تقویت‌کننده درین مشترک"
+      ],
+      "alternatives_fa": [
+        "دنبال‌کننده سورس"
+      ],
+      "definition_en": "FET stage whose output at the source approximately follows the gate input.",
+      "notes_fa": "این مدار را بر اساس بهره نسبتاً نزدیک به یک بشناسید؛ پیرو ایده‌آل نیست.",
+      "context_en": "source follower buffer"
+    },
+    {
+      "id": "cs-static-power",
+      "domain": "circuits",
+      "term_en": "static power",
+      "aliases_en": [
+        "static power dissipation"
+      ],
+      "preferred_fa": [
+        "توان استاتیکی",
+        "توان حالت ایستا"
+      ],
+      "alternatives_fa": [
+        "توان سکون"
+      ],
+      "definition_en": "Average power under specified steady, non-switching operating conditions.",
+      "notes_fa": "در CMOS واقعی جریان نشتی می‌تواند توان ایستا ایجاد کند.",
+      "context_en": "static leakage power"
+    },
+    {
+      "id": "cs-superposition",
+      "domain": "circuits",
+      "term_en": "superposition",
+      "aliases_en": [
+        "superposition theorem"
+      ],
+      "preferred_fa": [
+        "اصل برهم‌نهی",
+        "قضیه برهم‌نهی"
+      ],
+      "alternatives_fa": [
+        "اصل جمع آثار"
+      ],
+      "definition_en": "Response of a linear system to summed inputs equals the sum of individual responses.",
+      "notes_fa": "در مدار غیرخطی یا جمع مستقیم توان، کاربرد خودکار ندارد.",
+      "context_en": "superposition of source responses"
+    },
+    {
+      "id": "cs-susceptance",
+      "domain": "circuits",
+      "term_en": "susceptance",
+      "aliases_en": [],
+      "preferred_fa": [
+        "سوسپتانس",
+        "ادمیتانس راکتیو"
+      ],
+      "alternatives_fa": [
+        "پذیرندگی راکتیو"
+      ],
+      "definition_en": "Imaginary component of complex admittance.",
+      "notes_fa": "علامت آن به نوع عنصر و قرارداد فاز بستگی دارد.",
+      "context_en": "shunt susceptance"
+    },
+    {
+      "id": "cs-thevenin-equivalent",
+      "domain": "circuits",
+      "term_en": "Thevenin equivalent",
+      "aliases_en": [
+        "Thévenin equivalent",
+        "Thevenin circuit"
+      ],
+      "preferred_fa": [
+        "معادل تونن"
+      ],
+      "alternatives_fa": [
+        "مدار معادل توِنین"
+      ],
+      "definition_en": "Linear two-terminal network represented by a voltage source in series with an impedance.",
+      "notes_fa": "با معادل نورتن که منبع جریان موازی دارد تمایز داده شود.",
+      "context_en": "Thevenin equivalent circuit"
+    },
+    {
+      "id": "cs-transconductance",
+      "domain": "circuits",
+      "term_en": "transconductance",
+      "aliases_en": [
+        "g_m",
+        "gm"
+      ],
+      "preferred_fa": [
+        "ترارسانایی",
+        "هدایت انتقالی"
+      ],
+      "alternatives_fa": [
+        "رسانایی متقابل"
+      ],
+      "definition_en": "Incremental change of output current per change in input voltage under specified conditions.",
+      "notes_fa": "برای ترانزیستور معمولاً مشتق جریان درین نسبت به ولتاژ گیت است؛ با رسانایی خروجی فرق دارد.",
+      "context_en": "MOSFET transconductance"
+    },
+    {
+      "id": "cs-triode-region",
+      "domain": "circuits",
+      "term_en": "triode region",
+      "aliases_en": [
+        "linear region",
+        "ohmic region"
+      ],
+      "preferred_fa": [
+        "ناحیه تریود",
+        "ناحیه خطی"
+      ],
+      "alternatives_fa": [
+        "ناحیه اهمی"
+      ],
+      "definition_en": "MOSFET operating region in which the channel behaves approximately as a controlled resistive path at small drain voltage.",
+      "notes_fa": "ناحیه خطی MOSFET با خطی‌بودن کامل جریان نسبت به همه ولتاژها یکی نیست.",
+      "context_en": "MOSFET linear region"
+    },
+    {
+      "id": "cs-voltage",
+      "domain": "circuits",
+      "term_en": "voltage",
+      "aliases_en": [
+        "electric potential difference"
+      ],
+      "preferred_fa": [
+        "اختلاف پتانسیل",
+        "ولتاژ"
+      ],
+      "alternatives_fa": [
+        "تنش الکتریکی"
+      ],
+      "definition_en": "Difference in electric potential between two specified points.",
+      "notes_fa": "در متن مدار ولتاژ رایج است؛ با تنش مکانیکی اشتباه نشود.",
+      "context_en": "voltage across a resistor"
+    },
+    {
+      "id": "cs-voltage-gain",
+      "domain": "circuits",
+      "term_en": "voltage gain",
+      "aliases_en": [
+        "A_v",
+        "voltage amplification"
+      ],
+      "preferred_fa": [
+        "بهره ولتاژ"
+      ],
+      "alternatives_fa": [
+        "ضریب تقویت ولتاژ"
+      ],
+      "definition_en": "Ratio of output voltage variation to input voltage variation.",
+      "notes_fa": "علامت یا فاز بهره می‌تواند وارونگی را نشان دهد.",
+      "context_en": "inverting voltage gain"
+    },
+    {
+      "id": "cs-additive-white-gaussian-noise",
+      "domain": "communications",
+      "term_en": "additive white Gaussian noise",
+      "aliases_en": [
+        "AWGN"
+      ],
+      "preferred_fa": [
+        "نویز سفید گاوسی جمع‌شونده"
+      ],
+      "alternatives_fa": [
+        "نوفه سفید گاوسی افزایشی"
+      ],
+      "definition_en": "Noise model added to the signal, with Gaussian amplitudes and flat spectral density in the idealized band.",
+      "notes_fa": "سفید بودن طیفی با گاوسی بودن توزیع آماری دو ویژگی متفاوت‌اند.",
+      "context_en": "AWGN channel model"
+    },
+    {
+      "id": "cs-amplitude-modulation",
+      "domain": "communications",
+      "term_en": "amplitude modulation",
+      "aliases_en": [
+        "AM"
+      ],
+      "preferred_fa": [
+        "مدولاسیون دامنه"
+      ],
+      "alternatives_fa": [
+        "پیمانه‌گری دامنه"
+      ],
+      "definition_en": "Modulation in which carrier amplitude varies with the information signal.",
+      "notes_fa": "معمولاً شکل حامل کامل یا حذف‌شده نیاز به مشخص‌سازی دارد.",
+      "context_en": "conventional AM"
+    },
+    {
+      "id": "cs-bandwidth",
+      "domain": "communications",
+      "term_en": "bandwidth",
+      "aliases_en": [],
+      "preferred_fa": [
+        "پهنای باند"
+      ],
+      "alternatives_fa": [
+        "عرض باند"
+      ],
+      "definition_en": "Frequency span associated with a signal, channel, or system under a stated convention.",
+      "notes_fa": "پهنای باند اشغالی، معادل نویز و پاسخ ۳ دسی‌بل یکسان نیستند.",
+      "context_en": "channel bandwidth"
+    },
+    {
+      "id": "cs-baseband",
+      "domain": "communications",
+      "term_en": "baseband",
+      "aliases_en": [
+        "baseband signal"
+      ],
+      "preferred_fa": [
+        "باند پایه",
+        "بسامد پایه"
+      ],
+      "alternatives_fa": [
+        "سیگنال باند پایه"
+      ],
+      "definition_en": "Signal or frequency range represented near zero frequency before or after translation.",
+      "notes_fa": "سیگنال باند پایه الزاماً شامل مؤلفه DC غیرصفر نیست.",
+      "context_en": "complex baseband envelope"
+    },
+    {
+      "id": "cs-bit-error-rate",
+      "domain": "communications",
+      "term_en": "bit error rate",
+      "aliases_en": [
+        "BER",
+        "bit error ratio"
+      ],
+      "preferred_fa": [
+        "نرخ خطای بیت",
+        "نسبت خطای بیت"
+      ],
+      "alternatives_fa": [
+        "نرخ بیت خطادار"
+      ],
+      "definition_en": "Ratio of incorrectly detected bits to the total observed or modeled transmitted bits.",
+      "notes_fa": "در نتیجه آزمایش تعداد خطا و حجم نمونه برای برآورد عدم قطعیت مهم است.",
+      "context_en": "measured BER"
+    },
+    {
+      "id": "cs-bit-rate",
+      "domain": "communications",
+      "term_en": "bit rate",
+      "aliases_en": [
+        "data rate"
+      ],
+      "preferred_fa": [
+        "نرخ بیت"
+      ],
+      "alternatives_fa": [
+        "سرعت انتقال بیت"
+      ],
+      "definition_en": "Number of bits transmitted or conveyed per unit time under a stated counting convention.",
+      "notes_fa": "نرخ خالص داده با نرخ بیت خام به‌علت سربار و کدگذاری فرق دارد.",
+      "context_en": "gross bit rate"
+    },
+    {
+      "id": "cs-carrier",
+      "domain": "communications",
+      "term_en": "carrier",
+      "aliases_en": [
+        "carrier wave"
+      ],
+      "preferred_fa": [
+        "حامل",
+        "موج حامل"
+      ],
+      "alternatives_fa": [
+        "سیگنال حامل"
+      ],
+      "definition_en": "Oscillatory waveform whose parameters can be varied to convey information.",
+      "notes_fa": "حامل موج با حامل بار در فیزیک نیمه‌رسانا متفاوت است.",
+      "context_en": "RF carrier"
+    },
+    {
+      "id": "cs-channel-capacity",
+      "domain": "communications",
+      "term_en": "channel capacity",
+      "aliases_en": [
+        "Shannon capacity"
+      ],
+      "preferred_fa": [
+        "ظرفیت کانال"
+      ],
+      "alternatives_fa": [
+        "گنجایش کانال"
+      ],
+      "definition_en": "Maximum rate for reliable information transfer under a specified channel model and coding assumptions.",
+      "notes_fa": "ظرفیت شانون حد نظری مدل مشخص است، نه نرخ تضمین‌شده تجهیزات.",
+      "context_en": "AWGN channel capacity"
+    },
+    {
+      "id": "cs-channel-estimation",
+      "domain": "communications",
+      "term_en": "channel estimation",
+      "aliases_en": [],
+      "preferred_fa": [
+        "تخمین کانال"
+      ],
+      "alternatives_fa": [
+        "برآورد کانال"
+      ],
+      "definition_en": "Inference of channel response parameters from observations and known assumptions or pilot signals.",
+      "notes_fa": "برآورد کانال با همسان‌سازی استفاده‌کننده از این برآورد تفاوت دارد.",
+      "context_en": "pilot-based channel estimation"
+    },
+    {
+      "id": "cs-code-rate",
+      "domain": "communications",
+      "term_en": "code rate",
+      "aliases_en": [
+        "coding rate"
+      ],
+      "preferred_fa": [
+        "نرخ کد"
+      ],
+      "alternatives_fa": [
+        "نسبت کدگذاری"
+      ],
+      "definition_en": "Ratio of information symbols or bits to total coded symbols or bits for a defined code.",
+      "notes_fa": "با نرخ بیت انتقال خط یکی نیست؛ تعریف صورت و مخرج باید حفظ شود.",
+      "context_en": "FEC code rate"
+    },
+    {
+      "id": "cs-constellation-diagram",
+      "domain": "communications",
+      "term_en": "constellation diagram",
+      "aliases_en": [
+        "signal constellation"
+      ],
+      "preferred_fa": [
+        "نمودار صورت فلکی"
+      ],
+      "alternatives_fa": [
+        "شکل خوشه‌ای سیگنال"
+      ],
+      "definition_en": "Representation of signaling states in a signal-space coordinate system.",
+      "notes_fa": "در نمایش I/Q محورها مؤلفه‌های هم‌فاز و متعامدند.",
+      "context_en": "QAM constellation diagram"
+    },
+    {
+      "id": "cs-cyclic-prefix",
+      "domain": "communications",
+      "term_en": "cyclic prefix",
+      "aliases_en": [
+        "CP"
+      ],
+      "preferred_fa": [
+        "پیشوند چرخه‌ای"
+      ],
+      "alternatives_fa": [
+        "پیشوند دوری"
+      ],
+      "definition_en": "Prefix formed by copying a designated tail of a multicarrier symbol.",
+      "notes_fa": "در OFDM با شرایط کانال مناسب به مدیریت هم‌پیچی خطی و تداخل کمک می‌کند.",
+      "context_en": "OFDM cyclic prefix"
+    },
+    {
+      "id": "cs-demodulation",
+      "domain": "communications",
+      "term_en": "demodulation",
+      "aliases_en": [],
+      "preferred_fa": [
+        "دمدولاسیون",
+        "آشکارسازی مدولاسیون"
+      ],
+      "alternatives_fa": [
+        "واپیمانه‌گری"
+      ],
+      "definition_en": "Recovery of information or symbol estimates from a modulated received waveform.",
+      "notes_fa": "دمدولاسیون با رمزگشایی کد تصحیح خطا یکی نیست.",
+      "context_en": "coherent demodulation"
+    },
+    {
+      "id": "cs-equalizer",
+      "domain": "communications",
+      "term_en": "equalizer",
+      "aliases_en": [
+        "channel equalizer"
+      ],
+      "preferred_fa": [
+        "همسان‌ساز",
+        "اکولایزر"
+      ],
+      "alternatives_fa": [
+        "متعادل‌کننده کانال"
+      ],
+      "definition_en": "Receiver or transmitter processing used to compensate for designated channel distortion.",
+      "notes_fa": "همسان‌ساز لزوماً نویز را حذف نمی‌کند و ممکن است آن را تقویت کند.",
+      "context_en": "adaptive equalizer"
+    },
+    {
+      "id": "cs-fading",
+      "domain": "communications",
+      "term_en": "fading",
+      "aliases_en": [
+        "channel fading"
+      ],
+      "preferred_fa": [
+        "محوشدگی",
+        "فیدینگ"
+      ],
+      "alternatives_fa": [
+        "افت‌وخیز کانال"
+      ],
+      "definition_en": "Variation of received channel magnitude or related response across time, position, or frequency.",
+      "notes_fa": "با افت مسیر میانگین تمایز دارد؛ نوع محوشدگی را مشخص کنید.",
+      "context_en": "frequency-selective fading"
+    },
+    {
+      "id": "cs-forward-error-correction",
+      "domain": "communications",
+      "term_en": "forward error correction",
+      "aliases_en": [
+        "FEC"
+      ],
+      "preferred_fa": [
+        "تصحیح خطای پیشرو"
+      ],
+      "alternatives_fa": [
+        "اصلاح خطای پیش‌نگر"
+      ],
+      "definition_en": "Use of controlled redundancy so a receiver can correct some errors without requesting retransmission.",
+      "notes_fa": "توان تصحیح و سربار بسته به کد و نرخ کد متفاوت است.",
+      "context_en": "FEC coding"
+    },
+    {
+      "id": "cs-frequency-modulation",
+      "domain": "communications",
+      "term_en": "frequency modulation",
+      "aliases_en": [
+        "FM"
+      ],
+      "preferred_fa": [
+        "مدولاسیون فرکانس"
+      ],
+      "alternatives_fa": [
+        "پیمانه‌گری بسامد"
+      ],
+      "definition_en": "Modulation in which instantaneous carrier frequency varies with information.",
+      "notes_fa": "انحراف فرکانس و شاخص مدولاسیون دو کمیت متمایزند.",
+      "context_en": "FM deviation"
+    },
+    {
+      "id": "cs-inter-symbol-interference",
+      "domain": "communications",
+      "term_en": "inter-symbol interference",
+      "aliases_en": [
+        "ISI",
+        "intersymbol interference"
+      ],
+      "preferred_fa": [
+        "تداخل بین‌سمبلی",
+        "تداخل بین‌نمادی"
+      ],
+      "alternatives_fa": [
+        "تداخل بین سمبل‌ها"
+      ],
+      "definition_en": "Contribution of other symbols to the decision statistic for a particular symbol.",
+      "notes_fa": "در مدل پالس ایده‌آل شرط نایکوئیست می‌تواند ISI را در لحظه نمونه‌برداری حذف کند.",
+      "context_en": "ISI after pulse shaping"
+    },
+    {
+      "id": "cs-link-budget",
+      "domain": "communications",
+      "term_en": "link budget",
+      "aliases_en": [],
+      "preferred_fa": [
+        "بودجه لینک",
+        "تراز توان پیوند"
+      ],
+      "alternatives_fa": [
+        "بودجه توان ارتباط"
+      ],
+      "definition_en": "Accounting of transmit power, path gains and losses, and receiver-related margins under stated assumptions.",
+      "notes_fa": "مقادیر مطلق dBm با بهره و افت dB تفاوت دارند؛ جمع جبری را رعایت کنید.",
+      "context_en": "RF link budget"
+    },
+    {
+      "id": "cs-matched-filter",
+      "domain": "communications",
+      "term_en": "matched filter",
+      "aliases_en": [],
+      "preferred_fa": [
+        "فیلتر منطبق"
+      ],
+      "alternatives_fa": [
+        "صافی تطبیق‌یافته"
+      ],
+      "definition_en": "Linear filter matched to a known waveform to optimize a specified detection statistic in ideal white noise.",
+      "notes_fa": "با فیلتر تطبیقی که ضرایب خود را تغییر می‌دهد یکی نیست.",
+      "context_en": "matched-filter receiver"
+    },
+    {
+      "id": "cs-modulation",
+      "domain": "communications",
+      "term_en": "modulation",
+      "aliases_en": [],
+      "preferred_fa": [
+        "مدولاسیون"
+      ],
+      "alternatives_fa": [
+        "پیمانه‌گری"
+      ],
+      "definition_en": "Variation of a carrier or signaling waveform according to information.",
+      "notes_fa": "نوع پارامتر متغیر؛ دامنه، فرکانس، فاز یا ترکیبی از آن‌ها را مشخص کنید.",
+      "context_en": "digital modulation"
+    },
+    {
+      "id": "cs-multipath",
+      "domain": "communications",
+      "term_en": "multipath",
+      "aliases_en": [
+        "multipath propagation"
+      ],
+      "preferred_fa": [
+        "انتشار چندمسیره"
+      ],
+      "alternatives_fa": [
+        "چندمسیری"
+      ],
+      "definition_en": "Reception through multiple propagation paths with distinct delays and possibly phases or attenuations.",
+      "notes_fa": "چندمسیره بودن می‌تواند محوشدگی یا تداخل بین سمبلی ایجاد کند.",
+      "context_en": "multipath channel"
+    },
+    {
+      "id": "cs-orthogonal-frequency-division-multiplexing",
+      "domain": "communications",
+      "term_en": "orthogonal frequency-division multiplexing",
+      "aliases_en": [
+        "OFDM"
+      ],
+      "preferred_fa": [
+        "تسهیم تقسیم فرکانسی متعامد"
+      ],
+      "alternatives_fa": [
+        "مالتی‌پلکس فرکانسی متعامد"
+      ],
+      "definition_en": "Multicarrier signaling using a collection of orthogonal subcarriers over a symbol interval.",
+      "notes_fa": "فاصله زیرحامل، زمان مفید سمبل و پیشوند چرخه‌ای را متمایز کنید.",
+      "context_en": "OFDM subcarriers"
+    },
+    {
+      "id": "cs-phase-modulation",
+      "domain": "communications",
+      "term_en": "phase modulation",
+      "aliases_en": [
+        "PM"
+      ],
+      "preferred_fa": [
+        "مدولاسیون فاز"
+      ],
+      "alternatives_fa": [
+        "پیمانه‌گری فاز"
+      ],
+      "definition_en": "Modulation in which carrier phase varies with the information signal.",
+      "notes_fa": "با FM مرتبط است اما تعریف متغیر مدوله‌شده متفاوت است.",
+      "context_en": "phase modulation"
+    },
+    {
+      "id": "cs-phase-shift-keying",
+      "domain": "communications",
+      "term_en": "phase-shift keying",
+      "aliases_en": [
+        "PSK"
+      ],
+      "preferred_fa": [
+        "کلیدزنی تغییر فاز"
+      ],
+      "alternatives_fa": [
+        "مدولاسیون کلیدزنی فاز"
+      ],
+      "definition_en": "Digital modulation using a set of carrier phase states to represent symbols.",
+      "notes_fa": "BPSK و QPSK به تعداد حالت‌های فاز اشاره دارند.",
+      "context_en": "QPSK modulation"
+    },
+    {
+      "id": "cs-quadrature-amplitude-modulation",
+      "domain": "communications",
+      "term_en": "quadrature amplitude modulation",
+      "aliases_en": [
+        "QAM"
+      ],
+      "preferred_fa": [
+        "مدولاسیون دامنه متعامد"
+      ],
+      "alternatives_fa": [
+        "مدولاسیون دامنه تربیعی"
+      ],
+      "definition_en": "Digital signaling using combinations of two orthogonal carrier components.",
+      "notes_fa": "تعداد نقاط صورت فلکی و ترتیب نگاشت بیت را حفظ کنید.",
+      "context_en": "16-QAM constellation"
+    },
+    {
+      "id": "cs-signal-to-noise-ratio",
+      "domain": "communications",
+      "term_en": "signal-to-noise ratio",
+      "aliases_en": [
+        "SNR"
+      ],
+      "preferred_fa": [
+        "نسبت سیگنال به نویز"
+      ],
+      "alternatives_fa": [
+        "نسبت علامت به نوفه"
+      ],
+      "definition_en": "Ratio of designated signal power to noise power in a specified bandwidth or measurement.",
+      "notes_fa": "پهنای باند، مرجع و خطی یا دسی‌بل بودن را مشخص کنید.",
+      "context_en": "received SNR"
+    },
+    {
+      "id": "cs-spectral-efficiency",
+      "domain": "communications",
+      "term_en": "spectral efficiency",
+      "aliases_en": [],
+      "preferred_fa": [
+        "بهره‌وری طیفی"
+      ],
+      "alternatives_fa": [
+        "بازده طیفی"
+      ],
+      "definition_en": "Information or bit rate normalized by the designated occupied bandwidth.",
+      "notes_fa": "واحد معمول بیت بر ثانیه بر هرتز است؛ نرخ خالص یا خام را مشخص کنید.",
+      "context_en": "link spectral efficiency"
+    },
+    {
+      "id": "cs-symbol-error-rate",
+      "domain": "communications",
+      "term_en": "symbol error rate",
+      "aliases_en": [
+        "SER",
+        "symbol error ratio"
+      ],
+      "preferred_fa": [
+        "نرخ خطای سمبل",
+        "نسبت خطای نماد"
+      ],
+      "alternatives_fa": [
+        "نرخ خطای نماد"
+      ],
+      "definition_en": "Ratio or probability of incorrect symbol decisions under stated conditions.",
+      "notes_fa": "رابطه SER و BER به نگاشت بیت و نوع خطا وابسته است.",
+      "context_en": "symbol error probability"
+    },
+    {
+      "id": "cs-symbol-rate",
+      "domain": "communications",
+      "term_en": "symbol rate",
+      "aliases_en": [
+        "baud rate"
+      ],
+      "preferred_fa": [
+        "نرخ سمبل",
+        "نرخ نماد"
+      ],
+      "alternatives_fa": [
+        "نرخ باد"
+      ],
+      "definition_en": "Number of transmitted signaling symbols per unit time.",
+      "notes_fa": "واحد baud یا سمبل بر ثانیه است و با نرخ بیت همیشه یکسان نیست.",
+      "context_en": "symbol rate of a modem"
+    },
+    {
+      "id": "cp-actuator",
+      "domain": "control",
+      "term_en": "Actuator",
+      "aliases_en": [
+        "final control element"
+      ],
+      "preferred_fa": [
+        "عملگر"
+      ],
+      "alternatives_fa": [
+        "محرک"
+      ],
+      "definition_en": "A device that converts a control command into a physical action.",
+      "notes_fa": "در مکانیک و MEMS عملگر را با حسگر اشتباه نگیرید.",
+      "context_en": "The actuator adjusts valve position."
+    },
+    {
+      "id": "cp-closed-loop",
+      "domain": "control",
+      "term_en": "Closed-loop control",
+      "aliases_en": [
+        "closed loop"
+      ],
+      "preferred_fa": [
+        "کنترل حلقه‌بسته"
+      ],
+      "alternatives_fa": [
+        "کنترل بازخوردی"
+      ],
+      "definition_en": "Control in which measured output influences the command or actuation.",
+      "notes_fa": "وجود بازخورد به‌تنهایی تضمین پایداری نیست.",
+      "context_en": "Closed-loop control reduces tracking error."
+    },
+    {
+      "id": "cp-controllability",
+      "domain": "control",
+      "term_en": "Controllability",
+      "aliases_en": [
+        "state controllability"
+      ],
+      "preferred_fa": [
+        "کنترل‌پذیری"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "A property concerning whether a state can be driven to a desired state using admissible inputs over a specified interval.",
+      "notes_fa": "کنترل‌پذیری با قابلیت عملی ساخت کنترل‌کننده محدود یا مقاوم فرق دارد.",
+      "context_en": "Controllability is assessed from the state matrices."
+    },
+    {
+      "id": "cp-feedback",
+      "domain": "control",
+      "term_en": "Feedback",
+      "aliases_en": [
+        "feedback signal"
+      ],
+      "preferred_fa": [
+        "بازخورد"
+      ],
+      "alternatives_fa": [
+        "فیدبک"
+      ],
+      "definition_en": "Information from a system output routed back to influence the input or control action.",
+      "notes_fa": "بازخورد را با پاسخ خروجی یکسان نگیرید؛ مسیر بازگشت اطلاعات مدنظر است.",
+      "context_en": "Negative feedback is used to stabilize the loop."
+    },
+    {
+      "id": "cp-feedforward",
+      "domain": "control",
+      "term_en": "Feedforward control",
+      "aliases_en": [
+        "feed-forward"
+      ],
+      "preferred_fa": [
+        "کنترل پیش‌خور"
+      ],
+      "alternatives_fa": [
+        "پیش‌خور"
+      ],
+      "definition_en": "Control that uses measured or predicted inputs and a model to compensate before output error develops.",
+      "notes_fa": "پیش‌خور و بازخورد می‌توانند هم‌زمان استفاده شوند.",
+      "context_en": "Feedforward control compensates a measured load change."
+    },
+    {
+      "id": "cp-gain-margin",
+      "domain": "control",
+      "term_en": "Gain margin",
+      "aliases_en": [
+        "gain-margin"
+      ],
+      "preferred_fa": [
+        "حاشیهٔ بهره"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "The multiplicative change in loop gain permitted before instability at a phase crossover, under the usual loop-margin assumptions.",
+      "notes_fa": "معمولاً نسبت یا دسی‌بل بیان می‌شود؛ با حاشیه فاز اشتباه نشود.",
+      "context_en": "The gain margin is reported in decibels."
+    },
+    {
+      "id": "cp-integrator-windup",
+      "domain": "control",
+      "term_en": "Integrator windup",
+      "aliases_en": [
+        "integral windup"
+      ],
+      "preferred_fa": [
+        "انباشت انتگرال‌گیر"
+      ],
+      "alternatives_fa": [
+        "اشباع انباشتی انتگرال‌گیر"
+      ],
+      "definition_en": "Growth of a controller's integral state while the commanded action is constrained or saturated.",
+      "notes_fa": "windup اصطلاح رفتار انتگرال‌گیر است، نه سیم‌پیچی فیزیکی.",
+      "context_en": "Anti-windup logic limits integrator accumulation."
+    },
+    {
+      "id": "cp-observability",
+      "domain": "control",
+      "term_en": "Observability",
+      "aliases_en": [
+        "state observability"
+      ],
+      "preferred_fa": [
+        "مشاهده‌پذیری"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "A property specifying whether the internal state can be inferred from available output and known inputs over time.",
+      "notes_fa": "در فضای حالت با اندازه‌گیری مستقیم تمام حالت‌ها یکی نیست.",
+      "context_en": "The observability matrix is full rank."
+    },
+    {
+      "id": "cp-open-loop",
+      "domain": "control",
+      "term_en": "Open-loop control",
+      "aliases_en": [
+        "open loop"
+      ],
+      "preferred_fa": [
+        "کنترل حلقه‌باز"
+      ],
+      "alternatives_fa": [
+        "کنترل بدون بازخورد"
+      ],
+      "definition_en": "Control action determined without measuring the output for correction.",
+      "notes_fa": "حلقه‌باز ممکن است از اندازه‌گیری ورودی یا جبران پیش‌خور استفاده کند.",
+      "context_en": "The actuator is driven by an open-loop controller."
+    },
+    {
+      "id": "cp-overshoot",
+      "domain": "control",
+      "term_en": "Overshoot",
+      "aliases_en": [
+        "peak overshoot"
+      ],
+      "preferred_fa": [
+        "فراجهش"
+      ],
+      "alternatives_fa": [
+        "بیش‌جهش"
+      ],
+      "definition_en": "The amount by which a transient response exceeds its final or reference value.",
+      "notes_fa": "واحد درصدی یا مطلق را حفظ کنید.",
+      "context_en": "The overshoot is below the design limit."
+    },
+    {
+      "id": "cp-phase-margin",
+      "domain": "control",
+      "term_en": "Phase margin",
+      "aliases_en": [
+        "phase-margin"
+      ],
+      "preferred_fa": [
+        "حاشیهٔ فاز"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "Angular distance from the critical phase at the unity loop-gain crossover, given a conventional negative-feedback loop.",
+      "notes_fa": "مقدار مثبت به‌تنهایی برای همه سامانه‌ها اثبات پایداری نیست.",
+      "context_en": "The phase margin increases with compensation."
+    },
+    {
+      "id": "cp-pid",
+      "domain": "control",
+      "term_en": "PID controller",
+      "aliases_en": [
+        "proportional-integral-derivative controller",
+        "PID"
+      ],
+      "preferred_fa": [
+        "کنترل‌کنندهٔ تناسبی–انتگرالی–مشتقی"
+      ],
+      "alternatives_fa": [
+        "کنترل‌کننده PID"
+      ],
+      "definition_en": "A controller combining proportional, integral and derivative actions on appropriate signals.",
+      "notes_fa": "در پیاده‌سازی عملی مشتق ممکن است روی خروجی اعمال شود؛ از فرض جزئیات خودداری کنید.",
+      "context_en": "The PID controller uses filtered derivative action."
+    },
+    {
+      "id": "cp-plant",
+      "domain": "control",
+      "term_en": "Plant",
+      "aliases_en": [
+        "process"
+      ],
+      "preferred_fa": [
+        "فرایند تحت کنترل",
+        "سامانهٔ تحت کنترل"
+      ],
+      "alternatives_fa": [
+        "پلنت"
+      ],
+      "definition_en": "The physical or mathematical system acted on by a controller.",
+      "notes_fa": "در متن کنترل، plant الزاماً کارخانه نیست؛ process نیز بسته به متن فرایند صنعتی است.",
+      "context_en": "The plant model includes motor inertia."
+    },
+    {
+      "id": "cp-pole",
+      "domain": "control",
+      "term_en": "Pole",
+      "aliases_en": [
+        "system pole"
+      ],
+      "preferred_fa": [
+        "قطب"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "A singularity of a rational transfer function where its value becomes unbounded, after removing cancellations.",
+      "notes_fa": "در سیستم‌های چندمتغیره تعریف قطب ممکن است نیازمند بررسی تحقق باشد.",
+      "context_en": "The pole moves into the right half-plane."
+    },
+    {
+      "id": "cp-setpoint",
+      "domain": "control",
+      "term_en": "Setpoint",
+      "aliases_en": [
+        "set point",
+        "reference value"
+      ],
+      "preferred_fa": [
+        "نقطهٔ تنظیم",
+        "مقدار مرجع"
+      ],
+      "alternatives_fa": [
+        "مقدار مطلوب"
+      ],
+      "definition_en": "A desired operating value against which a measured variable is compared.",
+      "notes_fa": "نقطه تنظیم با نقطه کار واقعی متفاوت است.",
+      "context_en": "The temperature setpoint is 40°C."
+    },
+    {
+      "id": "cp-settling-time",
+      "domain": "control",
+      "term_en": "Settling time",
+      "aliases_en": [
+        "settling-time"
+      ],
+      "preferred_fa": [
+        "زمان نشست"
+      ],
+      "alternatives_fa": [
+        "زمان استقرار"
+      ],
+      "definition_en": "Time after an input change at which the response enters and remains within a stated tolerance band.",
+      "notes_fa": "باند تحمل مثلاً دو درصد باید در متن مشخص باشد.",
+      "context_en": "Settling time is measured within a 2% band."
+    },
+    {
+      "id": "cp-stability",
+      "domain": "control",
+      "term_en": "Stability",
+      "aliases_en": [
+        "system stability"
+      ],
+      "preferred_fa": [
+        "پایداری"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "A property describing whether a system's behavior remains bounded or returns near an equilibrium under specified perturbations.",
+      "notes_fa": "نوع پایداری (BIBO، لیاپانوف یا مجانبی) را مطابق متن مشخص کنید.",
+      "context_en": "The stability criterion is evaluated for the linearized model."
+    },
+    {
+      "id": "cp-state-space",
+      "domain": "control",
+      "term_en": "State-space model",
+      "aliases_en": [
+        "state space",
+        "state-space representation"
+      ],
+      "preferred_fa": [
+        "مدل فضای حالت"
+      ],
+      "alternatives_fa": [
+        "نمایش فضای حالت"
+      ],
+      "definition_en": "A system representation using internal state variables and input/output equations.",
+      "notes_fa": "state به حالت سامانه اشاره دارد، نه وضعیت ظاهری دستگاه.",
+      "context_en": "A state-space model describes the coupled dynamics."
+    },
+    {
+      "id": "cp-steady-state-error",
+      "domain": "control",
+      "term_en": "Steady-state error",
+      "aliases_en": [
+        "steady state error"
+      ],
+      "preferred_fa": [
+        "خطای حالت ماندگار"
+      ],
+      "alternatives_fa": [
+        "خطای حالت پایدار"
+      ],
+      "definition_en": "The limiting tracking error after transients have decayed, when the limit exists.",
+      "notes_fa": "منظور خطای نهایی است، نه نویز لحظه‌ای.",
+      "context_en": "Integral action can reduce steady-state error."
+    },
+    {
+      "id": "cp-step-response",
+      "domain": "control",
+      "term_en": "Step response",
+      "aliases_en": [
+        "unit step response"
+      ],
+      "preferred_fa": [
+        "پاسخ پله"
+      ],
+      "alternatives_fa": [
+        "پاسخ به ورودی پله‌ای"
+      ],
+      "definition_en": "Output trajectory caused by applying a step input under specified initial conditions.",
+      "notes_fa": "step در اینجا پله است، نه مرحلهٔ اجرای فرایند.",
+      "context_en": "The step response shows a small overshoot."
+    },
+    {
+      "id": "cp-transfer-function",
+      "domain": "control",
+      "term_en": "Transfer function",
+      "aliases_en": [
+        "system transfer function"
+      ],
+      "preferred_fa": [
+        "تابع تبدیل"
+      ],
+      "alternatives_fa": [
+        "تابع انتقال"
+      ],
+      "definition_en": "For an LTI system, the ratio of transformed output to input under zero initial conditions.",
+      "notes_fa": "تابع تبدیل با بهره ثابت یکسان نیست؛ ممکن است تابع متغیر مختلط باشد.",
+      "context_en": "The transfer function has two poles."
+    },
+    {
+      "id": "cp-zero",
+      "domain": "control",
+      "term_en": "Zero",
+      "aliases_en": [
+        "transfer-function zero"
+      ],
+      "preferred_fa": [
+        "صفر تابع تبدیل"
+      ],
+      "alternatives_fa": [
+        "صفر"
+      ],
+      "definition_en": "A point at which a scalar transfer function vanishes, after removing cancellations.",
+      "notes_fa": "«صفر» بدون بافت ممکن است مقدار عددی یا آفست باشد.",
+      "context_en": "The zero affects the transient response."
+    },
+    {
+      "id": "cp-boundary-condition",
+      "domain": "electromagnetics",
+      "term_en": "Boundary condition",
+      "aliases_en": [
+        "interface condition"
+      ],
+      "preferred_fa": [
+        "شرط مرزی"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "A constraint on field values or their relations at a surface or interface, used to define a field solution.",
+      "notes_fa": "مرز ماده ممکن است به شروط تداوم و چگالی بار/جریان سطحی نیاز داشته باشد.",
+      "context_en": "Boundary conditions determine the permitted cavity modes."
+    },
+    {
+      "id": "cp-cutoff-frequency",
+      "domain": "electromagnetics",
+      "term_en": "Cutoff frequency",
+      "aliases_en": [
+        "cut-off frequency"
+      ],
+      "preferred_fa": [
+        "فرکانس قطع"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "A frequency marking a specified transition, such as propagation onset in a waveguide or a filter attenuation criterion.",
+      "notes_fa": "فرکانس قطع موج‌بر تعریف متفاوتی از −۳ dB فیلتر دارد.",
+      "context_en": "Below cutoff the selected waveguide mode is evanescent."
+    },
+    {
+      "id": "cp-displacement-current",
+      "domain": "electromagnetics",
+      "term_en": "Displacement current",
+      "aliases_en": [
+        "displacement-current density"
+      ],
+      "preferred_fa": [
+        "جریان جابه‌جایی"
+      ],
+      "alternatives_fa": [
+        "چگالی جریان جابه‌جایی"
+      ],
+      "definition_en": "Contribution from time variation of electric displacement to the Ampère–Maxwell equation.",
+      "notes_fa": "جریان جابه‌جایی لزوماً عبور حامل آزاد از عایق نیست؛ اگر density آمده واحد سطح حفظ شود.",
+      "context_en": "Displacement current closes the field equation across the capacitor gap."
+    },
+    {
+      "id": "cp-electric-displacement",
+      "domain": "electromagnetics",
+      "term_en": "Electric displacement field",
+      "aliases_en": [
+        "D field",
+        "electric flux density"
+      ],
+      "preferred_fa": [
+        "میدان جابه‌جایی الکتریکی"
+      ],
+      "alternatives_fa": [
+        "چگالی شار الکتریکی"
+      ],
+      "definition_en": "Macroscopic electric field quantity D that accounts for polarization and relates to free charge through Gauss's law.",
+      "notes_fa": "در محیط خطی همسانگرد D=εE؛ در حالت کلی رابطه متفاوت است.",
+      "context_en": "The normal component of electric displacement changes with free surface charge."
+    },
+    {
+      "id": "cp-electric-field",
+      "domain": "electromagnetics",
+      "term_en": "Electric field",
+      "aliases_en": [
+        "E field",
+        "electric field strength"
+      ],
+      "preferred_fa": [
+        "میدان الکتریکی"
+      ],
+      "alternatives_fa": [
+        "شدت میدان الکتریکی"
+      ],
+      "definition_en": "Vector field giving the electrostatic force per unit positive test charge at a point, generalized to time-dependent fields.",
+      "notes_fa": "با میدان جابه‌جایی D یا ولتاژ یکسان نیست؛ واحد معمول V/m است.",
+      "context_en": "The electric field is normal to the conductor surface."
+    },
+    {
+      "id": "cp-evanescent",
+      "domain": "electromagnetics",
+      "term_en": "Evanescent wave",
+      "aliases_en": [
+        "evanescent field"
+      ],
+      "preferred_fa": [
+        "موج میرا"
+      ],
+      "alternatives_fa": [
+        "میدان ناپاینده",
+        "موج اوانسنت"
+      ],
+      "definition_en": "A field pattern that decays exponentially in a specified spatial direction rather than propagating there in the usual sense.",
+      "notes_fa": "موج میرا الزاماً اتلاف انرژی در ماده ندارد؛ میدان نزدیک می‌تواند بدون جذب وجود داشته باشد.",
+      "context_en": "Evanescent fields extend into the lower-index region."
+    },
+    {
+      "id": "cp-impedance-matching",
+      "domain": "electromagnetics",
+      "term_en": "Impedance matching",
+      "aliases_en": [
+        "matched impedance"
+      ],
+      "preferred_fa": [
+        "تطبیق امپدانس"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "Selection or transformation of impedances to achieve a stated objective such as reduced reflection or maximum power transfer.",
+      "notes_fa": "تطبیق مزدوج و تطبیق امپدانس مشخصه همیشه یکسان نیستند.",
+      "context_en": "Impedance matching reduces transmission-line reflections."
+    },
+    {
+      "id": "cp-field-intensity",
+      "domain": "electromagnetics",
+      "term_en": "Magnetic field intensity",
+      "aliases_en": [
+        "H field",
+        "magnetizing field"
+      ],
+      "preferred_fa": [
+        "شدت میدان مغناطیسی"
+      ],
+      "alternatives_fa": [
+        "میدان مغناطیس‌کننده"
+      ],
+      "definition_en": "Macroscopic vector quantity H related to free current in Ampère's law.",
+      "notes_fa": "در مواد مغناطیسی B و H مستقل از تعریف ماده قابل جایگزینی نیستند.",
+      "context_en": "The H field is expressed in amperes per meter."
+    },
+    {
+      "id": "cp-magnetic-flux",
+      "domain": "electromagnetics",
+      "term_en": "Magnetic flux",
+      "aliases_en": [
+        "flux"
+      ],
+      "preferred_fa": [
+        "شار مغناطیسی"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "Surface integral of magnetic flux density through a specified oriented surface.",
+      "notes_fa": "flux بدون بافت ممکن است شار عمومی ذره، انرژی یا جرم باشد.",
+      "context_en": "Magnetic flux is measured in webers."
+    },
+    {
+      "id": "cp-flux-density",
+      "domain": "electromagnetics",
+      "term_en": "Magnetic flux density",
+      "aliases_en": [
+        "B field",
+        "magnetic induction"
+      ],
+      "preferred_fa": [
+        "چگالی شار مغناطیسی"
+      ],
+      "alternatives_fa": [
+        "القای مغناطیسی"
+      ],
+      "definition_en": "Vector quantity B appearing in the magnetic force law and magnetic flux.",
+      "notes_fa": "با شدت میدان مغناطیسی H اشتباه نشود؛ واحد تسلا است.",
+      "context_en": "Magnetic flux density peaks near the core gap."
+    },
+    {
+      "id": "cp-magnetization",
+      "domain": "electromagnetics",
+      "term_en": "Magnetization",
+      "aliases_en": [
+        "magnetic polarization"
+      ],
+      "preferred_fa": [
+        "مغناطش"
+      ],
+      "alternatives_fa": [
+        "مغناطیسی‌شدن"
+      ],
+      "definition_en": "Magnetic dipole moment per unit volume in a material.",
+      "notes_fa": "در بعضی قراردادها magnetic polarization با μ0M تعریف می‌شود؛ نماد و واحد متن را بررسی کنید.",
+      "context_en": "Magnetization remains nonzero at zero applied field."
+    },
+    {
+      "id": "cp-mode",
+      "domain": "electromagnetics",
+      "term_en": "Mode",
+      "aliases_en": [
+        "propagation mode"
+      ],
+      "preferred_fa": [
+        "مد"
+      ],
+      "alternatives_fa": [
+        "حالت انتشار"
+      ],
+      "definition_en": "A characteristic field pattern consistent with a structure's governing equations and boundary conditions.",
+      "notes_fa": "در کنترل mode می‌تواند وضعیت کاری یا مد ویژه دینامیکی باشد.",
+      "context_en": "The lowest-order propagation mode is excited."
+    },
+    {
+      "id": "cp-permeability",
+      "domain": "electromagnetics",
+      "term_en": "Permeability",
+      "aliases_en": [
+        "magnetic permeability"
+      ],
+      "preferred_fa": [
+        "تراوایی مغناطیسی"
+      ],
+      "alternatives_fa": [
+        "پرمابیلیته"
+      ],
+      "definition_en": "Material parameter or tensor describing the relation between magnetic flux density and field intensity under stated conditions.",
+      "notes_fa": "تراوایی به فرکانس، میدان و ماده وابسته است؛ نفوذپذیری سیال اصطلاح دیگری است.",
+      "context_en": "Core permeability decreases as saturation is approached."
+    },
+    {
+      "id": "cp-permittivity",
+      "domain": "electromagnetics",
+      "term_en": "Permittivity",
+      "aliases_en": [
+        "electric permittivity"
+      ],
+      "preferred_fa": [
+        "گذردهی الکتریکی"
+      ],
+      "alternatives_fa": [
+        "پرمیتیویته"
+      ],
+      "definition_en": "Material parameter or tensor relating electric displacement and electric field under stated conditions.",
+      "notes_fa": "گذردهی مطلق با گذردهی نسبی بی‌بُعد فرق دارد.",
+      "context_en": "The substrate permittivity affects wave velocity."
+    },
+    {
+      "id": "cp-polarization",
+      "domain": "electromagnetics",
+      "term_en": "Polarization",
+      "aliases_en": [
+        "electric polarization",
+        "wave polarization"
+      ],
+      "preferred_fa": [
+        "قطبش"
+      ],
+      "alternatives_fa": [
+        "قطبیدگی"
+      ],
+      "definition_en": "In dielectrics, dipole moment density; in waves, the orientation and evolution of the transverse field components.",
+      "notes_fa": "قطبش ماده و قطبش موج دو مفهوم مرتبط اما متفاوت‌اند؛ از بافت تشخیص دهید.",
+      "context_en": "Circular polarization describes a rotating transverse electric field."
+    },
+    {
+      "id": "cp-poynting-vector",
+      "domain": "electromagnetics",
+      "term_en": "Poynting vector",
+      "aliases_en": [
+        "Poynting flux"
+      ],
+      "preferred_fa": [
+        "بردار پوینتینگ"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "Vector describing electromagnetic energy flux density, commonly written E × H.",
+      "notes_fa": "برای میدان هارمونیک، متوسط زمانی با قرارداد فازور و مزدوج مختلط تعیین می‌شود.",
+      "context_en": "The Poynting vector points along energy flow."
+    },
+    {
+      "id": "cp-radiation-pattern",
+      "domain": "electromagnetics",
+      "term_en": "Radiation pattern",
+      "aliases_en": [
+        "antenna pattern"
+      ],
+      "preferred_fa": [
+        "الگوی تابش"
+      ],
+      "alternatives_fa": [
+        "نمودار تشعشع"
+      ],
+      "definition_en": "Angular distribution of an antenna's radiated field or power at specified frequency and polarization.",
+      "notes_fa": "نرمال‌سازی و نوع الگو (دامنه، توان، بهره) باید مشخص باشد.",
+      "context_en": "The radiation pattern has a broad main lobe."
+    },
+    {
+      "id": "cp-reflection-coefficient",
+      "domain": "electromagnetics",
+      "term_en": "Reflection coefficient",
+      "aliases_en": [
+        "reflection factor",
+        "gamma"
+      ],
+      "preferred_fa": [
+        "ضریب بازتاب"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "Ratio of reflected to incident wave amplitude at a defined reference plane and normalization.",
+      "notes_fa": "ضریب دامنه مختلط Γ با نسبت توان بازتابی |Γ|² در شرایط مناسب متفاوت است.",
+      "context_en": "The reflection coefficient is measured at the port."
+    },
+    {
+      "id": "cp-skin-depth",
+      "domain": "electromagnetics",
+      "term_en": "Skin depth",
+      "aliases_en": [
+        "penetration depth"
+      ],
+      "preferred_fa": [
+        "عمق پوستی"
+      ],
+      "alternatives_fa": [
+        "عمق نفوذ"
+      ],
+      "definition_en": "Characteristic distance over which a field amplitude decays to 1/e of its surface value in the standard conductor model.",
+      "notes_fa": "penetration depth در مواد ابررسانا و جذب نوری معانی دیگری دارد.",
+      "context_en": "Skin depth decreases with frequency in a good conductor."
+    },
+    {
+      "id": "cp-skin-effect",
+      "domain": "electromagnetics",
+      "term_en": "Skin effect",
+      "aliases_en": [
+        "skin-depth effect"
+      ],
+      "preferred_fa": [
+        "اثر پوستی"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "Redistribution of alternating current toward the surface of a conductor as frequency increases under typical conditions.",
+      "notes_fa": "با اثر مجاورت هادی‌های دیگر تفاوت دارد.",
+      "context_en": "Skin effect increases AC conductor resistance."
+    },
+    {
+      "id": "cp-standing-wave",
+      "domain": "electromagnetics",
+      "term_en": "Standing wave",
+      "aliases_en": [
+        "stationary wave"
+      ],
+      "preferred_fa": [
+        "موج ایستاده"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "A spatial field pattern with fixed nodes or extrema due to superposed counter-propagating waves.",
+      "notes_fa": "برای دامنه‌های نامساوی، گره کامل الزاماً ایجاد نمی‌شود.",
+      "context_en": "A standing wave forms between reflective boundaries."
+    },
+    {
+      "id": "cp-waveguide",
+      "domain": "electromagnetics",
+      "term_en": "Waveguide",
+      "aliases_en": [
+        "guided-wave structure"
+      ],
+      "preferred_fa": [
+        "موج‌بر"
+      ],
+      "alternatives_fa": [
+        "موجبر"
+      ],
+      "definition_en": "A structure that confines and guides electromagnetic waves along a defined direction.",
+      "notes_fa": "موج‌بر فلزی، دی‌الکتریک و نوری به‌لحاظ مدها و مرزها متفاوت‌اند.",
+      "context_en": "The rectangular waveguide supports a dominant mode."
+    },
+    {
+      "id": "semi-particle-count",
+      "domain": "fabrication",
+      "term_en": "airborne particle count",
+      "aliases_en": [
+        "particle counting",
+        "particle concentration"
+      ],
+      "preferred_fa": [
+        "شمارش ذرات هوابرد",
+        "غلظت تعدادی ذرات"
+      ],
+      "alternatives_fa": [
+        "شمار ذرات"
+      ],
+      "definition_en": "A measurement of the number of particles within a defined volume and size criterion.",
+      "notes_fa": "count ممکن است تعداد خام یا غلظت باشد؛ حجم نمونه و آستانه اندازه ضروری است.",
+      "context_en": "Cleanroom monitoring."
+    },
+    {
+      "id": "semi-anisotropic-etch",
+      "domain": "fabrication",
+      "term_en": "anisotropic etching",
+      "aliases_en": [
+        "anisotropic etch",
+        "directional etch"
+      ],
+      "preferred_fa": [
+        "اچ ناهمسانگرد"
+      ],
+      "alternatives_fa": [
+        "اچ جهت‌دار"
+      ],
+      "definition_en": "An etching process whose removal behavior depends on direction.",
+      "notes_fa": "جهت‌داری پلاسمایی و وابستگی به صفحات بلوری می‌توانند سازوکارهای متفاوت داشته باشند.",
+      "context_en": "Etch profile control."
+    },
+    {
+      "id": "semi-annealing",
+      "domain": "fabrication",
+      "term_en": "annealing",
+      "aliases_en": [
+        "thermal anneal",
+        "post-implant anneal"
+      ],
+      "preferred_fa": [
+        "بازپخت"
+      ],
+      "alternatives_fa": [
+        "آنیل"
+      ],
+      "definition_en": "A thermal treatment used to modify material structure, defects or electrical properties.",
+      "notes_fa": "الزاماً برای فعال‌سازی آلایش نیست؛ هدف فرایند را از متن تعیین کنید.",
+      "context_en": "Thermal processing."
+    },
+    {
+      "id": "semi-ald",
+      "domain": "fabrication",
+      "term_en": "atomic layer deposition",
+      "aliases_en": [
+        "ALD"
+      ],
+      "preferred_fa": [
+        "لایه‌نشانی لایه‌اتمی",
+        "لایه‌نشانی لایه‌اتمی (ALD)"
+      ],
+      "alternatives_fa": [
+        "رسوب‌دهی لایهٔ اتمی"
+      ],
+      "definition_en": "Film growth through separated, sequential surface reactions with self-limiting behavior in an appropriate process window.",
+      "notes_fa": "هر چرخه الزاماً یک تک‌لایهٔ هندسی کامل نمی‌سازد.",
+      "context_en": "Thin-film processing."
+    },
+    {
+      "id": "semi-cmp",
+      "domain": "fabrication",
+      "term_en": "chemical mechanical planarization",
+      "aliases_en": [
+        "chemical mechanical polishing",
+        "CMP"
+      ],
+      "preferred_fa": [
+        "هموارسازی شیمیایی–مکانیکی",
+        "هموارسازی شیمیایی–مکانیکی (CMP)"
+      ],
+      "alternatives_fa": [
+        "پولیش شیمیایی–مکانیکی"
+      ],
+      "definition_en": "Material removal through combined chemical action and mechanical polishing to control surface topography.",
+      "notes_fa": "planarization هدف هموارسازی و polishing عمل پولیش را برجسته می‌کند.",
+      "context_en": "Wafer processing."
+    },
+    {
+      "id": "semi-cvd",
+      "domain": "fabrication",
+      "term_en": "chemical vapor deposition",
+      "aliases_en": [
+        "CVD",
+        "chemical vapour deposition"
+      ],
+      "preferred_fa": [
+        "لایه‌نشانی شیمیایی از فاز بخار",
+        "لایه‌نشانی شیمیایی از فاز بخار (CVD)"
+      ],
+      "alternatives_fa": [
+        "رسوب‌دهی شیمیایی بخار"
+      ],
+      "definition_en": "Film growth through chemical reactions involving gaseous precursors.",
+      "notes_fa": "CVD خانوادهٔ روش‌هاست؛ شرایط و نرخ رشد وابسته به فرایند است.",
+      "context_en": "Thin-film processing."
+    },
+    {
+      "id": "semi-cleanroom",
+      "domain": "fabrication",
+      "term_en": "cleanroom",
+      "aliases_en": [
+        "clean room",
+        "controlled cleanroom"
+      ],
+      "preferred_fa": [
+        "اتاق تمیز",
+        "کلین‌روم"
+      ],
+      "alternatives_fa": [
+        "فضای پاک"
+      ],
+      "definition_en": "A controlled environment designed to limit specified contamination levels.",
+      "notes_fa": "کلاس هوابرد لزوماً پاکی مولکولی یا سطحی را تضمین نمی‌کند.",
+      "context_en": "Fabrication facilities."
+    },
+    {
+      "id": "semi-critical-dimension",
+      "domain": "fabrication",
+      "term_en": "critical dimension",
+      "aliases_en": [
+        "CD",
+        "critical-feature dimension"
+      ],
+      "preferred_fa": [
+        "بعد بحرانی",
+        "بعد بحرانی (CD)"
+      ],
+      "alternatives_fa": [
+        "اندازهٔ مشخصهٔ بحرانی"
+      ],
+      "definition_en": "A specified feature dimension used to assess patterning or process performance.",
+      "notes_fa": "CD هر الگو الزاماً طول گیت نیست؛ نام گره فناوری نیز نیست.",
+      "context_en": "Pattern metrology."
+    },
+    {
+      "id": "semi-crystal-orientation",
+      "domain": "fabrication",
+      "term_en": "crystallographic orientation",
+      "aliases_en": [
+        "wafer orientation",
+        "crystal orientation"
+      ],
+      "preferred_fa": [
+        "جهت‌گیری بلوری",
+        "جهت‌گیری ویفر"
+      ],
+      "alternatives_fa": [
+        "راستای بلوری"
+      ],
+      "definition_en": "The relationship of a crystal lattice to a defined surface or external coordinate frame.",
+      "notes_fa": "صفحه (hkl)، راستا [uvw] و جهت notch مفاهیم متفاوت‌اند.",
+      "context_en": "Wafer specifications."
+    },
+    {
+      "id": "semi-cz-growth",
+      "domain": "fabrication",
+      "term_en": "Czochralski growth",
+      "aliases_en": [
+        "Czochralski method",
+        "CZ growth"
+      ],
+      "preferred_fa": [
+        "رشد چوخرالسکی"
+      ],
+      "alternatives_fa": [
+        "روش کشش بلور از مذاب"
+      ],
+      "definition_en": "A crystal-growth method using a seed withdrawn from a melt under controlled conditions.",
+      "notes_fa": "نام فرایند است؛ شرایط عملیاتی به ماده و تجهیزات وابسته‌اند.",
+      "context_en": "Crystal preparation."
+    },
+    {
+      "id": "semi-depth-of-focus",
+      "domain": "fabrication",
+      "term_en": "depth of focus",
+      "aliases_en": [
+        "DOF",
+        "depth-of-focus"
+      ],
+      "preferred_fa": [
+        "عمق فوکوس"
+      ],
+      "alternatives_fa": [
+        "دامنهٔ عمق کانونی"
+      ],
+      "definition_en": "A range of substrate or image-plane positions over which imaging meets a specified criterion.",
+      "notes_fa": "با depth of field یا فاصلهٔ کانونی یکی نیست؛ قرارداد بازهٔ کامل/نیم‌بازه را بررسی کنید.",
+      "context_en": "Lithographic imaging."
+    },
+    {
+      "id": "semi-dopant-activation",
+      "domain": "fabrication",
+      "term_en": "dopant activation",
+      "aliases_en": [
+        "electrical activation",
+        "activation anneal"
+      ],
+      "preferred_fa": [
+        "فعال‌سازی آلاینده"
+      ],
+      "alternatives_fa": [
+        "فعال‌سازی الکتریکی دوپانت"
+      ],
+      "definition_en": "Conversion of introduced dopant atoms into configurations that contribute to the intended electrical behavior.",
+      "notes_fa": "غلظت کل آلاینده و غلظت فعال برابر فرض نشوند.",
+      "context_en": "Semiconductor process integration."
+    },
+    {
+      "id": "semi-resistivity",
+      "domain": "fabrication",
+      "term_en": "electrical resistivity",
+      "aliases_en": [
+        "resistivity",
+        "bulk resistivity"
+      ],
+      "preferred_fa": [
+        "مقاومت ویژهٔ الکتریکی"
+      ],
+      "alternatives_fa": [
+        "مقاومت مخصوص"
+      ],
+      "definition_en": "An intrinsic or effective material property relating electric field to current density in an appropriate model.",
+      "notes_fa": "با resistance یا sheet resistance یکسان نیست؛ واحد را بررسی کنید.",
+      "context_en": "Materials and wafer QC."
+    },
+    {
+      "id": "semi-esd",
+      "domain": "fabrication",
+      "term_en": "electrostatic discharge",
+      "aliases_en": [
+        "ESD"
+      ],
+      "preferred_fa": [
+        "تخلیهٔ الکترواستاتیکی",
+        "تخلیهٔ الکترواستاتیکی (ESD)"
+      ],
+      "alternatives_fa": [
+        "تخلیهٔ بار ساکن"
+      ],
+      "definition_en": "A transient discharge caused by accumulated electric charge between objects at different potentials.",
+      "notes_fa": "با ESA یا میدان الکترواستاتیکی پایا یکسان نیست.",
+      "context_en": "Contamination and device handling."
+    },
+    {
+      "id": "semi-selectivity",
+      "domain": "fabrication",
+      "term_en": "etch selectivity",
+      "aliases_en": [
+        "etching selectivity",
+        "selectivity"
+      ],
+      "preferred_fa": [
+        "انتخاب‌پذیری اچ"
+      ],
+      "alternatives_fa": [
+        "گزینش‌پذیری"
+      ],
+      "definition_en": "The ratio of removal rates for specified materials under a given etch process.",
+      "notes_fa": "صورت و مخرج نسبت و شرایط فرایند را بررسی کنید؛ selectivity در رسوب معنای دیگری دارد.",
+      "context_en": "Etch process characterization."
+    },
+    {
+      "id": "semi-etching",
+      "domain": "fabrication",
+      "term_en": "etching",
+      "aliases_en": [
+        "etch",
+        "material etching"
+      ],
+      "preferred_fa": [
+        "اچ‌کردن",
+        "اچ"
+      ],
+      "alternatives_fa": [
+        "حکاکی",
+        "برداشت ماده"
+      ],
+      "definition_en": "Selective or nonselective material removal using chemical or physical processes.",
+      "notes_fa": "با دایسینگ، پولیش یا حکاکی صرفاً مکانیکی یکسان نیست.",
+      "context_en": "Pattern transfer."
+    },
+    {
+      "id": "semi-ffu",
+      "domain": "fabrication",
+      "term_en": "fan filter unit",
+      "aliases_en": [
+        "fan-filter unit",
+        "FFU"
+      ],
+      "preferred_fa": [
+        "واحد فن و فیلتر",
+        "واحد فن و فیلتر (FFU)"
+      ],
+      "alternatives_fa": [
+        "فن فیلتر"
+      ],
+      "definition_en": "A modular fan-and-filter assembly circulating or supplying filtered air.",
+      "notes_fa": "نام تجهیز است؛ نرخ هوا و کارایی به مدل و شرایط وابسته‌اند.",
+      "context_en": "Cleanroom airflow."
+    },
+    {
+      "id": "semi-conformality",
+      "domain": "fabrication",
+      "term_en": "film conformality",
+      "aliases_en": [
+        "conformal coating",
+        "conformal deposition"
+      ],
+      "preferred_fa": [
+        "هم‌ریختی پوشش",
+        "هم‌شکلی پوشش"
+      ],
+      "alternatives_fa": [
+        "پوشش‌دهی هم‌شکل"
+      ],
+      "definition_en": "The degree to which a film follows three-dimensional surface contours with comparable local thickness.",
+      "notes_fa": "با یکنواختی ضخامت در صفحهٔ ویفر یکی نیست؛ «همسانگرد» بدون تعریف هندسی ممکن است مبهم باشد.",
+      "context_en": "Thin-film step coverage."
+    },
+    {
+      "id": "semi-film-uniformity",
+      "domain": "fabrication",
+      "term_en": "film thickness uniformity",
+      "aliases_en": [
+        "thickness uniformity",
+        "film uniformity"
+      ],
+      "preferred_fa": [
+        "یکنواختی ضخامت لایه"
+      ],
+      "alternatives_fa": [
+        "یکنواختی فیلم"
+      ],
+      "definition_en": "Spatial consistency of a specified film property over a defined area.",
+      "notes_fa": "یکنواختی ضخامت، ترکیب و مقاومت ورقه‌ای لزوماً هم‌معنی نیستند.",
+      "context_en": "Thin-film metrology."
+    },
+    {
+      "id": "semi-float-zone",
+      "domain": "fabrication",
+      "term_en": "float-zone growth",
+      "aliases_en": [
+        "float zone",
+        "FZ growth"
+      ],
+      "preferred_fa": [
+        "رشد ناحیهٔ شناور"
+      ],
+      "alternatives_fa": [
+        "روش منطقهٔ مذاب شناور"
+      ],
+      "definition_en": "A crystal-growth or purification approach using a moving localized molten zone without a crucible around that zone.",
+      "notes_fa": "با رشد چوخرالسکی یکی نیست.",
+      "context_en": "Silicon wafer manufacturing."
+    },
+    {
+      "id": "semi-implantation",
+      "domain": "fabrication",
+      "term_en": "ion implantation",
+      "aliases_en": [
+        "ion implant",
+        "implantation"
+      ],
+      "preferred_fa": [
+        "کاشت یونی"
+      ],
+      "alternatives_fa": [
+        "تزریق یون"
+      ],
+      "definition_en": "Introduction of energetic ions into a material to modify composition or other properties.",
+      "notes_fa": "implantation با injection حامل‌ها در عملکرد افزاره فرق دارد.",
+      "context_en": "Dopant processing."
+    },
+    {
+      "id": "semi-lift-off",
+      "domain": "fabrication",
+      "term_en": "lift-off",
+      "aliases_en": [
+        "liftoff",
+        "metal lift-off"
+      ],
+      "preferred_fa": [
+        "لیفت‌آف",
+        "برداشت لایهٔ اضافی"
+      ],
+      "alternatives_fa": [
+        "برداشت الگوی رسوبی"
+      ],
+      "definition_en": "A patterning method removing a temporary underlying mask together with unwanted overlying material.",
+      "notes_fa": "با release سازهٔ MEMS یا اچ مستقیم لایهٔ هدف یکی نیست.",
+      "context_en": "Pattern transfer."
+    },
+    {
+      "id": "semi-alignment",
+      "domain": "fabrication",
+      "term_en": "lithographic alignment",
+      "aliases_en": [
+        "mask alignment",
+        "wafer alignment",
+        "alignment"
+      ],
+      "preferred_fa": [
+        "هم‌ترازی لیتوگرافی",
+        "هم‌ترازی ماسک"
+      ],
+      "alternatives_fa": [
+        "تنظیم موقعیت"
+      ],
+      "definition_en": "Determining and adjusting relative positions of a pattern and a substrate or reference marks.",
+      "notes_fa": "overlay نتیجهٔ ثبت نسبی لایه‌هاست؛ alignment مرحلهٔ تنظیم است.",
+      "context_en": "Lithography."
+    },
+    {
+      "id": "semi-overlay",
+      "domain": "fabrication",
+      "term_en": "lithographic overlay",
+      "aliases_en": [
+        "overlay error",
+        "layer-to-layer overlay"
+      ],
+      "preferred_fa": [
+        "هم‌پوشانی لیتوگرافی",
+        "خطای ثبت لایه‌ها"
+      ],
+      "alternatives_fa": [
+        "اورلی"
+      ],
+      "definition_en": "The relative placement accuracy or measured misregistration between patterned layers.",
+      "notes_fa": "در برخی متن‌ها overlap هندسی و overlay متروژی متفاوت‌اند.",
+      "context_en": "Lithography metrology."
+    },
+    {
+      "id": "semi-lithography",
+      "domain": "fabrication",
+      "term_en": "lithography",
+      "aliases_en": [
+        "photolithography",
+        "optical lithography"
+      ],
+      "preferred_fa": [
+        "لیتوگرافی",
+        "طرح‌نگاری"
+      ],
+      "alternatives_fa": [
+        "نقش‌نگاری"
+      ],
+      "definition_en": "A pattern-definition process that creates a spatially structured mask or resist image for processing.",
+      "notes_fa": "photolithography نوری است؛ e-beam lithography الزاماً نوری نیست. «سنگ‌چاپ» برای چاپ سنتی است.",
+      "context_en": "Microfabrication patterning."
+    },
+    {
+      "id": "semi-yield",
+      "domain": "fabrication",
+      "term_en": "manufacturing yield",
+      "aliases_en": [
+        "die yield",
+        "wafer yield",
+        "yield"
+      ],
+      "preferred_fa": [
+        "بازده ساخت",
+        "بازده تولید"
+      ],
+      "alternatives_fa": [
+        "ییلد"
+      ],
+      "definition_en": "The fraction of evaluated items meeting a defined acceptance criterion.",
+      "notes_fa": "با بازده انرژی یا ظرفیت تولید یکی نیست؛ واحد پذیرش die، wafer یا lot مشخص شود.",
+      "context_en": "Manufacturing quality."
+    },
+    {
+      "id": "semi-mems",
+      "domain": "fabrication",
+      "term_en": "microelectromechanical systems",
+      "aliases_en": [
+        "MEMS",
+        "micro-electro-mechanical systems"
+      ],
+      "preferred_fa": [
+        "سامانه‌های میکروالکترومکانیکی",
+        "سامانه‌های میکروالکترومکانیکی (MEMS)"
+      ],
+      "alternatives_fa": [
+        "سامانه‌های ریزالکترومکانیکی"
+      ],
+      "definition_en": "Miniature systems integrating mechanical structures and electrical functionality or transduction.",
+      "notes_fa": "هر افزارهٔ الکترونیکی کوچک MEMS نیست؛ عملکرد مکانیکی یا تبدیل لازم است.",
+      "context_en": "Microsystems."
+    },
+    {
+      "id": "semi-miller-index",
+      "domain": "fabrication",
+      "term_en": "Miller indices",
+      "aliases_en": [
+        "Miller index",
+        "plane indices"
+      ],
+      "preferred_fa": [
+        "شاخص‌های میلر"
+      ],
+      "alternatives_fa": [
+        "اندیس‌های میلر"
+      ],
+      "definition_en": "A notation for crystallographic planes and related lattice directions using integer indices.",
+      "notes_fa": "پرانتز (hkl) برای صفحه و کروشه [uvw] برای راستا استفاده می‌شود؛ خانواده‌ها نشانهٔ جدا دارند.",
+      "context_en": "Crystallography."
+    },
+    {
+      "id": "semi-negative-resist",
+      "domain": "fabrication",
+      "term_en": "negative-tone resist",
+      "aliases_en": [
+        "negative photoresist",
+        "negative resist"
+      ],
+      "preferred_fa": [
+        "فوتورزیست منفی"
+      ],
+      "alternatives_fa": [
+        "مقاوم نوری با تون منفی"
+      ],
+      "definition_en": "A resist in which exposed regions become preferentially retained during the specified development process.",
+      "notes_fa": "لازم نیست سازوکار شیمیایی در همهٔ مواد یکسان باشد.",
+      "context_en": "Lithography."
+    },
+    {
+      "id": "semi-numerical-aperture",
+      "domain": "fabrication",
+      "term_en": "numerical aperture",
+      "aliases_en": [
+        "NA"
+      ],
+      "preferred_fa": [
+        "گشودگی عددی"
+      ],
+      "alternatives_fa": [
+        "دهانهٔ عددی"
+      ],
+      "definition_en": "An optical collecting or focusing parameter relating refractive index and ray-angle extent.",
+      "notes_fa": "NA در آلایش می‌تواند N_A غلظت پذیرنده باشد؛ زمینهٔ اپتیکی لازم است.",
+      "context_en": "Projection optics."
+    },
+    {
+      "id": "semi-photoresist",
+      "domain": "fabrication",
+      "term_en": "photoresist",
+      "aliases_en": [
+        "photo-sensitive resist",
+        "resist"
+      ],
+      "preferred_fa": [
+        "فوتورزیست",
+        "مقاوم نوری"
+      ],
+      "alternatives_fa": [
+        "رزین حساس به نور"
+      ],
+      "definition_en": "A light-sensitive material whose exposure changes its development behavior.",
+      "notes_fa": "resist می‌تواند مادهٔ مقاوم حساس به الکترون نیز باشد؛ photo نوع نوری را تعیین می‌کند.",
+      "context_en": "Optical lithography."
+    },
+    {
+      "id": "semi-pvd",
+      "domain": "fabrication",
+      "term_en": "physical vapor deposition",
+      "aliases_en": [
+        "PVD",
+        "physical vapour deposition"
+      ],
+      "preferred_fa": [
+        "لایه‌نشانی فیزیکی از فاز بخار",
+        "لایه‌نشانی فیزیکی از فاز بخار (PVD)"
+      ],
+      "alternatives_fa": [
+        "رسوب‌دهی فیزیکی بخار"
+      ],
+      "definition_en": "A family of processes transferring material from a physical source to a substrate through a vapor-phase route.",
+      "notes_fa": "نام خانواده است و نوع تبخیر یا sputtering باید مشخص شود.",
+      "context_en": "Thin-film equipment."
+    },
+    {
+      "id": "semi-positive-resist",
+      "domain": "fabrication",
+      "term_en": "positive-tone resist",
+      "aliases_en": [
+        "positive photoresist",
+        "positive resist"
+      ],
+      "preferred_fa": [
+        "فوتورزیست مثبت"
+      ],
+      "alternatives_fa": [
+        "مقاوم نوری با تون مثبت"
+      ],
+      "definition_en": "A resist in which exposed regions are preferentially removed during the specified development process.",
+      "notes_fa": "تصویر نهایی انتقال الگو به ماسک و فرایند پس از ظهور نیز وابسته است.",
+      "context_en": "Lithography."
+    },
+    {
+      "id": "semi-metrology",
+      "domain": "fabrication",
+      "term_en": "process metrology",
+      "aliases_en": [
+        "semiconductor metrology",
+        "metrology"
+      ],
+      "preferred_fa": [
+        "متروژی فرایند",
+        "اندازه‌شناسی"
+      ],
+      "alternatives_fa": [
+        "اندازه‌گیری فرایند"
+      ],
+      "definition_en": "Measurement methods and associated uncertainty used to assess materials, dimensions or process results.",
+      "notes_fa": "metrology صرفاً بازرسی بصری نیست؛ معیار و عدم قطعیت مهم‌اند.",
+      "context_en": "Fabrication quality control."
+    },
+    {
+      "id": "semi-reticle",
+      "domain": "fabrication",
+      "term_en": "reticle",
+      "aliases_en": [
+        "photomask",
+        "projection mask"
+      ],
+      "preferred_fa": [
+        "رتیکل",
+        "ماسک الگو"
+      ],
+      "alternatives_fa": [
+        "ماسک نوری"
+      ],
+      "definition_en": "A patterned object imaged by a lithographic exposure system.",
+      "notes_fa": "reticle معمولاً ماسک در سامانهٔ projection است؛ همهٔ ماسک‌ها reticle نیستند.",
+      "context_en": "Lithographic tools."
+    },
+    {
+      "id": "semi-sacrificial-layer",
+      "domain": "fabrication",
+      "term_en": "sacrificial layer",
+      "aliases_en": [
+        "release layer",
+        "sacrificial film"
+      ],
+      "preferred_fa": [
+        "لایهٔ قربانی"
+      ],
+      "alternatives_fa": [
+        "لایهٔ فداشونده"
+      ],
+      "definition_en": "A temporary material intentionally removed to create a gap or free a structure.",
+      "notes_fa": "release layer همیشه دقیقاً sacrificial نیست؛ عملکرد مکانیکی و نوع ماده را بررسی کنید.",
+      "context_en": "Surface micromachining."
+    },
+    {
+      "id": "semi-segregation-coefficient",
+      "domain": "fabrication",
+      "term_en": "segregation coefficient",
+      "aliases_en": [
+        "partition coefficient",
+        "distribution coefficient"
+      ],
+      "preferred_fa": [
+        "ضریب جدایش"
+      ],
+      "alternatives_fa": [
+        "ضریب توزیع"
+      ],
+      "definition_en": "A ratio of impurity concentrations between designated phases or regions, often solid and liquid at an interface.",
+      "notes_fa": "ترتیب صورت و مخرج و حالت تعادل را بررسی کنید.",
+      "context_en": "Crystal growth and impurity distribution."
+    },
+    {
+      "id": "semi-packaging",
+      "domain": "fabrication",
+      "term_en": "semiconductor packaging",
+      "aliases_en": [
+        "chip packaging",
+        "IC packaging"
+      ],
+      "preferred_fa": [
+        "بسته‌بندی نیمه‌رسانا",
+        "بسته‌بندی تراشه"
+      ],
+      "alternatives_fa": [
+        "پکیجینگ"
+      ],
+      "definition_en": "Assembly providing device protection, connections and other functions required by the application.",
+      "notes_fa": "package می‌تواند مجموعهٔ بسته یا محفظه باشد؛ بسته‌بندی فقط ظاهری نیست.",
+      "context_en": "Back-end integration."
+    },
+    {
+      "id": "semi-wafer",
+      "domain": "fabrication",
+      "term_en": "semiconductor wafer",
+      "aliases_en": [
+        "wafer",
+        "silicon wafer"
+      ],
+      "preferred_fa": [
+        "ویفر نیمه‌رسانا",
+        "ویفر"
+      ],
+      "alternatives_fa": [
+        "برگهٔ نیمه‌رسانا"
+      ],
+      "definition_en": "A typically thin, flat semiconductor substrate used for device fabrication.",
+      "notes_fa": "wafer در غذا به ویفر خوراکی گفته می‌شود؛ قرینهٔ فب ضروری است.",
+      "context_en": "Substrates and fabrication."
+    },
+    {
+      "id": "semi-sheet-resistance",
+      "domain": "fabrication",
+      "term_en": "sheet resistance",
+      "aliases_en": [
+        "sheet resistivity",
+        "R_s"
+      ],
+      "preferred_fa": [
+        "مقاومت ورقه‌ای"
+      ],
+      "alternatives_fa": [
+        "مقاومت صفحه‌ای"
+      ],
+      "definition_en": "Resistance per square of a thin conducting layer in a specified measurement geometry.",
+      "notes_fa": "مقاومت ورقه‌ای با مقاومت ویژهٔ حجمی تفاوت دارد؛ Ω/□ را با Ω·m اشتباه نگیرید.",
+      "context_en": "Thin-film metrology."
+    },
+    {
+      "id": "semi-ingot",
+      "domain": "fabrication",
+      "term_en": "single-crystal ingot",
+      "aliases_en": [
+        "ingot",
+        "crystal boule"
+      ],
+      "preferred_fa": [
+        "شمش تک‌بلور",
+        "شمش بلوری"
+      ],
+      "alternatives_fa": [
+        "بول بلوری"
+      ],
+      "definition_en": "A bulk crystal body from which wafers can be prepared.",
+      "notes_fa": "boule در بعضی مواد شکل یا اندازهٔ خاصی دارد؛ تک‌بلور بودن همواره فرض نشود.",
+      "context_en": "Crystal growth and wafer preparation."
+    },
+    {
+      "id": "semi-spin-coating",
+      "domain": "fabrication",
+      "term_en": "spin coating",
+      "aliases_en": [
+        "spin-coating",
+        "spin coat"
+      ],
+      "preferred_fa": [
+        "پوشش‌دهی چرخشی"
+      ],
+      "alternatives_fa": [
+        "لایه‌نشانی چرخشی"
+      ],
+      "definition_en": "Formation of a coating by spreading a liquid over a rotating substrate.",
+      "notes_fa": "با sputtering یا deposition بخاری متفاوت است.",
+      "context_en": "Resist coating."
+    },
+    {
+      "id": "semi-sputtering",
+      "domain": "fabrication",
+      "term_en": "sputtering",
+      "aliases_en": [
+        "sputter deposition",
+        "magnetron sputtering"
+      ],
+      "preferred_fa": [
+        "کندوپاش",
+        "اسپاترینگ"
+      ],
+      "alternatives_fa": [
+        "پاشش یونی"
+      ],
+      "definition_en": "Ejection of target material by energetic particle bombardment, often used for deposition.",
+      "notes_fa": "magnetron sputtering زیرگونه‌ای از sputtering است؛ با spray coating یکسان نیست.",
+      "context_en": "Physical vapor deposition."
+    },
+    {
+      "id": "semi-step-coverage",
+      "domain": "fabrication",
+      "term_en": "step coverage",
+      "aliases_en": [
+        "sidewall coverage",
+        "bottom coverage"
+      ],
+      "preferred_fa": [
+        "پوشش پله",
+        "پوشش دیواره"
+      ],
+      "alternatives_fa": [
+        "پوشش ناهمواری"
+      ],
+      "definition_en": "A thickness comparison between locations on a topographical feature and a reference surface.",
+      "notes_fa": "sidewall و bottom دو نسبت جدا هستند؛ تعریف باید مشخص شود.",
+      "context_en": "Thin-film topology."
+    },
+    {
+      "id": "semi-roughness",
+      "domain": "fabrication",
+      "term_en": "surface roughness",
+      "aliases_en": [
+        "roughness",
+        "microroughness"
+      ],
+      "preferred_fa": [
+        "زبری سطح"
+      ],
+      "alternatives_fa": [
+        "ناهمواری سطح"
+      ],
+      "definition_en": "Small-scale variation in surface height over a specified measurement area and spatial bandwidth.",
+      "notes_fa": "با انحنای کلی و تابیدگی متفاوت است؛ Ra و Rq یکسان نیستند.",
+      "context_en": "Surface metrology."
+    },
+    {
+      "id": "semi-thermal-oxidation",
+      "domain": "fabrication",
+      "term_en": "thermal oxidation",
+      "aliases_en": [
+        "silicon oxidation",
+        "oxide growth"
+      ],
+      "preferred_fa": [
+        "اکسیداسیون حرارتی",
+        "رشد اکسید"
+      ],
+      "alternatives_fa": [
+        "اکسایش حرارتی"
+      ],
+      "definition_en": "Formation of an oxide by reaction of substrate material with an oxidizing environment at elevated temperature.",
+      "notes_fa": "oxidation و deposition اکسید از نظر مصرف زیرلایه تفاوت دارند.",
+      "context_en": "Thermal processing."
+    },
+    {
+      "id": "semi-deposition",
+      "domain": "fabrication",
+      "term_en": "thin-film deposition",
+      "aliases_en": [
+        "film deposition",
+        "deposition"
+      ],
+      "preferred_fa": [
+        "لایه‌نشانی",
+        "رسوب‌دهی فیلم نازک"
+      ],
+      "alternatives_fa": [
+        "نشاندن لایه"
+      ],
+      "definition_en": "Addition of material to form a film on a substrate.",
+      "notes_fa": "رشد اکسید حرارتی بخشی از زیرلایه را مصرف می‌کند و با لایه‌نشانی ساده متفاوت است.",
+      "context_en": "Thin-film processing."
+    },
+    {
+      "id": "semi-ttv",
+      "domain": "fabrication",
+      "term_en": "total thickness variation",
+      "aliases_en": [
+        "TTV",
+        "total-thickness variation"
+      ],
+      "preferred_fa": [
+        "تغییرات کلی ضخامت",
+        "تغییرات کلی ضخامت (TTV)"
+      ],
+      "alternatives_fa": [
+        "اختلاف بیشینه و کمینهٔ ضخامت"
+      ],
+      "definition_en": "The difference between maximum and minimum substrate thickness within a specified measured region.",
+      "notes_fa": "با bow یا warp یکی نیست؛ تعریف ناحیه و حذف لبه مهم است.",
+      "context_en": "Wafer metrology."
+    },
+    {
+      "id": "semi-upw",
+      "domain": "fabrication",
+      "term_en": "ultrapure water",
+      "aliases_en": [
+        "ultra-pure water",
+        "UPW"
+      ],
+      "preferred_fa": [
+        "آب فوق‌خالص",
+        "آب فوق‌خالص (UPW)"
+      ],
+      "alternatives_fa": [
+        "آب با خلوص بسیار بالا"
+      ],
+      "definition_en": "Water processed to meet stringent, specified impurity criteria for sensitive applications.",
+      "notes_fa": "DI water یا آب دیونیزه لزوماً همهٔ معیارهای UPW را برآورده نمی‌کند.",
+      "context_en": "Fabrication utilities."
+    },
+    {
+      "id": "semi-bow",
+      "domain": "fabrication",
+      "term_en": "wafer bow",
+      "aliases_en": [
+        "bow"
+      ],
+      "preferred_fa": [
+        "خمیدگی ویفر"
+      ],
+      "alternatives_fa": [
+        "خمش ویفر"
+      ],
+      "definition_en": "A measure of center displacement of a wafer reference surface relative to a specified reference plane.",
+      "notes_fa": "bow در مکانیک عمومی خمش است؛ جهت علامت و مرجع در استانداردهای متروژی تعیین می‌شود.",
+      "context_en": "Wafer shape measurement."
+    },
+    {
+      "id": "semi-dicing",
+      "domain": "fabrication",
+      "term_en": "wafer dicing",
+      "aliases_en": [
+        "die singulation",
+        "dicing"
+      ],
+      "preferred_fa": [
+        "برش ویفر",
+        "جداسازی دای"
+      ],
+      "alternatives_fa": [
+        "دایسینگ"
+      ],
+      "definition_en": "Separation of processed wafer regions into individual dies.",
+      "notes_fa": "با pattern etching یا بریدن ویفر از شمش اشتباه نشود.",
+      "context_en": "Back-end processing."
+    },
+    {
+      "id": "semi-warp",
+      "domain": "fabrication",
+      "term_en": "wafer warp",
+      "aliases_en": [
+        "warp"
+      ],
+      "preferred_fa": [
+        "تابیدگی ویفر"
+      ],
+      "alternatives_fa": [
+        "وارپ ویفر"
+      ],
+      "definition_en": "The range of deviations of a specified wafer surface from a reference plane under defined measurement conditions.",
+      "notes_fa": "با ضخامت و زبری سطح یکسان نیست؛ روش مرجع‌گیری مهم است.",
+      "context_en": "Wafer flatness and handling."
+    },
+    {
+      "id": "semi-wire-bonding",
+      "domain": "fabrication",
+      "term_en": "wire bonding",
+      "aliases_en": [
+        "wire bond",
+        "bond wire"
+      ],
+      "preferred_fa": [
+        "اتصال سیمی",
+        "وایرباندینگ"
+      ],
+      "alternatives_fa": [
+        "سیم‌باندینگ"
+      ],
+      "definition_en": "Formation of fine wire interconnections between designated conductive pads.",
+      "notes_fa": "bond wire خود سیم و wire bonding فرایند اتصال است.",
+      "context_en": "Packaging and assembly."
+    },
+    {
+      "id": "cp-adjustment",
+      "domain": "measurement",
+      "term_en": "Adjustment",
+      "aliases_en": [
+        "instrument adjustment"
+      ],
+      "preferred_fa": [
+        "تنظیم دستگاه"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "An operation that changes instrument behavior so indications better meet specified requirements.",
+      "notes_fa": "بعد از تنظیم ممکن است کالیبراسیون مجدد لازم باشد.",
+      "context_en": "The zero adjustment was performed before calibration."
+    },
+    {
+      "id": "cp-aliasing",
+      "domain": "measurement",
+      "term_en": "Aliasing",
+      "aliases_en": [
+        "frequency aliasing"
+      ],
+      "preferred_fa": [
+        "علیاسینگ"
+      ],
+      "alternatives_fa": [
+        "هم‌پوشانی طیفی",
+        "تاخوردگی طیفی"
+      ],
+      "definition_en": "Indistinguishability of signal components that map to the same sampled sequence under a given sampling arrangement.",
+      "notes_fa": "فیلتر ضدعلیاس و نرخ مناسب پیش از نمونه‌برداری اهمیت دارند.",
+      "context_en": "An anti-alias filter reduces high-frequency components."
+    },
+    {
+      "id": "cp-calibration",
+      "domain": "measurement",
+      "term_en": "Calibration",
+      "aliases_en": [
+        "instrument calibration"
+      ],
+      "preferred_fa": [
+        "کالیبراسیون",
+        "واسنجی"
+      ],
+      "alternatives_fa": [
+        "درجه‌بندی"
+      ],
+      "definition_en": "Establishing a relation between reference quantity values and instrument indications under specified conditions.",
+      "notes_fa": "کالیبراسیون الزاماً تنظیم یا تعمیر دستگاه نیست.",
+      "context_en": "Calibration uses a traceable voltage reference."
+    },
+    {
+      "id": "cp-drift",
+      "domain": "measurement",
+      "term_en": "Drift",
+      "aliases_en": [
+        "instrument drift",
+        "zero drift"
+      ],
+      "preferred_fa": [
+        "رانش"
+      ],
+      "alternatives_fa": [
+        "دریفت"
+      ],
+      "definition_en": "Gradual change in indication or instrument characteristics over time or conditions without the corresponding measurand change.",
+      "notes_fa": "رانش زمانی دستگاه با ناحیه رانش نیمه‌هادی متفاوت است.",
+      "context_en": "Long-term thermal drift shifts the baseline."
+    },
+    {
+      "id": "cp-expanded-uncertainty",
+      "domain": "measurement",
+      "term_en": "Expanded uncertainty",
+      "aliases_en": [
+        "expanded measurement uncertainty"
+      ],
+      "preferred_fa": [
+        "عدم قطعیت گسترده"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "Combined standard uncertainty multiplied by a stated coverage factor.",
+      "notes_fa": "ضریب پوشش k و فرض پوشش را همراه مقدار بیان کنید.",
+      "context_en": "The expanded uncertainty uses a coverage factor of two."
+    },
+    {
+      "id": "cp-hysteresis",
+      "domain": "measurement",
+      "term_en": "Hysteresis",
+      "aliases_en": [
+        "sensor hysteresis"
+      ],
+      "preferred_fa": [
+        "پسماند"
+      ],
+      "alternatives_fa": [
+        "هیسترزیس"
+      ],
+      "definition_en": "Dependence of a system or sensor indication on the history or direction of the input.",
+      "notes_fa": "پسماند حسگر با حلقه مغناطیسی یا خطای بازگشت مکانیکی بافت‌های مختلف دارد.",
+      "context_en": "The up-sweep and down-sweep curves reveal hysteresis."
+    },
+    {
+      "id": "cp-linearity",
+      "domain": "measurement",
+      "term_en": "Linearity",
+      "aliases_en": [
+        "sensor linearity"
+      ],
+      "preferred_fa": [
+        "خطی‌بودن"
+      ],
+      "alternatives_fa": [
+        "خطینگی"
+      ],
+      "definition_en": "Degree to which a specified input-output relation follows a straight-line model over a range.",
+      "notes_fa": "خطای غیرخطی‌بودن به خط مرجع انتخاب‌شده وابسته است.",
+      "context_en": "Linearity is assessed over the specified pressure range."
+    },
+    {
+      "id": "cp-measurand",
+      "domain": "measurement",
+      "term_en": "Measurand",
+      "aliases_en": [
+        "quantity intended to be measured"
+      ],
+      "preferred_fa": [
+        "کمیت مورد اندازه‌گیری"
+      ],
+      "alternatives_fa": [
+        "اندازه‌ده"
+      ],
+      "definition_en": "The quantity specifically intended to be measured.",
+      "notes_fa": "اندازه‌گیر یا حسگر نیست؛ تعریف دقیق کمیت و شرایط ضروری است.",
+      "context_en": "The measurand is the average film thickness over the defined area."
+    },
+    {
+      "id": "cp-measurement",
+      "domain": "measurement",
+      "term_en": "Measurement",
+      "aliases_en": [
+        "measurement process"
+      ],
+      "preferred_fa": [
+        "اندازه‌گیری"
+      ],
+      "alternatives_fa": [
+        "سنجش"
+      ],
+      "definition_en": "Experimental process of obtaining one or more values attributable to a quantity.",
+      "notes_fa": "نتیجه اندازه‌گیری به روش، شرایط و برآورد عدم قطعیت وابسته است.",
+      "context_en": "The measurement is repeated under controlled conditions."
+    },
+    {
+      "id": "cp-accuracy",
+      "domain": "measurement",
+      "term_en": "Measurement accuracy",
+      "aliases_en": [
+        "accuracy"
+      ],
+      "preferred_fa": [
+        "درستی اندازه‌گیری"
+      ],
+      "alternatives_fa": [
+        "صحت اندازه‌گیری"
+      ],
+      "definition_en": "Closeness between a measured quantity value and a reference or true quantity value in the intended conceptual sense.",
+      "notes_fa": "accuracy با precision فرق دارد و معمولاً یک ویژگی کیفی است؛ مشخصه سازنده را مطابق تعریفش نقل کنید.",
+      "context_en": "Accuracy is limited by systematic effects."
+    },
+    {
+      "id": "cp-bandwidth",
+      "domain": "measurement",
+      "term_en": "Measurement bandwidth",
+      "aliases_en": [
+        "instrument bandwidth",
+        "bandwidth"
+      ],
+      "preferred_fa": [
+        "پهنای باند اندازه‌گیری"
+      ],
+      "alternatives_fa": [
+        "پهنای باند"
+      ],
+      "definition_en": "Frequency interval over which a stated response or measurement performance criterion is met.",
+      "notes_fa": "بازه فرکانسی با نرخ نمونه‌برداری و نرخ انتقال داده یکی نیست.",
+      "context_en": "The probe bandwidth limits fast-edge measurements."
+    },
+    {
+      "id": "cp-bias",
+      "domain": "measurement",
+      "term_en": "Measurement bias",
+      "aliases_en": [
+        "systematic bias"
+      ],
+      "preferred_fa": [
+        "اریبی اندازه‌گیری"
+      ],
+      "alternatives_fa": [
+        "بایاس اندازه‌گیری"
+      ],
+      "definition_en": "An estimate of systematic measurement error relative to a stated reference.",
+      "notes_fa": "در الکترونیک bias به ولتاژ/جریان بایاس نیز اشاره دارد.",
+      "context_en": "A temperature-dependent bias appears in the readings."
+    },
+    {
+      "id": "cp-precision",
+      "domain": "measurement",
+      "term_en": "Measurement precision",
+      "aliases_en": [
+        "precision"
+      ],
+      "preferred_fa": [
+        "دقت تکرارپذیری",
+        "دقت اندازه‌گیری"
+      ],
+      "alternatives_fa": [
+        "همخوانی اندازه‌گیری"
+      ],
+      "definition_en": "Closeness of agreement among repeated indications under stated measurement conditions.",
+      "notes_fa": "مقادیر بسیار همخوان ممکن است همگی بایاس داشته باشند؛ برابر accuracy نیست.",
+      "context_en": "Precision improves when short-term noise decreases."
+    },
+    {
+      "id": "cp-uncertainty",
+      "domain": "measurement",
+      "term_en": "Measurement uncertainty",
+      "aliases_en": [
+        "uncertainty"
+      ],
+      "preferred_fa": [
+        "عدم قطعیت اندازه‌گیری"
+      ],
+      "alternatives_fa": [
+        "نااطمینانی اندازه‌گیری"
+      ],
+      "definition_en": "Nonnegative description of the dispersion of values attributed to a measurand based on available information.",
+      "notes_fa": "عدم قطعیت با خطای شناخته‌شده یا صرفاً انحراف معیار یکسان نیست.",
+      "context_en": "The reported uncertainty includes calibration contributions."
+    },
+    {
+      "id": "cp-traceability",
+      "domain": "measurement",
+      "term_en": "Metrological traceability",
+      "aliases_en": [
+        "measurement traceability",
+        "traceability"
+      ],
+      "preferred_fa": [
+        "ردیابی‌پذیری اندازه‌شناختی"
+      ],
+      "alternatives_fa": [
+        "ردیابی اندازه‌گیری"
+      ],
+      "definition_en": "Property of a result related to a reference through a documented unbroken calibration chain contributing uncertainty.",
+      "notes_fa": "ردیابی‌پذیری اندازه‌شناختی با رهگیری شماره سریال یا تاریخچه فایل فرق دارد.",
+      "context_en": "The result is traceable through the calibration chain."
+    },
+    {
+      "id": "cp-offset",
+      "domain": "measurement",
+      "term_en": "Offset",
+      "aliases_en": [
+        "zero offset"
+      ],
+      "preferred_fa": [
+        "آفست",
+        "انحراف نقطهٔ صفر"
+      ],
+      "alternatives_fa": [
+        "انحراف صفر"
+      ],
+      "definition_en": "Additive difference between an expected baseline and the indicated output, under defined conditions.",
+      "notes_fa": "offset در پردازش تصویر یا فایل می‌تواند جابه‌جایی مکانی یا بایتی باشد.",
+      "context_en": "The sensor offset is measured with zero input."
+    },
+    {
+      "id": "cp-repeatability",
+      "domain": "measurement",
+      "term_en": "Repeatability",
+      "aliases_en": [
+        "measurement repeatability"
+      ],
+      "preferred_fa": [
+        "تکرارپذیری"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "Precision under closely repeated conditions such as method, instrument, operator and short time interval.",
+      "notes_fa": "تجدیدپذیری شرایط متفاوتی را پوشش می‌دهد.",
+      "context_en": "Repeatability is determined from repeated readings."
+    },
+    {
+      "id": "cp-reproducibility",
+      "domain": "measurement",
+      "term_en": "Reproducibility",
+      "aliases_en": [
+        "measurement reproducibility"
+      ],
+      "preferred_fa": [
+        "بازتولیدپذیری"
+      ],
+      "alternatives_fa": [
+        "تجدیدپذیری"
+      ],
+      "definition_en": "Precision evaluated under stated changed conditions, such as different laboratories or operators.",
+      "notes_fa": "در محاسبات علمی reproducibility ممکن است به بازاجرای کد و داده اشاره کند.",
+      "context_en": "The interlaboratory study evaluates reproducibility."
+    },
+    {
+      "id": "cp-resolution",
+      "domain": "measurement",
+      "term_en": "Resolution",
+      "aliases_en": [
+        "instrument resolution",
+        "display resolution"
+      ],
+      "preferred_fa": [
+        "تفکیک‌پذیری"
+      ],
+      "alternatives_fa": [
+        "وضوح"
+      ],
+      "definition_en": "Smallest change in a measured quantity producing a perceptible or distinguishable change in indication under stated conditions.",
+      "notes_fa": "تفکیک‌پذیری نمایشگر یا ADC معادل درستی اندازه‌گیری نیست.",
+      "context_en": "The digital meter resolution is one microvolt."
+    },
+    {
+      "id": "cp-sampling-rate",
+      "domain": "measurement",
+      "term_en": "Sampling rate",
+      "aliases_en": [
+        "sample rate",
+        "sampling frequency"
+      ],
+      "preferred_fa": [
+        "نرخ نمونه‌برداری"
+      ],
+      "alternatives_fa": [
+        "فرکانس نمونه‌برداری"
+      ],
+      "definition_en": "Number of samples taken per unit time for a regularly sampled signal.",
+      "notes_fa": "نرخ نمونه‌برداری لزوماً پهنای باند آنالوگ نیست.",
+      "context_en": "The sampling rate is set above the required signal bandwidth."
+    },
+    {
+      "id": "cp-sensitivity",
+      "domain": "measurement",
+      "term_en": "Sensitivity",
+      "aliases_en": [
+        "measurement sensitivity"
+      ],
+      "preferred_fa": [
+        "حساسیت"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "Ratio of change in indication to corresponding change in the measured quantity, locally or over a specified range.",
+      "notes_fa": "حساسیت با آشکارسازی کمترین سیگنال یا تفکیک‌پذیری مترادف نیست.",
+      "context_en": "The sensor sensitivity is given in volts per pascal."
+    },
+    {
+      "id": "cp-standard-uncertainty",
+      "domain": "measurement",
+      "term_en": "Standard uncertainty",
+      "aliases_en": [
+        "standard measurement uncertainty"
+      ],
+      "preferred_fa": [
+        "عدم قطعیت استاندارد"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "Measurement uncertainty expressed as a standard deviation.",
+      "notes_fa": "استاندارد در این عبارت شکل آماری بیان کمیت است، نه استاندارد رسمی دستگاه.",
+      "context_en": "The standard uncertainty is propagated through the model."
+    },
+    {
+      "id": "cp-active-power",
+      "domain": "power",
+      "term_en": "Active power",
+      "aliases_en": [
+        "real power",
+        "true power"
+      ],
+      "preferred_fa": [
+        "توان اکتیو",
+        "توان حقیقی"
+      ],
+      "alternatives_fa": [
+        "توان فعال"
+      ],
+      "definition_en": "Average instantaneous electrical power transferred over a specified interval, typically a full AC period.",
+      "notes_fa": "در AC سینوسی P=VI cosφ با مقادیر مؤثر؛ در غیرسینوسی تعریف متوسط عمومی‌تر است.",
+      "context_en": "Active power is measured in watts."
+    },
+    {
+      "id": "cp-apparent-power",
+      "domain": "power",
+      "term_en": "Apparent power",
+      "aliases_en": [
+        "volt-ampere"
+      ],
+      "preferred_fa": [
+        "توان ظاهری"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "The product of RMS voltage and RMS current for a specified single-phase load.",
+      "notes_fa": "در سیستم سه‌فاز قرارداد اندازه‌گیری و عدم تعادل اهمیت دارد.",
+      "context_en": "Apparent power is expressed in volt-amperes."
+    },
+    {
+      "id": "cp-boost-converter",
+      "domain": "power",
+      "term_en": "Boost converter",
+      "aliases_en": [
+        "step-up converter"
+      ],
+      "preferred_fa": [
+        "مبدل افزاینده"
+      ],
+      "alternatives_fa": [
+        "مبدل بوست"
+      ],
+      "definition_en": "A switching DC converter that raises voltage in its standard operating configuration.",
+      "notes_fa": "نباید با تقویت‌کننده خطی سیگنال اشتباه شود.",
+      "context_en": "The boost converter charges the output capacitor."
+    },
+    {
+      "id": "cp-buck-converter",
+      "domain": "power",
+      "term_en": "Buck converter",
+      "aliases_en": [
+        "step-down converter"
+      ],
+      "preferred_fa": [
+        "مبدل کاهنده"
+      ],
+      "alternatives_fa": [
+        "مبدل باک"
+      ],
+      "definition_en": "A switching DC converter whose canonical ideal steady-state output voltage is lower than its input.",
+      "notes_fa": "حالت هدایت و توپولوژی بر رابطه بهره اثر دارد.",
+      "context_en": "The buck converter reduces the DC-bus voltage."
+    },
+    {
+      "id": "cp-circuit-breaker",
+      "domain": "power",
+      "term_en": "Circuit breaker",
+      "aliases_en": [
+        "breaker"
+      ],
+      "preferred_fa": [
+        "کلید قدرت"
+      ],
+      "alternatives_fa": [
+        "دژنکتور",
+        "قطع‌کنندهٔ مدار"
+      ],
+      "definition_en": "A switching device designed to interrupt normal and specified fault currents.",
+      "notes_fa": "با جداکننده بی‌بار (disconnector) اشتباه نشود.",
+      "context_en": "The circuit breaker opens after a protection command."
+    },
+    {
+      "id": "cp-conduction-loss",
+      "domain": "power",
+      "term_en": "Conduction loss",
+      "aliases_en": [
+        "on-state loss"
+      ],
+      "preferred_fa": [
+        "تلفات هدایت"
+      ],
+      "alternatives_fa": [
+        "تلفات حالت روشن"
+      ],
+      "definition_en": "Power dissipated while a device carries current in its conducting state.",
+      "notes_fa": "مدل افت ولتاژ یا مقاومت روشن برحسب نوع افزاره متفاوت است.",
+      "context_en": "Conduction loss depends on RMS current."
+    },
+    {
+      "id": "cp-dc-link",
+      "domain": "power",
+      "term_en": "DC link",
+      "aliases_en": [
+        "DC bus",
+        "DC intermediate circuit"
+      ],
+      "preferred_fa": [
+        "پیوند DC",
+        "گذرگاه DC"
+      ],
+      "alternatives_fa": [
+        "باس DC"
+      ],
+      "definition_en": "An intermediate direct-voltage connection between converter stages.",
+      "notes_fa": "bus در این بافت شینه یا گذرگاه توان است، نه گذرگاه داده.",
+      "context_en": "The DC-link capacitor buffers energy."
+    },
+    {
+      "id": "cp-dead-time",
+      "domain": "power",
+      "term_en": "Dead time",
+      "aliases_en": [
+        "deadtime"
+      ],
+      "preferred_fa": [
+        "زمان مرده"
+      ],
+      "alternatives_fa": [
+        "وقفهٔ کلیدزنی"
+      ],
+      "definition_en": "A deliberately inserted interval in complementary switching commands during which neither commanded switch is on.",
+      "notes_fa": "در کنترل فرایند dead time ممکن است به تأخیر خالص فرایند اشاره کند.",
+      "context_en": "Dead time prevents overlap of complementary gate commands."
+    },
+    {
+      "id": "cp-duty-cycle",
+      "domain": "power",
+      "term_en": "Duty cycle",
+      "aliases_en": [
+        "duty ratio"
+      ],
+      "preferred_fa": [
+        "چرخهٔ کاری",
+        "نسبت وظیفه"
+      ],
+      "alternatives_fa": [
+        "ضریب وظیفه"
+      ],
+      "definition_en": "Fraction of a switching period during which a specified switch or signal is active.",
+      "notes_fa": "معلوم کنید زمان روشن کدام کلید یا سطح منطقی مدنظر است.",
+      "context_en": "The controller changes the duty cycle."
+    },
+    {
+      "id": "cp-ground-fault",
+      "domain": "power",
+      "term_en": "Ground fault",
+      "aliases_en": [
+        "earth fault"
+      ],
+      "preferred_fa": [
+        "خطای اتصال به زمین"
+      ],
+      "alternatives_fa": [
+        "اتصالی زمین"
+      ],
+      "definition_en": "An unintended conductive path between an energized part and earth or a grounded reference.",
+      "notes_fa": "earth و ground در بعضی مدارهای الکترونیکی معادل دقیق نیستند.",
+      "context_en": "Ground-fault protection monitors the residual current."
+    },
+    {
+      "id": "cp-harmonic",
+      "domain": "power",
+      "term_en": "Harmonic",
+      "aliases_en": [
+        "harmonic component"
+      ],
+      "preferred_fa": [
+        "هارمونیک",
+        "مؤلفهٔ هماهنگ"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "A periodic signal component at an integer multiple of its fundamental frequency.",
+      "notes_fa": "هارمونیک با مؤلفه فرکانسی غیرصحیح‌مضاعف یا نویز یکسان نیست.",
+      "context_en": "The third harmonic is visible in the current spectrum."
+    },
+    {
+      "id": "cp-inverter",
+      "domain": "power",
+      "term_en": "Inverter",
+      "aliases_en": [
+        "DC-AC inverter"
+      ],
+      "preferred_fa": [
+        "اینورتر",
+        "مبدل DC به AC"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "In power electronics, a converter that produces an alternating output from a DC source.",
+      "notes_fa": "در منطق دیجیتال inverter به وارونگر منطقی اشاره دارد، نه مبدل توان.",
+      "context_en": "The inverter supplies the three-phase motor."
+    },
+    {
+      "id": "cp-power-factor",
+      "domain": "power",
+      "term_en": "Power factor",
+      "aliases_en": [
+        "PF"
+      ],
+      "preferred_fa": [
+        "ضریب توان"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "Ratio of active power to apparent power, subject to the chosen system and measurement conventions.",
+      "notes_fa": "برای موج سینوسی با cosφ برابر است؛ اعوجاج نیز ضریب توان را تغییر می‌دهد.",
+      "context_en": "Harmonic currents reduce the true power factor."
+    },
+    {
+      "id": "cp-pwm",
+      "domain": "power",
+      "term_en": "Pulse-width modulation",
+      "aliases_en": [
+        "PWM",
+        "pulse width modulation"
+      ],
+      "preferred_fa": [
+        "مدولاسیون پهنای پالس"
+      ],
+      "alternatives_fa": [
+        "مدوله‌سازی عرض پالس"
+      ],
+      "definition_en": "Modulation in which pulse duration varies to control an average quantity or encode information.",
+      "notes_fa": "با مدولاسیون فرکانس پالس یکی نیست.",
+      "context_en": "PWM regulates the average motor voltage."
+    },
+    {
+      "id": "cp-reactive-power",
+      "domain": "power",
+      "term_en": "Reactive power",
+      "aliases_en": [
+        "var"
+      ],
+      "preferred_fa": [
+        "توان راکتیو"
+      ],
+      "alternatives_fa": [
+        "توان واکنشی"
+      ],
+      "definition_en": "In sinusoidal steady state, the quadrature component of complex power associated with periodic energy exchange.",
+      "notes_fa": "var واحد است و در متن چندمعنایی ممکن است مخفف متغیر باشد.",
+      "context_en": "The capacitor bank supplies reactive power."
+    },
+    {
+      "id": "cp-rectifier",
+      "domain": "power",
+      "term_en": "Rectifier",
+      "aliases_en": [
+        "AC-DC converter"
+      ],
+      "preferred_fa": [
+        "یکسوساز"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "A circuit that converts alternating electrical input into unidirectional output.",
+      "notes_fa": "یکسوساز الزاماً خروجی کاملاً صاف DC ندارد.",
+      "context_en": "The bridge rectifier feeds a smoothing capacitor."
+    },
+    {
+      "id": "cp-ripple",
+      "domain": "power",
+      "term_en": "Ripple",
+      "aliases_en": [
+        "voltage ripple",
+        "current ripple"
+      ],
+      "preferred_fa": [
+        "ریپل",
+        "موجک"
+      ],
+      "alternatives_fa": [
+        "نوسان باقیمانده"
+      ],
+      "definition_en": "Periodic variation superimposed on an otherwise nominally steady electrical quantity.",
+      "notes_fa": "موجک در پردازش سیگنال همچنین wavelet است؛ در مبدل توان «ریپل» کم‌ابهام‌تر است.",
+      "context_en": "The output voltage ripple is measured peak to peak."
+    },
+    {
+      "id": "cp-rms",
+      "domain": "power",
+      "term_en": "Root mean square",
+      "aliases_en": [
+        "RMS",
+        "rms value"
+      ],
+      "preferred_fa": [
+        "مقدار مؤثر",
+        "جذر میانگین مربعات"
+      ],
+      "alternatives_fa": [
+        "آر‌ام‌اس"
+      ],
+      "definition_en": "Square root of the average of the squared quantity over a specified interval.",
+      "notes_fa": "در AC معمولاً مقدار مؤثر؛ برای خطاهای آماری از عبارت جذر میانگین مربعات استفاده می‌شود.",
+      "context_en": "The RMS current determines resistive heating."
+    },
+    {
+      "id": "cp-short-circuit",
+      "domain": "power",
+      "term_en": "Short circuit",
+      "aliases_en": [
+        "short-circuit fault"
+      ],
+      "preferred_fa": [
+        "اتصال کوتاه"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "An unintended or intentional low-impedance path between points of different nominal potential.",
+      "notes_fa": "در حفاظت قدرت short circuit با اتصال زمین همیشه مترادف نیست.",
+      "context_en": "The relay detects a short-circuit fault."
+    },
+    {
+      "id": "cp-switching-loss",
+      "domain": "power",
+      "term_en": "Switching loss",
+      "aliases_en": [
+        "commutation loss"
+      ],
+      "preferred_fa": [
+        "تلفات کلیدزنی"
+      ],
+      "alternatives_fa": [
+        "تلفات سوئیچینگ"
+      ],
+      "definition_en": "Energy dissipated per transition or average power associated with switching events and their frequency.",
+      "notes_fa": "واحد ژول برای انرژی هر رخداد و وات برای توان متوسط جداگانه است.",
+      "context_en": "Switching losses increase at higher switching frequency."
+    },
+    {
+      "id": "cp-thd",
+      "domain": "power",
+      "term_en": "Total harmonic distortion",
+      "aliases_en": [
+        "THD"
+      ],
+      "preferred_fa": [
+        "اعوجاج هارمونیکی کل"
+      ],
+      "alternatives_fa": [],
+      "definition_en": "A ratio of the RMS harmonic content to a specified reference, commonly the RMS fundamental.",
+      "notes_fa": "مرجع دقیق و مرتبه هارمونیک‌ها طبق روش اندازه‌گیری ذکر شود.",
+      "context_en": "THD is calculated from the harmonic spectrum."
+    },
+    {
+      "id": "cp-transformer",
+      "domain": "power",
+      "term_en": "Transformer",
+      "aliases_en": [
+        "power transformer"
+      ],
+      "preferred_fa": [
+        "ترانسفورماتور"
+      ],
+      "alternatives_fa": [
+        "ترانس"
+      ],
+      "definition_en": "An electromagnetic device that transfers alternating electrical energy between windings by magnetic coupling.",
+      "notes_fa": "ترانسفورماتور در حالت پایدار DC کارکرد معمول القایی ندارد.",
+      "context_en": "The transformer isolates the two AC circuits."
+    },
+    {
+      "id": "semi-acceptor",
+      "domain": "semiconductor",
+      "term_en": "acceptor",
+      "aliases_en": [
+        "acceptor impurity",
+        "acceptor dopant"
+      ],
+      "preferred_fa": [
+        "پذیرندهٔ الکترون",
+        "ناخالصی پذیرنده"
+      ],
+      "alternatives_fa": [
+        "پذیرنده"
+      ],
+      "definition_en": "A dopant that can accept an electron and thereby introduce a hole.",
+      "notes_fa": "معادل در فیزیک نیمه‌رسانا با کاربردهای شیمیایی متفاوت است.",
+      "context_en": "Doping."
+    },
+    {
+      "id": "semi-accumulation",
+      "domain": "semiconductor",
+      "term_en": "accumulation layer",
+      "aliases_en": [
+        "accumulation regime",
+        "accumulation"
+      ],
+      "preferred_fa": [
+        "لایهٔ انباشت",
+        "ناحیهٔ انباشت"
+      ],
+      "alternatives_fa": [
+        "تجمع حامل‌ها"
+      ],
+      "definition_en": "A surface regime with increased majority-carrier population under an applied field.",
+      "notes_fa": "انباشت داده یا لایهٔ رسوب‌شده نیست.",
+      "context_en": "MOS electrostatics."
+    },
+    {
+      "id": "semi-avalanche-breakdown",
+      "domain": "semiconductor",
+      "term_en": "avalanche breakdown",
+      "aliases_en": [
+        "avalanche multiplication"
+      ],
+      "preferred_fa": [
+        "شکست بهمنی",
+        "تکثیر بهمنی"
+      ],
+      "alternatives_fa": [
+        "شکست آبشاری"
+      ],
+      "definition_en": "A breakdown mechanism associated with carrier multiplication by impact ionization.",
+      "notes_fa": "تکثیر بهمنی الزاماً به آستانهٔ شکست نرسیده است.",
+      "context_en": "High-field junction transport."
+    },
+    {
+      "id": "semi-bandgap",
+      "domain": "semiconductor",
+      "term_en": "band gap",
+      "aliases_en": [
+        "bandgap",
+        "forbidden energy gap"
+      ],
+      "preferred_fa": [
+        "گاف انرژی",
+        "شکاف نواری"
+      ],
+      "alternatives_fa": [
+        "شکاف باند"
+      ],
+      "definition_en": "The energy separation between valence-band maximum and conduction-band minimum.",
+      "notes_fa": "«گپ» در ساخت هندسی ممکن است فاصله باشد نه گاف انرژی.",
+      "context_en": "Electronic structure."
+    },
+    {
+      "id": "semi-body-terminal",
+      "domain": "semiconductor",
+      "term_en": "body terminal",
+      "aliases_en": [
+        "bulk terminal",
+        "body contact",
+        "substrate terminal"
+      ],
+      "preferred_fa": [
+        "پایانهٔ بدنه",
+        "تماس بدنه"
+      ],
+      "alternatives_fa": [
+        "پایانهٔ زیرلایه",
+        "پایانهٔ بالک"
+      ],
+      "definition_en": "An electrical terminal connected to the semiconductor body of a transistor.",
+      "notes_fa": "در ساختار SOI بدنه لزوماً همان زیرلایهٔ حامل نیست.",
+      "context_en": "MOSFET terminals."
+    },
+    {
+      "id": "semi-breakdown",
+      "domain": "semiconductor",
+      "term_en": "breakdown",
+      "aliases_en": [
+        "electrical breakdown",
+        "reverse breakdown"
+      ],
+      "preferred_fa": [
+        "شکست الکتریکی"
+      ],
+      "alternatives_fa": [
+        "شکست معکوس"
+      ],
+      "definition_en": "A strong rise in current or loss of insulation after a critical electrical condition is reached.",
+      "notes_fa": "شکست ممکن است قابل برگشت یا مخرب باشد؛ مکانیسم را از متن تعیین کنید.",
+      "context_en": "Junctions and dielectrics."
+    },
+    {
+      "id": "semi-built-in-potential",
+      "domain": "semiconductor",
+      "term_en": "built-in potential",
+      "aliases_en": [
+        "built-in voltage",
+        "built in potential"
+      ],
+      "preferred_fa": [
+        "پتانسیل داخلی",
+        "پتانسیل درونی"
+      ],
+      "alternatives_fa": [
+        "ولتاژ داخلی"
+      ],
+      "definition_en": "The equilibrium electrostatic potential difference associated with an internal junction or interface.",
+      "notes_fa": "با ولتاژ خارجی اعمال‌شده یا ولتاژ روشن‌شدن یکی نیست.",
+      "context_en": "Junction electrostatics."
+    },
+    {
+      "id": "semi-diffusion",
+      "domain": "semiconductor",
+      "term_en": "carrier diffusion",
+      "aliases_en": [
+        "diffusion"
+      ],
+      "preferred_fa": [
+        "نفوذ حامل"
+      ],
+      "alternatives_fa": [
+        "پخش حامل"
+      ],
+      "definition_en": "Carrier transport driven by spatial variation of carrier density.",
+      "notes_fa": "در ساخت، diffusion می‌تواند نفوذ اتم‌های آلاینده باشد؛ متن تعیین‌کننده است.",
+      "context_en": "Transport."
+    },
+    {
+      "id": "semi-generation",
+      "domain": "semiconductor",
+      "term_en": "carrier generation",
+      "aliases_en": [
+        "electron–hole pair generation"
+      ],
+      "preferred_fa": [
+        "تولید حامل"
+      ],
+      "alternatives_fa": [
+        "زایش حامل"
+      ],
+      "definition_en": "A process that creates mobile electrons and holes.",
+      "notes_fa": "generation در تاریخ فناوری می‌تواند نسل باشد.",
+      "context_en": "Carrier dynamics."
+    },
+    {
+      "id": "semi-lifetime",
+      "domain": "semiconductor",
+      "term_en": "carrier lifetime",
+      "aliases_en": [
+        "minority carrier lifetime",
+        "excess carrier lifetime"
+      ],
+      "preferred_fa": [
+        "عمر حامل"
+      ],
+      "alternatives_fa": [
+        "زمان عمر حامل"
+      ],
+      "definition_en": "A characteristic time for an excess carrier population to decay under specified conditions.",
+      "notes_fa": "با عمر مفید افزاره یا زمان کارکرد محصول اشتباه نشود.",
+      "context_en": "Recombination."
+    },
+    {
+      "id": "semi-mobility",
+      "domain": "semiconductor",
+      "term_en": "carrier mobility",
+      "aliases_en": [
+        "mobility",
+        "electron mobility",
+        "hole mobility"
+      ],
+      "preferred_fa": [
+        "تحرک حامل"
+      ],
+      "alternatives_fa": [
+        "موبیلیتی حامل"
+      ],
+      "definition_en": "A coefficient relating carrier drift velocity to electric field in an appropriate field regime.",
+      "notes_fa": "با سرعت حامل یا ضریب نفوذ یکسان نیست.",
+      "context_en": "Carrier transport."
+    },
+    {
+      "id": "semi-channel-length-modulation",
+      "domain": "semiconductor",
+      "term_en": "channel-length modulation",
+      "aliases_en": [
+        "channel length modulation",
+        "CLM"
+      ],
+      "preferred_fa": [
+        "مدولاسیون طول کانال"
+      ],
+      "alternatives_fa": [
+        "تغییر طول مؤثر کانال"
+      ],
+      "definition_en": "Variation of effective conducting channel length as drain bias changes.",
+      "notes_fa": "با تغییر هندسی طول گیت در ساخت اشتباه نشود.",
+      "context_en": "MOSFET saturation model."
+    },
+    {
+      "id": "semi-carrier",
+      "domain": "semiconductor",
+      "term_en": "charge carrier",
+      "aliases_en": [
+        "carrier",
+        "electronic carrier"
+      ],
+      "preferred_fa": [
+        "حامل بار"
+      ],
+      "alternatives_fa": [
+        "حامل"
+      ],
+      "definition_en": "An electron or hole that participates in electrical charge transport.",
+      "notes_fa": "در متن حمل‌ونقل یا ارتباطات، carrier معنای دیگری دارد.",
+      "context_en": "Transport in semiconductors."
+    },
+    {
+      "id": "semi-charge-trap",
+      "domain": "semiconductor",
+      "term_en": "charge trapping",
+      "aliases_en": [
+        "charge trap",
+        "charge-trap memory"
+      ],
+      "preferred_fa": [
+        "به‌دام‌اندازی بار",
+        "تلهٔ بار"
+      ],
+      "alternatives_fa": [
+        "گیراندازی بار"
+      ],
+      "definition_en": "Capture of carriers in localized states in a material or interface.",
+      "notes_fa": "charge trap خود محل تله است؛ charge trapping فرایند به‌دام‌اندازی.",
+      "context_en": "Memory and reliability."
+    },
+    {
+      "id": "semi-cmos",
+      "domain": "semiconductor",
+      "term_en": "complementary MOS",
+      "aliases_en": [
+        "CMOS",
+        "complementary metal-oxide-semiconductor"
+      ],
+      "preferred_fa": [
+        "ماس مکمل",
+        "MOS مکمل",
+        "فلز–اکسید–نیمه‌رسانای مکمل (CMOS)"
+      ],
+      "alternatives_fa": [
+        "فلز–اکسید–نیمه‌رسانای مکمل"
+      ],
+      "definition_en": "Circuits or technology combining complementary n-channel and p-channel field-effect devices.",
+      "notes_fa": "نام یک خانواده فناوری است؛ نمونهٔ خاص گیت را از متن تعیین کنید.",
+      "context_en": "Digital integrated circuits."
+    },
+    {
+      "id": "semi-conduction-band",
+      "domain": "semiconductor",
+      "term_en": "conduction band",
+      "aliases_en": [
+        "CB",
+        "conduction-band"
+      ],
+      "preferred_fa": [
+        "نوار رسانش"
+      ],
+      "alternatives_fa": [
+        "باند رسانش"
+      ],
+      "definition_en": "A range of electronic states whose occupied states can contribute to conduction.",
+      "notes_fa": "با کانال رسانا یا نوار فلزی یکی نیست.",
+      "context_en": "Band diagrams."
+    },
+    {
+      "id": "semi-retention",
+      "domain": "semiconductor",
+      "term_en": "data retention",
+      "aliases_en": [
+        "retention time",
+        "charge retention"
+      ],
+      "preferred_fa": [
+        "ماندگاری داده",
+        "زمان ماندگاری"
+      ],
+      "alternatives_fa": [
+        "حفظ بار"
+      ],
+      "definition_en": "The ability or duration for a storage device to retain a written state under specified conditions.",
+      "notes_fa": "retention time را بدون دما، شرایط بایاس و معیار خطا تعمیم ندهید.",
+      "context_en": "Memory characterization."
+    },
+    {
+      "id": "semi-depletion-region",
+      "domain": "semiconductor",
+      "term_en": "depletion region",
+      "aliases_en": [
+        "depletion layer",
+        "space-charge region"
+      ],
+      "preferred_fa": [
+        "ناحیهٔ تهی",
+        "لایهٔ تهی"
+      ],
+      "alternatives_fa": [
+        "ناحیهٔ تخلیه",
+        "ناحیهٔ بار فضایی"
+      ],
+      "definition_en": "A region where mobile carrier density is reduced and fixed charge can sustain an electric field.",
+      "notes_fa": "بار فضایی معنای عام‌تری دارد؛ «تهی» به معنی نبود مطلق حامل یا ماده نیست.",
+      "context_en": "Junctions and MOS electrostatics."
+    },
+    {
+      "id": "semi-diffusion-coefficient",
+      "domain": "semiconductor",
+      "term_en": "diffusion coefficient",
+      "aliases_en": [
+        "diffusivity",
+        "diffusion constant"
+      ],
+      "preferred_fa": [
+        "ضریب نفوذ"
+      ],
+      "alternatives_fa": [
+        "ضریب پخش"
+      ],
+      "definition_en": "A coefficient linking a flux to a concentration gradient within a diffusion model.",
+      "notes_fa": "نماد D می‌تواند در زمینه‌های دیگر معنای دیگری داشته باشد.",
+      "context_en": "Carrier or impurity diffusion."
+    },
+    {
+      "id": "semi-donor",
+      "domain": "semiconductor",
+      "term_en": "donor",
+      "aliases_en": [
+        "donor impurity",
+        "donor dopant"
+      ],
+      "preferred_fa": [
+        "دهندهٔ الکترون",
+        "ناخالصی دهنده"
+      ],
+      "alternatives_fa": [
+        "دهنده"
+      ],
+      "definition_en": "A dopant capable of supplying an electron to semiconductor carrier states.",
+      "notes_fa": "در شیمی عمومی ممکن است دهندهٔ گروه یا لیگاند باشد.",
+      "context_en": "Doping."
+    },
+    {
+      "id": "semi-doping",
+      "domain": "semiconductor",
+      "term_en": "doping",
+      "aliases_en": [
+        "dopant introduction"
+      ],
+      "preferred_fa": [
+        "آلایش",
+        "دوپینگ"
+      ],
+      "alternatives_fa": [
+        "آلوده‌سازی کنترل‌شده"
+      ],
+      "definition_en": "Intentional introduction of impurities to modify semiconductor electrical properties.",
+      "notes_fa": "«آلودگی» به تنهایی معمولاً contamination ناخواسته است، نه آلایش طراحی‌شده.",
+      "context_en": "Semiconductor materials and process integration."
+    },
+    {
+      "id": "semi-drain-terminal",
+      "domain": "semiconductor",
+      "term_en": "drain terminal",
+      "aliases_en": [
+        "drain electrode",
+        "drain"
+      ],
+      "preferred_fa": [
+        "پایانهٔ درین",
+        "درین"
+      ],
+      "alternatives_fa": [
+        "زهکش",
+        "پایانهٔ زهکشی"
+      ],
+      "definition_en": "A field-effect transistor terminal collecting carriers from the conduction channel under the defined bias.",
+      "notes_fa": "drain در تأسیسات به خروجی یا زهکشی گفته می‌شود؛ درین افزاره را تفکیک کنید.",
+      "context_en": "FET terminal names."
+    },
+    {
+      "id": "semi-dibl",
+      "domain": "semiconductor",
+      "term_en": "drain-induced barrier lowering",
+      "aliases_en": [
+        "drain induced barrier lowering",
+        "DIBL"
+      ],
+      "preferred_fa": [
+        "کاهش سد القاشده توسط درین"
+      ],
+      "alternatives_fa": [
+        "کاهش سد ناشی از درین"
+      ],
+      "definition_en": "Lowering of the source-side transport barrier as drain bias changes.",
+      "notes_fa": "با پانچ‌ترو حجمی یا صرفاً افزایش جریان نشتی یکی نیست.",
+      "context_en": "Short-channel electrostatics."
+    },
+    {
+      "id": "semi-drift-velocity",
+      "domain": "semiconductor",
+      "term_en": "drift velocity",
+      "aliases_en": [
+        "average drift velocity"
+      ],
+      "preferred_fa": [
+        "سرعت رانش"
+      ],
+      "alternatives_fa": [
+        "سرعت دریفت"
+      ],
+      "definition_en": "Mean directed carrier velocity resulting from an applied field.",
+      "notes_fa": "حرکت حرارتی تصادفی و سرعت رانش دو مفهوم متفاوت‌اند.",
+      "context_en": "Carrier transport."
+    },
+    {
+      "id": "semi-dynamic-memory",
+      "domain": "semiconductor",
+      "term_en": "dynamic random-access memory",
+      "aliases_en": [
+        "DRAM",
+        "dynamic RAM"
+      ],
+      "preferred_fa": [
+        "حافظهٔ دسترسی تصادفی پویا",
+        "حافظهٔ دسترسی تصادفی پویا (DRAM)"
+      ],
+      "alternatives_fa": [
+        "حافظهٔ پویا"
+      ],
+      "definition_en": "A memory technology storing state in charge-based cells requiring periodic refresh under normal operation.",
+      "notes_fa": "«پویا» نشانهٔ سازوکار نگهداری داده است نه صرفاً سرعت.",
+      "context_en": "Memory devices."
+    },
+    {
+      "id": "semi-effective-mass",
+      "domain": "semiconductor",
+      "term_en": "effective mass",
+      "aliases_en": [
+        "carrier effective mass"
+      ],
+      "preferred_fa": [
+        "جرم مؤثر"
+      ],
+      "alternatives_fa": [
+        "جرم موثر"
+      ],
+      "definition_en": "A parameter describing carrier response to forces through local energy–momentum dispersion.",
+      "notes_fa": "جرم سکون معمولی ذره نیست؛ ممکن است تانسوری و وابسته به جهت باشد.",
+      "context_en": "Transport and band structure."
+    },
+    {
+      "id": "semi-eot",
+      "domain": "semiconductor",
+      "term_en": "equivalent oxide thickness",
+      "aliases_en": [
+        "EOT"
+      ],
+      "preferred_fa": [
+        "ضخامت معادل اکسید"
+      ],
+      "alternatives_fa": [
+        "ضخامت اکسید معادل"
+      ],
+      "definition_en": "The thickness of a reference silicon dioxide layer with equivalent capacitance per area in the stated comparison.",
+      "notes_fa": "با ضخامت فیزیکی لایهٔ high-k یکسان نیست.",
+      "context_en": "Gate-stack metrics."
+    },
+    {
+      "id": "semi-extrinsic-semiconductor",
+      "domain": "semiconductor",
+      "term_en": "extrinsic semiconductor",
+      "aliases_en": [
+        "extrinsic material",
+        "doped semiconductor"
+      ],
+      "preferred_fa": [
+        "نیمه‌رسانای غیرذاتی",
+        "نیمه‌رسانای آلاییده"
+      ],
+      "alternatives_fa": [
+        "نیمه‌هادی غیرذاتی"
+      ],
+      "definition_en": "A semiconductor in which impurities materially influence carrier populations.",
+      "notes_fa": "هر مادهٔ دارای ناخالصی لزوماً در همهٔ دماها رفتار غیرذاتی ندارد.",
+      "context_en": "Carrier statistics."
+    },
+    {
+      "id": "semi-fermi-level",
+      "domain": "semiconductor",
+      "term_en": "Fermi level",
+      "aliases_en": [
+        "Fermi energy"
+      ],
+      "preferred_fa": [
+        "تراز فرمی"
+      ],
+      "alternatives_fa": [
+        "سطح فرمی",
+        "انرژی فرمی"
+      ],
+      "definition_en": "An equilibrium electronic chemical potential, expressed relative to an energy reference.",
+      "notes_fa": "در شرایط غیرتعادلی ترازهای شبه‌فرمی باید جداگانه تعریف شوند.",
+      "context_en": "Band diagrams."
+    },
+    {
+      "id": "semi-flat-band",
+      "domain": "semiconductor",
+      "term_en": "flat-band voltage",
+      "aliases_en": [
+        "flatband voltage",
+        "V_FB"
+      ],
+      "preferred_fa": [
+        "ولتاژ نوار تخت"
+      ],
+      "alternatives_fa": [
+        "ولتاژ تخت‌باند"
+      ],
+      "definition_en": "Gate voltage at which semiconductor bands are ideally flat at the interface for a specified structure.",
+      "notes_fa": "بارها و قرارداد مرجع می‌توانند مقدار آن را تغییر دهند.",
+      "context_en": "MOS capacitor."
+    },
+    {
+      "id": "semi-floating-gate",
+      "domain": "semiconductor",
+      "term_en": "floating gate",
+      "aliases_en": [
+        "floating-gate"
+      ],
+      "preferred_fa": [
+        "گیت شناور"
+      ],
+      "alternatives_fa": [
+        "دروازهٔ شناور"
+      ],
+      "definition_en": "An electrically isolated conductive gate used to store charge in a device structure.",
+      "notes_fa": "شناور یعنی نبود تماس الکتریکی مستقیم؛ الزاماً معلق مکانیکی نیست.",
+      "context_en": "Nonvolatile memory."
+    },
+    {
+      "id": "semi-forward-bias",
+      "domain": "semiconductor",
+      "term_en": "forward bias",
+      "aliases_en": [
+        "forward-bias",
+        "forward biased"
+      ],
+      "preferred_fa": [
+        "بایاس مستقیم"
+      ],
+      "alternatives_fa": [
+        "ولتاژدهی مستقیم"
+      ],
+      "definition_en": "Applied polarity that generally lowers a rectifying junction barrier.",
+      "notes_fa": "نشانهٔ مثبت/منفی به مرجع ولتاژ و نوع پیوند وابسته است.",
+      "context_en": "Junction bias."
+    },
+    {
+      "id": "semi-gate-oxide",
+      "domain": "semiconductor",
+      "term_en": "gate oxide",
+      "aliases_en": [
+        "gate oxide layer",
+        "gate dielectric"
+      ],
+      "preferred_fa": [
+        "اکسید گیت"
+      ],
+      "alternatives_fa": [
+        "عایق اکسیدی گیت"
+      ],
+      "definition_en": "An insulating layer separating the transistor gate from the semiconductor body.",
+      "notes_fa": "gate dielectric عام‌تر از oxide است؛ در ترجمهٔ مادهٔ غیر اکسیدی «اکسید» نادرست است.",
+      "context_en": "MOS structure."
+    },
+    {
+      "id": "semi-gate-terminal",
+      "domain": "semiconductor",
+      "term_en": "gate terminal",
+      "aliases_en": [
+        "gate electrode",
+        "control gate",
+        "gate"
+      ],
+      "preferred_fa": [
+        "پایانهٔ گیت",
+        "گیت"
+      ],
+      "alternatives_fa": [
+        "الکترود دروازه"
+      ],
+      "definition_en": "The control terminal that modulates channel electrostatics in a field-effect device.",
+      "notes_fa": "gate در منطق می‌تواند گیت منطقی و در تجهیزات شیر یا دریچه باشد.",
+      "context_en": "FET terminal names."
+    },
+    {
+      "id": "semi-high-k",
+      "domain": "semiconductor",
+      "term_en": "high-k dielectric",
+      "aliases_en": [
+        "high-κ dielectric",
+        "high permittivity dielectric"
+      ],
+      "preferred_fa": [
+        "دی‌الکتریک با ثابت دی‌الکتریک زیاد"
+      ],
+      "alternatives_fa": [
+        "دی‌الکتریک high-k"
+      ],
+      "definition_en": "An insulating material whose permittivity is high relative to a stated reference.",
+      "notes_fa": "نسبت «زیاد» به مرجع وابسته است؛ k در انتقال حرارت معنای متفاوتی دارد.",
+      "context_en": "Gate dielectric materials."
+    },
+    {
+      "id": "semi-hole",
+      "domain": "semiconductor",
+      "term_en": "hole",
+      "aliases_en": [
+        "electron hole"
+      ],
+      "preferred_fa": [
+        "حفره"
+      ],
+      "alternatives_fa": [
+        "حفرهٔ الکترونی"
+      ],
+      "definition_en": "A description of a missing valence-band electron that behaves as a positively charged carrier.",
+      "notes_fa": "با سوراخ هندسی یا حفرهٔ مکانیکی اشتباه نشود.",
+      "context_en": "Band transport."
+    },
+    {
+      "id": "semi-intrinsic-semiconductor",
+      "domain": "semiconductor",
+      "term_en": "intrinsic semiconductor",
+      "aliases_en": [
+        "intrinsic material"
+      ],
+      "preferred_fa": [
+        "نیمه‌رسانای ذاتی"
+      ],
+      "alternatives_fa": [
+        "نیمه‌هادی ذاتی"
+      ],
+      "definition_en": "A semiconductor whose carrier populations are governed by intrinsic generation rather than dominant intentional doping.",
+      "notes_fa": "«ذاتی» به معنی نبود کامل همهٔ ناخالصی‌های واقعی نیست.",
+      "context_en": "Carrier statistics."
+    },
+    {
+      "id": "semi-inversion",
+      "domain": "semiconductor",
+      "term_en": "inversion layer",
+      "aliases_en": [
+        "inversion regime",
+        "inversion"
+      ],
+      "preferred_fa": [
+        "لایهٔ وارونگی",
+        "ناحیهٔ وارونگی"
+      ],
+      "alternatives_fa": [
+        "وارونگی نوع حامل"
+      ],
+      "definition_en": "A surface regime in which minority carriers become dominant relative to majority carriers.",
+      "notes_fa": "وارونگی منطقی یا هندسی معنای متفاوت دارد.",
+      "context_en": "MOS electrostatics."
+    },
+    {
+      "id": "semi-latch-up",
+      "domain": "semiconductor",
+      "term_en": "latch-up",
+      "aliases_en": [
+        "latchup",
+        "parasitic latch-up"
+      ],
+      "preferred_fa": [
+        "لچ‌آپ"
+      ],
+      "alternatives_fa": [
+        "قفل‌شدگی انگلی"
+      ],
+      "definition_en": "An unintended regenerative conduction state in susceptible integrated circuit structures.",
+      "notes_fa": "با latch منطقی یا گیرکردن مکانیکی یکسان نیست.",
+      "context_en": "CMOS reliability."
+    },
+    {
+      "id": "semi-linear-region",
+      "domain": "semiconductor",
+      "term_en": "linear region",
+      "aliases_en": [
+        "triode region",
+        "ohmic region"
+      ],
+      "preferred_fa": [
+        "ناحیهٔ خطی"
+      ],
+      "alternatives_fa": [
+        "ناحیهٔ تریود",
+        "ناحیهٔ اهمی"
+      ],
+      "definition_en": "A FET operating regime in which drain current varies appreciably with a relatively small drain bias.",
+      "notes_fa": "linear در مدار تقویت‌کننده معنای عام‌تری دارد.",
+      "context_en": "MOSFET output curves."
+    },
+    {
+      "id": "semi-mosfet",
+      "domain": "semiconductor",
+      "term_en": "metal–oxide–semiconductor field-effect transistor",
+      "aliases_en": [
+        "metal-oxide-semiconductor field-effect transistor",
+        "MOSFET",
+        "MOS transistor"
+      ],
+      "preferred_fa": [
+        "ترانزیستور اثر میدان فلز–اکسید–نیمه‌رسانا",
+        "ماسفت"
+      ],
+      "alternatives_fa": [
+        "ترانزیستور MOS"
+      ],
+      "definition_en": "A field-effect transistor whose gate controls the channel through an insulating layer.",
+      "notes_fa": "نام تاریخی MOS الزاماً ترکیب دقیق مواد هر افزارهٔ مدرن را تعیین نمی‌کند.",
+      "context_en": "Transistor physics."
+    },
+    {
+      "id": "semi-ohmic-contact",
+      "domain": "semiconductor",
+      "term_en": "ohmic contact",
+      "aliases_en": [
+        "nonrectifying contact"
+      ],
+      "preferred_fa": [
+        "تماس اهمی"
+      ],
+      "alternatives_fa": [
+        "اتصال اهمی"
+      ],
+      "definition_en": "A contact designed to inject and collect current with approximately nonrectifying characteristics.",
+      "notes_fa": "«اهمی» به معنی مقاومت صفر نیست.",
+      "context_en": "Electrical contacts."
+    },
+    {
+      "id": "semi-on-resistance",
+      "domain": "semiconductor",
+      "term_en": "on-state resistance",
+      "aliases_en": [
+        "on resistance",
+        "R_DS(on)",
+        "RDS(on)"
+      ],
+      "preferred_fa": [
+        "مقاومت حالت روشن"
+      ],
+      "alternatives_fa": [
+        "مقاومت روشن درین–سورس"
+      ],
+      "definition_en": "Effective device resistance measured while conducting under defined gate, current and temperature conditions.",
+      "notes_fa": "با مقاومت ورقه‌ای مواد یا مقاومت خاموش یکسان نیست.",
+      "context_en": "Power switch characterization."
+    },
+    {
+      "id": "semi-output-conductance",
+      "domain": "semiconductor",
+      "term_en": "output conductance",
+      "aliases_en": [
+        "gds",
+        "g_ds"
+      ],
+      "preferred_fa": [
+        "رسانایی خروجی"
+      ],
+      "alternatives_fa": [
+        "هدایت خروجی"
+      ],
+      "definition_en": "The small-signal change in output current per change in output voltage with other biases held fixed.",
+      "notes_fa": "شرایط بایاس و تعریف مشتق ضروری است.",
+      "context_en": "Small-signal transistor model."
+    },
+    {
+      "id": "semi-pinch-off",
+      "domain": "semiconductor",
+      "term_en": "pinch-off",
+      "aliases_en": [
+        "pinch off"
+      ],
+      "preferred_fa": [
+        "تنگ‌شدگی کانال",
+        "پینچ‌آف"
+      ],
+      "alternatives_fa": [
+        "قطع‌شدگی کانال"
+      ],
+      "definition_en": "A condition in which the conducting channel becomes strongly depleted locally near a terminal.",
+      "notes_fa": "به معنای خاموش‌شدن کامل جریان در MOSFET نیست.",
+      "context_en": "FET saturation."
+    },
+    {
+      "id": "semi-power-mosfet",
+      "domain": "semiconductor",
+      "term_en": "power MOSFET",
+      "aliases_en": [
+        "power metal-oxide-semiconductor field-effect transistor"
+      ],
+      "preferred_fa": [
+        "ماسفت قدرت"
+      ],
+      "alternatives_fa": [
+        "ترانزیستور قدرت MOSFET"
+      ],
+      "definition_en": "A MOS-controlled transistor designed for application regimes involving power switching or delivery.",
+      "notes_fa": "power در این کاربرد «قدرت» است، نه برق؛ توان نامی وابسته به شرایط است.",
+      "context_en": "Power semiconductor devices."
+    },
+    {
+      "id": "semi-endurance",
+      "domain": "semiconductor",
+      "term_en": "program-erase endurance",
+      "aliases_en": [
+        "memory endurance",
+        "endurance"
+      ],
+      "preferred_fa": [
+        "دوام چرخهٔ برنامه‌ریزی–پاک‌کردن"
+      ],
+      "alternatives_fa": [
+        "تحمل چرخه‌ای"
+      ],
+      "definition_en": "The number or extent of repeated write/erase operations a memory can tolerate under a defined criterion.",
+      "notes_fa": "با ماندگاری داده یا عمر مطلق یکسان نیست.",
+      "context_en": "Nonvolatile memory reliability."
+    },
+    {
+      "id": "semi-punch-through",
+      "domain": "semiconductor",
+      "term_en": "punch-through",
+      "aliases_en": [
+        "punchthrough",
+        "bulk punch-through"
+      ],
+      "preferred_fa": [
+        "پانچ‌ترو",
+        "نفوذ متقابل نواحی تهی"
+      ],
+      "alternatives_fa": [
+        "رخنهٔ حجمی"
+      ],
+      "definition_en": "A leakage condition linked to interaction or merging of source and drain depletion regions.",
+      "notes_fa": "با شکست بهمنی و تونل‌زنی یکسان نیست؛ معادل فارسی وابسته به سنت آموزشی است.",
+      "context_en": "Short-channel devices."
+    },
+    {
+      "id": "semi-pn-junction",
+      "domain": "semiconductor",
+      "term_en": "p–n junction",
+      "aliases_en": [
+        "p-n junction",
+        "PN junction"
+      ],
+      "preferred_fa": [
+        "پیوند پی–ان",
+        "پیوند p–n"
+      ],
+      "alternatives_fa": [
+        "اتصال پی–ان"
+      ],
+      "definition_en": "An interface between p-type and n-type semiconductor regions.",
+      "notes_fa": "پیوند با اتصال فلزی یکسان نیست؛ در متن‌های ساخت نیز کاربرد دارد.",
+      "context_en": "Diodes, junction electrostatics."
+    },
+    {
+      "id": "semi-tunneling",
+      "domain": "semiconductor",
+      "term_en": "quantum tunneling",
+      "aliases_en": [
+        "tunnelling",
+        "tunneling"
+      ],
+      "preferred_fa": [
+        "تونل‌زنی کوانتومی",
+        "تونل‌زنی"
+      ],
+      "alternatives_fa": [
+        "اثر تونلی"
+      ],
+      "definition_en": "Quantum transmission through an energy barrier even when classical passage is forbidden.",
+      "notes_fa": "با نفوذ کلاسیک یا جریان نشتی عمومی یکسان نیست.",
+      "context_en": "Junction and dielectric transport."
+    },
+    {
+      "id": "semi-quasi-fermi-level",
+      "domain": "semiconductor",
+      "term_en": "quasi-Fermi level",
+      "aliases_en": [
+        "quasi Fermi level"
+      ],
+      "preferred_fa": [
+        "تراز شبه‌فرمی"
+      ],
+      "alternatives_fa": [
+        "سطح شبه‌فرمی"
+      ],
+      "definition_en": "A carrier-specific chemical potential used to describe nonequilibrium populations.",
+      "notes_fa": "برای الکترون و حفره ممکن است دو تراز متفاوت وجود داشته باشد.",
+      "context_en": "Nonequilibrium transport."
+    },
+    {
+      "id": "semi-recombination",
+      "domain": "semiconductor",
+      "term_en": "recombination",
+      "aliases_en": [
+        "carrier recombination"
+      ],
+      "preferred_fa": [
+        "بازترکیب"
+      ],
+      "alternatives_fa": [
+        "بازترکیب حامل‌ها"
+      ],
+      "definition_en": "A process that removes an electron–hole pair from mobile carrier populations.",
+      "notes_fa": "سازوکارهای پرتوزا و غیرپرتوزا زیرمجموعه‌های متفاوت‌اند.",
+      "context_en": "Carrier dynamics."
+    },
+    {
+      "id": "semi-reverse-bias",
+      "domain": "semiconductor",
+      "term_en": "reverse bias",
+      "aliases_en": [
+        "reverse-bias",
+        "reverse biased"
+      ],
+      "preferred_fa": [
+        "بایاس معکوس"
+      ],
+      "alternatives_fa": [
+        "ولتاژدهی معکوس"
+      ],
+      "definition_en": "Applied polarity that tends to widen a rectifying junction depletion region.",
+      "notes_fa": "برای نوع پیوند یا افزاره و قرارداد قطبیت بررسی شود.",
+      "context_en": "Junction bias."
+    },
+    {
+      "id": "semi-saturation-region",
+      "domain": "semiconductor",
+      "term_en": "saturation region",
+      "aliases_en": [
+        "current saturation"
+      ],
+      "preferred_fa": [
+        "ناحیهٔ اشباع"
+      ],
+      "alternatives_fa": [
+        "اشباع جریان"
+      ],
+      "definition_en": "A FET operating regime in which drain current is comparatively insensitive to drain voltage.",
+      "notes_fa": "اشباع BJT معادل اشباع جریان FET نیست.",
+      "context_en": "Transistor operation."
+    },
+    {
+      "id": "semi-schottky-barrier",
+      "domain": "semiconductor",
+      "term_en": "Schottky barrier",
+      "aliases_en": [
+        "Schottky contact",
+        "Schottky junction"
+      ],
+      "preferred_fa": [
+        "سد شاتکی",
+        "پیوند شاتکی"
+      ],
+      "alternatives_fa": [
+        "تماس شاتکی"
+      ],
+      "definition_en": "A carrier-energy barrier associated with a rectifying metal–semiconductor interface.",
+      "notes_fa": "contact به تماس اشاره دارد و barrier به سد انرژی؛ هم‌معنی مطلق نیستند.",
+      "context_en": "Metal–semiconductor interfaces."
+    },
+    {
+      "id": "semi-short-channel-effects",
+      "domain": "semiconductor",
+      "term_en": "short-channel effects",
+      "aliases_en": [
+        "short channel effects",
+        "SCE"
+      ],
+      "preferred_fa": [
+        "اثرات کانال‌کوتاه"
+      ],
+      "alternatives_fa": [
+        "پدیده‌های کانال کوتاه"
+      ],
+      "definition_en": "Departures from long-channel behavior caused by increased influence of lateral device boundaries.",
+      "notes_fa": "نام جمعی چند پدیده است؛ سازوکار خاص را جداگانه مشخص کنید.",
+      "context_en": "Scaled transistor physics."
+    },
+    {
+      "id": "semi-soi",
+      "domain": "semiconductor",
+      "term_en": "silicon on insulator",
+      "aliases_en": [
+        "silicon-on-insulator",
+        "SOI"
+      ],
+      "preferred_fa": [
+        "سیلیکون روی عایق",
+        "سیلیکون روی عایق (SOI)"
+      ],
+      "alternatives_fa": [
+        "سیلیسیوم روی عایق"
+      ],
+      "definition_en": "A substrate or device arrangement with an active silicon layer separated by insulating material from a support.",
+      "notes_fa": "به جنس، لایه و هدف ساختار مشخص توجه شود.",
+      "context_en": "Substrate and transistor isolation."
+    },
+    {
+      "id": "semi-source-terminal",
+      "domain": "semiconductor",
+      "term_en": "source terminal",
+      "aliases_en": [
+        "source electrode",
+        "source"
+      ],
+      "preferred_fa": [
+        "پایانهٔ سورس",
+        "سورس"
+      ],
+      "alternatives_fa": [
+        "پایانهٔ منبع"
+      ],
+      "definition_en": "A field-effect transistor terminal supplying carriers to the conduction channel under the defined bias.",
+      "notes_fa": "source در منابع، نور یا تغذیه معمولاً «منبع» است؛ قرینهٔ ترانزیستور لازم است.",
+      "context_en": "FET terminal names."
+    },
+    {
+      "id": "semi-static-memory",
+      "domain": "semiconductor",
+      "term_en": "static random-access memory",
+      "aliases_en": [
+        "SRAM",
+        "static RAM"
+      ],
+      "preferred_fa": [
+        "حافظهٔ دسترسی تصادفی ایستا",
+        "حافظهٔ دسترسی تصادفی ایستا (SRAM)"
+      ],
+      "alternatives_fa": [
+        "حافظهٔ ایستا"
+      ],
+      "definition_en": "A memory technology retaining state through powered bistable circuit operation without periodic cell refresh.",
+      "notes_fa": "با حافظهٔ غیرفرار یکی نیست.",
+      "context_en": "Memory devices."
+    },
+    {
+      "id": "semi-subthreshold",
+      "domain": "semiconductor",
+      "term_en": "subthreshold conduction",
+      "aliases_en": [
+        "subthreshold region",
+        "weak inversion"
+      ],
+      "preferred_fa": [
+        "رسانش زیرآستانه",
+        "ناحیهٔ زیرآستانه"
+      ],
+      "alternatives_fa": [
+        "وارونگی ضعیف"
+      ],
+      "definition_en": "Current or operation below a stated threshold criterion, often associated with weak inversion.",
+      "notes_fa": "وارونگی ضعیف و زیرآستانه در هر مدل دقیقاً مترادف نیستند.",
+      "context_en": "MOSFET transfer curves."
+    },
+    {
+      "id": "semi-subthreshold-swing",
+      "domain": "semiconductor",
+      "term_en": "subthreshold swing",
+      "aliases_en": [
+        "subthreshold slope",
+        "SS"
+      ],
+      "preferred_fa": [
+        "شیب زیرآستانه",
+        "نوسان زیرآستانه"
+      ],
+      "alternatives_fa": [
+        "سوئینگ زیرآستانه"
+      ],
+      "definition_en": "The magnitude of gate-voltage change associated with one decade change in subthreshold current.",
+      "notes_fa": "برخی متون slope را شیب معکوس تعریف می‌کنند؛ واحد mV/dec یا dec/V را بررسی کنید.",
+      "context_en": "MOSFET characterization."
+    },
+    {
+      "id": "semi-surface-potential",
+      "domain": "semiconductor",
+      "term_en": "surface potential",
+      "aliases_en": [
+        "semiconductor surface potential"
+      ],
+      "preferred_fa": [
+        "پتانسیل سطح"
+      ],
+      "alternatives_fa": [
+        "پتانسیل سطحی"
+      ],
+      "definition_en": "Electrostatic potential at a material surface relative to a chosen reference.",
+      "notes_fa": "مرجع و قرارداد علامت مهم است؛ با انرژی سد تفاوت دارد.",
+      "context_en": "MOS electrostatics."
+    },
+    {
+      "id": "semi-tft",
+      "domain": "semiconductor",
+      "term_en": "thin-film transistor",
+      "aliases_en": [
+        "TFT",
+        "thin film transistor"
+      ],
+      "preferred_fa": [
+        "ترانزیستور لایه‌نازک",
+        "ترانزیستور لایه‌نازک (TFT)"
+      ],
+      "alternatives_fa": [
+        "ترانزیستور فیلم نازک"
+      ],
+      "definition_en": "A transistor formed using a deposited or otherwise prepared thin semiconductor film as its active region.",
+      "notes_fa": "هر ترانزیستور دارای یک لایهٔ نازک لزوماً TFT نیست.",
+      "context_en": "Display and thin-film electronics."
+    },
+    {
+      "id": "semi-threshold-voltage",
+      "domain": "semiconductor",
+      "term_en": "threshold voltage",
+      "aliases_en": [
+        "Vth",
+        "V_T",
+        "VT"
+      ],
+      "preferred_fa": [
+        "ولتاژ آستانه"
+      ],
+      "alternatives_fa": [
+        "ولتاژ حد آستانه"
+      ],
+      "definition_en": "A gate voltage defined by a chosen criterion for onset of channel conduction.",
+      "notes_fa": "تعریف استخراج وابسته به روش اندازه‌گیری و مدل است؛ یک آستانهٔ مطلق نیست.",
+      "context_en": "MOSFET characterization."
+    },
+    {
+      "id": "semi-transconductance",
+      "domain": "semiconductor",
+      "term_en": "transconductance",
+      "aliases_en": [
+        "gm",
+        "g_m"
+      ],
+      "preferred_fa": [
+        "ترارسانایی"
+      ],
+      "alternatives_fa": [
+        "رسانایی انتقالی"
+      ],
+      "definition_en": "The incremental change in output current per change in control voltage at specified bias.",
+      "notes_fa": "با رسانندگی ماده و conductance ساده تفاوت دارد.",
+      "context_en": "Small-signal device behavior."
+    },
+    {
+      "id": "semi-channel",
+      "domain": "semiconductor",
+      "term_en": "transistor channel",
+      "aliases_en": [
+        "conduction channel",
+        "channel"
+      ],
+      "preferred_fa": [
+        "کانال ترانزیستور",
+        "کانال رسانش"
+      ],
+      "alternatives_fa": [
+        "کانال"
+      ],
+      "definition_en": "The region providing a controlled conduction path between source and drain.",
+      "notes_fa": "کانال در ارتباطات یا میکروسیالات مفهوم دیگری دارد.",
+      "context_en": "FET device physics."
+    },
+    {
+      "id": "semi-valence-band",
+      "domain": "semiconductor",
+      "term_en": "valence band",
+      "aliases_en": [
+        "VB",
+        "valence-band"
+      ],
+      "preferred_fa": [
+        "نوار ظرفیت"
+      ],
+      "alternatives_fa": [
+        "باند ظرفیت"
+      ],
+      "definition_en": "A range of electronic states typically occupied by bonding electrons at low temperature in a semiconductor.",
+      "notes_fa": "capacity در مدار نیز ظرفیت ترجمه می‌شود؛ قرینهٔ band مهم است.",
+      "context_en": "Band diagrams."
+    },
+    {
+      "id": "semi-velocity-saturation",
+      "domain": "semiconductor",
+      "term_en": "velocity saturation",
+      "aliases_en": [
+        "carrier velocity saturation"
+      ],
+      "preferred_fa": [
+        "اشباع سرعت حامل"
+      ],
+      "alternatives_fa": [
+        "اشباع سرعت"
+      ],
+      "definition_en": "A high-field regime in which carrier drift velocity grows weakly with increasing field.",
+      "notes_fa": "با اشباع جریان یا سرعت حدی نسبیتی یکی نیست.",
+      "context_en": "High-field transport."
+    },
+    {
+      "id": "semi-work-function",
+      "domain": "semiconductor",
+      "term_en": "work function",
+      "aliases_en": [
+        "electron work function"
+      ],
+      "preferred_fa": [
+        "تابع کار"
+      ],
+      "alternatives_fa": [
+        "انرژی تابع کار"
+      ],
+      "definition_en": "The energy required to remove an electron from an electronic chemical potential to vacuum at a surface.",
+      "notes_fa": "با تابع ریاضی کار مکانیکی یا میل الکترونی اشتباه نشود.",
+      "context_en": "Interface energy alignment."
+    },
+    {
+      "id": "cs-aliasing",
+      "domain": "signals",
+      "term_en": "aliasing",
+      "aliases_en": [],
+      "preferred_fa": [
+        "هم‌پوشانی طیفی",
+        "علیاسینگ"
+      ],
+      "alternatives_fa": [
+        "تاخوردگی طیفی"
+      ],
+      "definition_en": "Indistinguishability of distinct analog frequencies after discrete sampling.",
+      "notes_fa": "راه کاهش آن در مثال پایه محدودکردن پهنای باند پیش از نمونه‌برداری است.",
+      "context_en": "aliasing after undersampling"
+    },
+    {
+      "id": "cs-autocorrelation",
+      "domain": "signals",
+      "term_en": "autocorrelation",
+      "aliases_en": [
+        "auto-correlation"
+      ],
+      "preferred_fa": [
+        "خودهمبستگی"
+      ],
+      "alternatives_fa": [
+        "همبستگی خودی"
+      ],
+      "definition_en": "Correlation of a signal with shifted versions of itself under a specified definition.",
+      "notes_fa": "تعریف انرژی، توان یا امیدریاضی بسته به سیگنال متفاوت است.",
+      "context_en": "autocorrelation function"
+    },
+    {
+      "id": "cs-band-pass-filter",
+      "domain": "signals",
+      "term_en": "band-pass filter",
+      "aliases_en": [
+        "BPF",
+        "bandpass filter"
+      ],
+      "preferred_fa": [
+        "فیلتر میان‌گذر"
+      ],
+      "alternatives_fa": [
+        "فیلتر باندگذر"
+      ],
+      "definition_en": "Filter that preferentially passes a frequency band bounded on both sides.",
+      "notes_fa": "با میان‌نگذر یا فیلتر حذف باند متفاوت است.",
+      "context_en": "RF band-pass filter"
+    },
+    {
+      "id": "cs-bibo-stability",
+      "domain": "signals",
+      "term_en": "BIBO stability",
+      "aliases_en": [
+        "bounded-input bounded-output stability"
+      ],
+      "preferred_fa": [
+        "پایداری ورودی کراندار–خروجی کراندار"
+      ],
+      "alternatives_fa": [
+        "پایداری BIBO"
+      ],
+      "definition_en": "Property that every bounded input yields a bounded output.",
+      "notes_fa": "با پایداری داخلی یا مجانبی سیستم الزاماً معادل نیست.",
+      "context_en": "BIBO stable system"
+    },
+    {
+      "id": "cs-causality",
+      "domain": "signals",
+      "term_en": "causality",
+      "aliases_en": [
+        "causal system"
+      ],
+      "preferred_fa": [
+        "علیت",
+        "سیستم علّی"
+      ],
+      "alternatives_fa": [
+        "سببیت"
+      ],
+      "definition_en": "Property that output at a time does not depend on future input values.",
+      "notes_fa": "علّی بودن به ناحیه همگرایی و فرض مدل نیز وابسته است.",
+      "context_en": "causal impulse response"
+    },
+    {
+      "id": "cs-continuous-time-signal",
+      "domain": "signals",
+      "term_en": "continuous-time signal",
+      "aliases_en": [
+        "CT signal"
+      ],
+      "preferred_fa": [
+        "سیگنال زمان‌پیوسته"
+      ],
+      "alternatives_fa": [
+        "سیگنال پیوسته‌زمان"
+      ],
+      "definition_en": "Signal defined over a continuous time variable.",
+      "notes_fa": "پیوستگی دامنه لزوماً شرط زمان‌پیوسته بودن نیست.",
+      "context_en": "continuous-time waveform"
+    },
+    {
+      "id": "cs-convolution",
+      "domain": "signals",
+      "term_en": "convolution",
+      "aliases_en": [
+        "convolution integral",
+        "convolution sum"
+      ],
+      "preferred_fa": [
+        "هم‌پیچی",
+        "کانولوشن"
+      ],
+      "alternatives_fa": [
+        "پیچش"
+      ],
+      "definition_en": "Operation combining shifted products of two functions or sequences by integration or summation.",
+      "notes_fa": "در سیستم LTI خروجی حالت صفر از هم‌پیچی ورودی و پاسخ ضربه به دست می‌آید.",
+      "context_en": "linear convolution"
+    },
+    {
+      "id": "cs-correlation",
+      "domain": "signals",
+      "term_en": "correlation",
+      "aliases_en": [
+        "signal correlation"
+      ],
+      "preferred_fa": [
+        "همبستگی",
+        "همبستگی متقابل"
+      ],
+      "alternatives_fa": [
+        "کورولاسیون"
+      ],
+      "definition_en": "Measure of similarity between two signals as a function of relative shift.",
+      "notes_fa": "در سیگنال مختلط مزدوج‌گیری مهم است؛ با هم‌پیچی یکی نیست.",
+      "context_en": "cross-correlation of sequences"
+    },
+    {
+      "id": "cs-discrete-fourier-transform",
+      "domain": "signals",
+      "term_en": "discrete Fourier transform",
+      "aliases_en": [
+        "DFT"
+      ],
+      "preferred_fa": [
+        "تبدیل فوریه گسسته"
+      ],
+      "alternatives_fa": [
+        "تبدیل DFT"
+      ],
+      "definition_en": "Finite transform mapping a sequence to a set of frequency-indexed coefficients.",
+      "notes_fa": "DFT با DTFT فرق دارد؛ طول تبدیل را حفظ کنید.",
+      "context_en": "N-point DFT"
+    },
+    {
+      "id": "cs-discrete-time-signal",
+      "domain": "signals",
+      "term_en": "discrete-time signal",
+      "aliases_en": [
+        "DT signal"
+      ],
+      "preferred_fa": [
+        "سیگنال زمان‌گسسته"
+      ],
+      "alternatives_fa": [
+        "سیگنال گسسته‌زمان"
+      ],
+      "definition_en": "Sequence defined at discrete time indices.",
+      "notes_fa": "گسسته بودن زمان الزاماً به معنای کوانتیزه بودن دامنه نیست.",
+      "context_en": "discrete-time sequence"
+    },
+    {
+      "id": "cs-fast-fourier-transform",
+      "domain": "signals",
+      "term_en": "fast Fourier transform",
+      "aliases_en": [
+        "FFT"
+      ],
+      "preferred_fa": [
+        "تبدیل سریع فوریه"
+      ],
+      "alternatives_fa": [
+        "الگوریتم FFT"
+      ],
+      "definition_en": "Family of algorithms for efficiently computing the DFT.",
+      "notes_fa": "FFT الگوریتم محاسبه DFT است، نه تبدیلی مستقل با تعریف متفاوت.",
+      "context_en": "radix-2 FFT"
+    },
+    {
+      "id": "cs-finite-impulse-response",
+      "domain": "signals",
+      "term_en": "finite impulse response",
+      "aliases_en": [
+        "FIR"
+      ],
+      "preferred_fa": [
+        "پاسخ ضربه محدود"
+      ],
+      "alternatives_fa": [
+        "فیلتر FIR"
+      ],
+      "definition_en": "Impulse response that is nonzero over only finitely many sample indices.",
+      "notes_fa": "FIR بر اساس طول پاسخ ضربه تعریف می‌شود، نه صرفاً شکل پیاده‌سازی.",
+      "context_en": "FIR filter"
+    },
+    {
+      "id": "cs-fourier-transform",
+      "domain": "signals",
+      "term_en": "Fourier transform",
+      "aliases_en": [
+        "FT"
+      ],
+      "preferred_fa": [
+        "تبدیل فوریه"
+      ],
+      "alternatives_fa": [
+        "ترادیسی فوریه"
+      ],
+      "definition_en": "Representation of a signal by continuous spectral components under a specified transform convention.",
+      "notes_fa": "علامت نمای مختلط و ضریب نرمال‌سازی در دو قرارداد رایج متفاوت‌اند.",
+      "context_en": "continuous Fourier transform"
+    },
+    {
+      "id": "cs-frequency-response",
+      "domain": "signals",
+      "term_en": "frequency response",
+      "aliases_en": [],
+      "preferred_fa": [
+        "پاسخ فرکانسی"
+      ],
+      "alternatives_fa": [
+        "پاسخ بسامدی"
+      ],
+      "definition_en": "Complex response of a system to sinusoidal components across frequency.",
+      "notes_fa": "دامنه و فاز هر دو بخشی از پاسخ فرکانسی‌اند.",
+      "context_en": "frequency response magnitude"
+    },
+    {
+      "id": "cs-group-delay",
+      "domain": "signals",
+      "term_en": "group delay",
+      "aliases_en": [],
+      "preferred_fa": [
+        "تأخیر گروهی"
+      ],
+      "alternatives_fa": [
+        "درنگ گروهی"
+      ],
+      "definition_en": "Negative derivative of unwrapped phase with respect to angular frequency.",
+      "notes_fa": "واحد زمان دارد؛ با تأخیر فاز برای سیستم‌های پاشنده یکسان نیست.",
+      "context_en": "group delay of a filter"
+    },
+    {
+      "id": "cs-high-pass-filter",
+      "domain": "signals",
+      "term_en": "high-pass filter",
+      "aliases_en": [
+        "HPF",
+        "high pass filter"
+      ],
+      "preferred_fa": [
+        "فیلتر بالاگذر"
+      ],
+      "alternatives_fa": [
+        "صافی بالاگذر"
+      ],
+      "definition_en": "Filter that preferentially passes higher frequencies and attenuates lower frequencies.",
+      "notes_fa": "مؤلفه DC در بالاگذر ایده‌آل عبور نمی‌کند.",
+      "context_en": "high-pass response"
+    },
+    {
+      "id": "cs-impulse-response",
+      "domain": "signals",
+      "term_en": "impulse response",
+      "aliases_en": [],
+      "preferred_fa": [
+        "پاسخ ضربه"
+      ],
+      "alternatives_fa": [
+        "پاسخ ایمپالس"
+      ],
+      "definition_en": "Output of a system to its unit impulse input with specified zero initial conditions.",
+      "notes_fa": "ضربه در زمان پیوسته تابع دلتای دیراک و در زمان گسسته دنباله واحد است.",
+      "context_en": "LTI impulse response"
+    },
+    {
+      "id": "cs-infinite-impulse-response",
+      "domain": "signals",
+      "term_en": "infinite impulse response",
+      "aliases_en": [
+        "IIR"
+      ],
+      "preferred_fa": [
+        "پاسخ ضربه نامحدود"
+      ],
+      "alternatives_fa": [
+        "فیلتر IIR"
+      ],
+      "definition_en": "Impulse response that can remain nonzero for infinitely many sample indices.",
+      "notes_fa": "IIR می‌تواند پایدار یا ناپایدار باشد؛ طول پاسخ معیار تعریف است.",
+      "context_en": "IIR filter"
+    },
+    {
+      "id": "cs-laplace-transform",
+      "domain": "signals",
+      "term_en": "Laplace transform",
+      "aliases_en": [],
+      "preferred_fa": [
+        "تبدیل لاپلاس"
+      ],
+      "alternatives_fa": [
+        "ترادیسی لاپلاس"
+      ],
+      "definition_en": "Integral transform with a complex frequency variable, subject to convergence conditions.",
+      "notes_fa": "تبدیل یک‌طرفه و دوطرفه و ناحیه همگرایی را مشخص کنید.",
+      "context_en": "bilateral Laplace transform"
+    },
+    {
+      "id": "cs-linearity",
+      "domain": "signals",
+      "term_en": "linearity",
+      "aliases_en": [
+        "linear system"
+      ],
+      "preferred_fa": [
+        "خطی‌بودن",
+        "سیستم خطی"
+      ],
+      "alternatives_fa": [
+        "خطی بودن"
+      ],
+      "definition_en": "Property of preserving scaled sums of inputs in a system mapping.",
+      "notes_fa": "خطی‌بودن با تغییرناپذیری زمانی دو ویژگی مستقل است.",
+      "context_en": "test of system linearity"
+    },
+    {
+      "id": "cs-low-pass-filter",
+      "domain": "signals",
+      "term_en": "low-pass filter",
+      "aliases_en": [
+        "LPF",
+        "low pass filter"
+      ],
+      "preferred_fa": [
+        "فیلتر پایین‌گذر"
+      ],
+      "alternatives_fa": [
+        "صافی پایین‌گذر"
+      ],
+      "definition_en": "Filter that preferentially passes frequencies below a specified range.",
+      "notes_fa": "فرکانس قطع طبق تعریف پاسخ، مثلاً افت ۳ دسی‌بل، تعیین می‌شود.",
+      "context_en": "low-pass anti-alias filter"
+    },
+    {
+      "id": "cs-nyquist-rate",
+      "domain": "signals",
+      "term_en": "Nyquist rate",
+      "aliases_en": [],
+      "preferred_fa": [
+        "نرخ نایکوئیست"
+      ],
+      "alternatives_fa": [
+        "حداقل نرخ نمونه‌برداری نایکوئیست"
+      ],
+      "definition_en": "Twice the highest frequency for a conventional baseband bandlimited signal in ideal sampling theory.",
+      "notes_fa": "با فرکانس نایکوئیست که نصف نرخ نمونه‌برداری است اشتباه نشود.",
+      "context_en": "Nyquist rate for a low-pass signal"
+    },
+    {
+      "id": "cs-phase-response",
+      "domain": "signals",
+      "term_en": "phase response",
+      "aliases_en": [],
+      "preferred_fa": [
+        "پاسخ فاز"
+      ],
+      "alternatives_fa": [
+        "پاسخ فازی"
+      ],
+      "definition_en": "Phase of a frequency response as a function of frequency.",
+      "notes_fa": "فاز پیچیده و فاز بازشده ممکن است در نمودار متفاوت نمایش داده شوند.",
+      "context_en": "unwrapped phase response"
+    },
+    {
+      "id": "cs-pole",
+      "domain": "signals",
+      "term_en": "pole",
+      "aliases_en": [],
+      "preferred_fa": [
+        "قطب"
+      ],
+      "alternatives_fa": [
+        "ریشه مخرج تابع انتقال"
+      ],
+      "definition_en": "Singularity of a rational transfer function after cancellation of common factors.",
+      "notes_fa": "قطب الکتریکی و قطب تابع انتقال مترادف نیستند.",
+      "context_en": "dominant pole"
+    },
+    {
+      "id": "cs-quantization",
+      "domain": "signals",
+      "term_en": "quantization",
+      "aliases_en": [],
+      "preferred_fa": [
+        "کوانتیزاسیون",
+        "چندیسازی"
+      ],
+      "alternatives_fa": [
+        "گسسته‌سازی دامنه"
+      ],
+      "definition_en": "Mapping values to a finite or countable set of representative levels.",
+      "notes_fa": "با نمونه‌برداری زمان و کدگذاری دودویی تمایز دارد.",
+      "context_en": "ADC quantization"
+    },
+    {
+      "id": "cs-sampling",
+      "domain": "signals",
+      "term_en": "sampling",
+      "aliases_en": [
+        "signal sampling"
+      ],
+      "preferred_fa": [
+        "نمونه‌برداری"
+      ],
+      "alternatives_fa": [
+        "نمونه‌گیری"
+      ],
+      "definition_en": "Operation of observing a signal at selected time or spatial positions.",
+      "notes_fa": "با کوانتیزاسیون دامنه عملیات متفاوتی است.",
+      "context_en": "uniform sampling"
+    },
+    {
+      "id": "cs-sampling-frequency",
+      "domain": "signals",
+      "term_en": "sampling frequency",
+      "aliases_en": [
+        "sampling rate",
+        "sample rate"
+      ],
+      "preferred_fa": [
+        "فرکانس نمونه‌برداری",
+        "نرخ نمونه‌برداری"
+      ],
+      "alternatives_fa": [
+        "بسامد نمونه‌برداری"
+      ],
+      "definition_en": "Number of uniformly spaced samples per unit time.",
+      "notes_fa": "واحد رایج هرتز است، نه بیت بر ثانیه.",
+      "context_en": "sampling frequency Fs"
+    },
+    {
+      "id": "cs-signal",
+      "domain": "signals",
+      "term_en": "signal",
+      "aliases_en": [],
+      "preferred_fa": [
+        "سیگنال",
+        "علامت"
+      ],
+      "alternatives_fa": [
+        "نشانک"
+      ],
+      "definition_en": "Quantity varying with one or more independent variables and carrying information or representing a process.",
+      "notes_fa": "در متن مهندسی برق سیگنال رایج است؛ علامت ممکن است با sign اشتباه شود.",
+      "context_en": "continuous-time signal"
+    },
+    {
+      "id": "cs-spectral-leakage",
+      "domain": "signals",
+      "term_en": "spectral leakage",
+      "aliases_en": [],
+      "preferred_fa": [
+        "نشت طیفی"
+      ],
+      "alternatives_fa": [
+        "تراوش طیفی"
+      ],
+      "definition_en": "Spread of spectral energy across DFT bins due to finite observation and windowing.",
+      "notes_fa": "با سیگنال نشتی الکتریکی در سخت‌افزار فرق دارد.",
+      "context_en": "spectral leakage in FFT"
+    },
+    {
+      "id": "cs-state-space-representation",
+      "domain": "signals",
+      "term_en": "state-space representation",
+      "aliases_en": [
+        "state space model"
+      ],
+      "preferred_fa": [
+        "نمایش فضای حالت"
+      ],
+      "alternatives_fa": [
+        "مدل فضای حالت"
+      ],
+      "definition_en": "Model using internal state variables and equations governing state evolution and output.",
+      "notes_fa": "متغیر حالت ممکن است معادل مستقیم کمیت فیزیکی نباشد.",
+      "context_en": "state-space model"
+    },
+    {
+      "id": "cs-step-response",
+      "domain": "signals",
+      "term_en": "step response",
+      "aliases_en": [],
+      "preferred_fa": [
+        "پاسخ پله"
+      ],
+      "alternatives_fa": [
+        "پاسخ پله‌ای"
+      ],
+      "definition_en": "Output of a system to a unit step input under stated initial conditions.",
+      "notes_fa": "با پاسخ ضربه فرق دارد؛ شرایط اولیه در تحلیل مهم است.",
+      "context_en": "unit-step response"
+    },
+    {
+      "id": "cs-time-invariance",
+      "domain": "signals",
+      "term_en": "time invariance",
+      "aliases_en": [
+        "time-invariant system"
+      ],
+      "preferred_fa": [
+        "تغییرناپذیری زمانی",
+        "ناوردایی زمانی"
+      ],
+      "alternatives_fa": [
+        "استقلال زمانی"
+      ],
+      "definition_en": "Property that shifting the input in time produces the correspondingly shifted output.",
+      "notes_fa": "پارامتر ثابت در زمان به‌تنهایی برای همه توصیف‌های سیستم کافی نیست.",
+      "context_en": "linear time-invariant system"
+    },
+    {
+      "id": "cs-transfer-function",
+      "domain": "signals",
+      "term_en": "transfer function",
+      "aliases_en": [
+        "system function"
+      ],
+      "preferred_fa": [
+        "تابع انتقال"
+      ],
+      "alternatives_fa": [
+        "تابع تبدیل سیستم"
+      ],
+      "definition_en": "Ratio of transformed output to transformed input for a linear system in zero initial state.",
+      "notes_fa": "در تحلیل حالت اولیه غیرصفر، فقط این نسبت کافی نیست.",
+      "context_en": "transfer function H(s)"
+    },
+    {
+      "id": "cs-window-function",
+      "domain": "signals",
+      "term_en": "window function",
+      "aliases_en": [
+        "windowing function"
+      ],
+      "preferred_fa": [
+        "تابع پنجره"
+      ],
+      "alternatives_fa": [
+        "تابع وزن‌دهی پنجره‌ای"
+      ],
+      "definition_en": "Weighting function applied to a finite observation before spectral estimation or processing.",
+      "notes_fa": "پنجره شکل لوب اصلی و فرعی را تغییر می‌دهد؛ همه پنجره‌ها یکسان نیستند.",
+      "context_en": "Hann window function"
+    },
+    {
+      "id": "cs-z-transform",
+      "domain": "signals",
+      "term_en": "z-transform",
+      "aliases_en": [
+        "Z transform"
+      ],
+      "preferred_fa": [
+        "تبدیل z"
+      ],
+      "alternatives_fa": [
+        "تبدیل زد"
+      ],
+      "definition_en": "Transform for sequences using powers of a complex variable z.",
+      "notes_fa": "ناحیه همگرایی به تفسیر سیستم و معکوس تبدیل کمک می‌کند.",
+      "context_en": "bilateral z-transform"
+    },
+    {
+      "id": "cs-zero",
+      "domain": "signals",
+      "term_en": "zero",
+      "aliases_en": [
+        "transfer-function zero"
+      ],
+      "preferred_fa": [
+        "صفر تابع انتقال",
+        "صفر"
+      ],
+      "alternatives_fa": [
+        "ریشه صورت"
+      ],
+      "definition_en": "Value of the transform variable where the transfer function vanishes, after appropriate cancellation.",
+      "notes_fa": "صفر پاسخ تابع انتقال ممکن است با قطب حذف‌شده متفاوت باشد.",
+      "context_en": "transmission zero"
+    }
+  ]
+}

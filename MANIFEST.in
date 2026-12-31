@@ -1,0 +1,14 @@
+include README.md README.fa.md LICENSE THIRD_PARTY_NOTICES.md CHANGELOG.md CONTRIBUTING.md AGENTS.md
+recursive-include docs *.md
+recursive-include examples *.html *.json *.svg *.csv
+recursive-include fixtures *.pdf *.docx *.png *.py *.json
+recursive-include scripts *.py *.mjs
+recursive-include tests *.py
+recursive-include .github *.yml
+global-exclude __pycache__ *.py[cod] .DS_Store
+prune out
+prune release
+prune build
+prune dist
+
+recursive-include src/stqa/data *.json

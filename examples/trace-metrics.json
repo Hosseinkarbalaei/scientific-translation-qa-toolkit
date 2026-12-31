@@ -1,0 +1,27 @@
+{
+  "width": 640,
+  "height": 360,
+  "threshold": 126,
+  "threshold_method": "otsu",
+  "invert": false,
+  "simplify_px": 0.0,
+  "foreground_pixels": 8435,
+  "contours": 21,
+  "vertices_before_simplify": 942,
+  "vertices": 942,
+  "vector_validation": {
+    "vector_only": true,
+    "path_elements": 1
+  },
+  "warnings": [
+    "Geometric monochrome trace only; no semantic symbols, editable text, or circuit connectivity.",
+    "Thresholding may lose color, faint details, or subpixel information. Retain and compare the original."
+  ],
+  "similarity": {
+    "status": "rendered",
+    "renderer": "Inkscape",
+    "foreground_iou": 1.0,
+    "pixel_agreement": 1.0,
+    "comparison_target": "thresholded monochrome input, not unprocessed original"
+  }
+}

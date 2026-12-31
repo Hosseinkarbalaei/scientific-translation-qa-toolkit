@@ -1,0 +1,11 @@
+# Limitations and responsible use
+
+- A global token inventory does not align source and translated paragraphs semantically. A swapped number may cancel out another swapped number.
+- Document lengths/blocks are not comparable across scripts automatically. Reference labels can be mistaken for scientific values; literal expression matching cannot prove algebraic equivalence. Units are recognized only in a limited explicit lexicon. No dimensional analysis or unit conversion is performed. A Persian written-out unit might appear as a missing/extra token.
+- PDF extraction can omit glyphs or mathematical content. Image-only flags are heuristic and do not run OCR; inspect original page images when operators or exponents are suspect. OMML in DOCX is counted but not algebraically interpreted.
+- RTL/justify is a paragraph-level request, not Word rendering. Intentional centered captions or headings can be flagged; nested styles/conditional table formatting and run-level bidi require visual checking.
+- The SVG tracing feature follows a thresholded monochrome mask. It creates filled polygonal contours, not source vectors, editable text or circuit-aware reconstruction. Color/weak strokes/antialias details may be lost and simplification may change holes. Mask agreement is not scientific accuracy.
+- PDF/DOCX parsing and trace are local. Reports may still reveal private numbers or formula tokens. Share only when authorized. Avoid treating untrusted documents as safe solely because this tool is offline.
+- This is an alpha research aid, not a compliance certification, scientific peer review or replacement for checking the authoritative source.
+- The v0.2.0 term bank offers original editorial candidates; it does not claim standard terminology. Literal matches across the entire document may overlap, match ambiguous senses, or miss inflections/paraphrase. A found equivalent in an unrelated paragraph is not evidence of correct local translation. Domain filters and custom glossaries assist review; no term auto-replacement occurs.
+- The optional local HTTP workspace is limited to trusted single-user loopback use, small files (5 MiB each), and review of an existing translation. It deliberately has no translation engine, hosted service, remote authentication, production upload system, or encrypted document storage.

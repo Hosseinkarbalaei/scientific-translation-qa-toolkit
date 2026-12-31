@@ -1,0 +1,1480 @@
+[
+  {
+    "id": "cp-feedback",
+    "domain": "control",
+    "term_en": "Feedback",
+    "aliases_en": [
+      "feedback signal"
+    ],
+    "preferred_fa": [
+      "بازخورد"
+    ],
+    "alternatives_fa": [
+      "فیدبک"
+    ],
+    "definition_en": "Information from a system output routed back to influence the input or control action.",
+    "notes_fa": "بازخورد را با پاسخ خروجی یکسان نگیرید؛ مسیر بازگشت اطلاعات مدنظر است.",
+    "context_en": "Negative feedback is used to stabilize the loop."
+  },
+  {
+    "id": "cp-open-loop",
+    "domain": "control",
+    "term_en": "Open-loop control",
+    "aliases_en": [
+      "open loop"
+    ],
+    "preferred_fa": [
+      "کنترل حلقه‌باز"
+    ],
+    "alternatives_fa": [
+      "کنترل بدون بازخورد"
+    ],
+    "definition_en": "Control action determined without measuring the output for correction.",
+    "notes_fa": "حلقه‌باز ممکن است از اندازه‌گیری ورودی یا جبران پیش‌خور استفاده کند.",
+    "context_en": "The actuator is driven by an open-loop controller."
+  },
+  {
+    "id": "cp-closed-loop",
+    "domain": "control",
+    "term_en": "Closed-loop control",
+    "aliases_en": [
+      "closed loop"
+    ],
+    "preferred_fa": [
+      "کنترل حلقه‌بسته"
+    ],
+    "alternatives_fa": [
+      "کنترل بازخوردی"
+    ],
+    "definition_en": "Control in which measured output influences the command or actuation.",
+    "notes_fa": "وجود بازخورد به‌تنهایی تضمین پایداری نیست.",
+    "context_en": "Closed-loop control reduces tracking error."
+  },
+  {
+    "id": "cp-setpoint",
+    "domain": "control",
+    "term_en": "Setpoint",
+    "aliases_en": [
+      "set point",
+      "reference value"
+    ],
+    "preferred_fa": [
+      "نقطهٔ تنظیم",
+      "مقدار مرجع"
+    ],
+    "alternatives_fa": [
+      "مقدار مطلوب"
+    ],
+    "definition_en": "A desired operating value against which a measured variable is compared.",
+    "notes_fa": "نقطه تنظیم با نقطه کار واقعی متفاوت است.",
+    "context_en": "The temperature setpoint is 40°C."
+  },
+  {
+    "id": "cp-plant",
+    "domain": "control",
+    "term_en": "Plant",
+    "aliases_en": [
+      "process"
+    ],
+    "preferred_fa": [
+      "فرایند تحت کنترل",
+      "سامانهٔ تحت کنترل"
+    ],
+    "alternatives_fa": [
+      "پلنت"
+    ],
+    "definition_en": "The physical or mathematical system acted on by a controller.",
+    "notes_fa": "در متن کنترل، plant الزاماً کارخانه نیست؛ process نیز بسته به متن فرایند صنعتی است.",
+    "context_en": "The plant model includes motor inertia."
+  },
+  {
+    "id": "cp-actuator",
+    "domain": "control",
+    "term_en": "Actuator",
+    "aliases_en": [
+      "final control element"
+    ],
+    "preferred_fa": [
+      "عملگر"
+    ],
+    "alternatives_fa": [
+      "محرک"
+    ],
+    "definition_en": "A device that converts a control command into a physical action.",
+    "notes_fa": "در مکانیک و MEMS عملگر را با حسگر اشتباه نگیرید.",
+    "context_en": "The actuator adjusts valve position."
+  },
+  {
+    "id": "cp-transfer-function",
+    "domain": "control",
+    "term_en": "Transfer function",
+    "aliases_en": [
+      "system transfer function"
+    ],
+    "preferred_fa": [
+      "تابع تبدیل"
+    ],
+    "alternatives_fa": [
+      "تابع انتقال"
+    ],
+    "definition_en": "For an LTI system, the ratio of transformed output to input under zero initial conditions.",
+    "notes_fa": "تابع تبدیل با بهره ثابت یکسان نیست؛ ممکن است تابع متغیر مختلط باشد.",
+    "context_en": "The transfer function has two poles."
+  },
+  {
+    "id": "cp-state-space",
+    "domain": "control",
+    "term_en": "State-space model",
+    "aliases_en": [
+      "state space",
+      "state-space representation"
+    ],
+    "preferred_fa": [
+      "مدل فضای حالت"
+    ],
+    "alternatives_fa": [
+      "نمایش فضای حالت"
+    ],
+    "definition_en": "A system representation using internal state variables and input/output equations.",
+    "notes_fa": "state به حالت سامانه اشاره دارد، نه وضعیت ظاهری دستگاه.",
+    "context_en": "A state-space model describes the coupled dynamics."
+  },
+  {
+    "id": "cp-pole",
+    "domain": "control",
+    "term_en": "Pole",
+    "aliases_en": [
+      "system pole"
+    ],
+    "preferred_fa": [
+      "قطب"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "A singularity of a rational transfer function where its value becomes unbounded, after removing cancellations.",
+    "notes_fa": "در سیستم‌های چندمتغیره تعریف قطب ممکن است نیازمند بررسی تحقق باشد.",
+    "context_en": "The pole moves into the right half-plane."
+  },
+  {
+    "id": "cp-zero",
+    "domain": "control",
+    "term_en": "Zero",
+    "aliases_en": [
+      "transfer-function zero"
+    ],
+    "preferred_fa": [
+      "صفر تابع تبدیل"
+    ],
+    "alternatives_fa": [
+      "صفر"
+    ],
+    "definition_en": "A point at which a scalar transfer function vanishes, after removing cancellations.",
+    "notes_fa": "«صفر» بدون بافت ممکن است مقدار عددی یا آفست باشد.",
+    "context_en": "The zero affects the transient response."
+  },
+  {
+    "id": "cp-stability",
+    "domain": "control",
+    "term_en": "Stability",
+    "aliases_en": [
+      "system stability"
+    ],
+    "preferred_fa": [
+      "پایداری"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "A property describing whether a system's behavior remains bounded or returns near an equilibrium under specified perturbations.",
+    "notes_fa": "نوع پایداری (BIBO، لیاپانوف یا مجانبی) را مطابق متن مشخص کنید.",
+    "context_en": "The stability criterion is evaluated for the linearized model."
+  },
+  {
+    "id": "cp-gain-margin",
+    "domain": "control",
+    "term_en": "Gain margin",
+    "aliases_en": [
+      "gain-margin"
+    ],
+    "preferred_fa": [
+      "حاشیهٔ بهره"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "The multiplicative change in loop gain permitted before instability at a phase crossover, under the usual loop-margin assumptions.",
+    "notes_fa": "معمولاً نسبت یا دسی‌بل بیان می‌شود؛ با حاشیه فاز اشتباه نشود.",
+    "context_en": "The gain margin is reported in decibels."
+  },
+  {
+    "id": "cp-phase-margin",
+    "domain": "control",
+    "term_en": "Phase margin",
+    "aliases_en": [
+      "phase-margin"
+    ],
+    "preferred_fa": [
+      "حاشیهٔ فاز"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "Angular distance from the critical phase at the unity loop-gain crossover, given a conventional negative-feedback loop.",
+    "notes_fa": "مقدار مثبت به‌تنهایی برای همه سامانه‌ها اثبات پایداری نیست.",
+    "context_en": "The phase margin increases with compensation."
+  },
+  {
+    "id": "cp-step-response",
+    "domain": "control",
+    "term_en": "Step response",
+    "aliases_en": [
+      "unit step response"
+    ],
+    "preferred_fa": [
+      "پاسخ پله"
+    ],
+    "alternatives_fa": [
+      "پاسخ به ورودی پله‌ای"
+    ],
+    "definition_en": "Output trajectory caused by applying a step input under specified initial conditions.",
+    "notes_fa": "step در اینجا پله است، نه مرحلهٔ اجرای فرایند.",
+    "context_en": "The step response shows a small overshoot."
+  },
+  {
+    "id": "cp-settling-time",
+    "domain": "control",
+    "term_en": "Settling time",
+    "aliases_en": [
+      "settling-time"
+    ],
+    "preferred_fa": [
+      "زمان نشست"
+    ],
+    "alternatives_fa": [
+      "زمان استقرار"
+    ],
+    "definition_en": "Time after an input change at which the response enters and remains within a stated tolerance band.",
+    "notes_fa": "باند تحمل مثلاً دو درصد باید در متن مشخص باشد.",
+    "context_en": "Settling time is measured within a 2% band."
+  },
+  {
+    "id": "cp-overshoot",
+    "domain": "control",
+    "term_en": "Overshoot",
+    "aliases_en": [
+      "peak overshoot"
+    ],
+    "preferred_fa": [
+      "فراجهش"
+    ],
+    "alternatives_fa": [
+      "بیش‌جهش"
+    ],
+    "definition_en": "The amount by which a transient response exceeds its final or reference value.",
+    "notes_fa": "واحد درصدی یا مطلق را حفظ کنید.",
+    "context_en": "The overshoot is below the design limit."
+  },
+  {
+    "id": "cp-steady-state-error",
+    "domain": "control",
+    "term_en": "Steady-state error",
+    "aliases_en": [
+      "steady state error"
+    ],
+    "preferred_fa": [
+      "خطای حالت ماندگار"
+    ],
+    "alternatives_fa": [
+      "خطای حالت پایدار"
+    ],
+    "definition_en": "The limiting tracking error after transients have decayed, when the limit exists.",
+    "notes_fa": "منظور خطای نهایی است، نه نویز لحظه‌ای.",
+    "context_en": "Integral action can reduce steady-state error."
+  },
+  {
+    "id": "cp-pid",
+    "domain": "control",
+    "term_en": "PID controller",
+    "aliases_en": [
+      "proportional-integral-derivative controller",
+      "PID"
+    ],
+    "preferred_fa": [
+      "کنترل‌کنندهٔ تناسبی–انتگرالی–مشتقی"
+    ],
+    "alternatives_fa": [
+      "کنترل‌کننده PID"
+    ],
+    "definition_en": "A controller combining proportional, integral and derivative actions on appropriate signals.",
+    "notes_fa": "در پیاده‌سازی عملی مشتق ممکن است روی خروجی اعمال شود؛ از فرض جزئیات خودداری کنید.",
+    "context_en": "The PID controller uses filtered derivative action."
+  },
+  {
+    "id": "cp-integrator-windup",
+    "domain": "control",
+    "term_en": "Integrator windup",
+    "aliases_en": [
+      "integral windup"
+    ],
+    "preferred_fa": [
+      "انباشت انتگرال‌گیر"
+    ],
+    "alternatives_fa": [
+      "اشباع انباشتی انتگرال‌گیر"
+    ],
+    "definition_en": "Growth of a controller's integral state while the commanded action is constrained or saturated.",
+    "notes_fa": "windup اصطلاح رفتار انتگرال‌گیر است، نه سیم‌پیچی فیزیکی.",
+    "context_en": "Anti-windup logic limits integrator accumulation."
+  },
+  {
+    "id": "cp-feedforward",
+    "domain": "control",
+    "term_en": "Feedforward control",
+    "aliases_en": [
+      "feed-forward"
+    ],
+    "preferred_fa": [
+      "کنترل پیش‌خور"
+    ],
+    "alternatives_fa": [
+      "پیش‌خور"
+    ],
+    "definition_en": "Control that uses measured or predicted inputs and a model to compensate before output error develops.",
+    "notes_fa": "پیش‌خور و بازخورد می‌توانند هم‌زمان استفاده شوند.",
+    "context_en": "Feedforward control compensates a measured load change."
+  },
+  {
+    "id": "cp-observability",
+    "domain": "control",
+    "term_en": "Observability",
+    "aliases_en": [
+      "state observability"
+    ],
+    "preferred_fa": [
+      "مشاهده‌پذیری"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "A property specifying whether the internal state can be inferred from available output and known inputs over time.",
+    "notes_fa": "در فضای حالت با اندازه‌گیری مستقیم تمام حالت‌ها یکی نیست.",
+    "context_en": "The observability matrix is full rank."
+  },
+  {
+    "id": "cp-controllability",
+    "domain": "control",
+    "term_en": "Controllability",
+    "aliases_en": [
+      "state controllability"
+    ],
+    "preferred_fa": [
+      "کنترل‌پذیری"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "A property concerning whether a state can be driven to a desired state using admissible inputs over a specified interval.",
+    "notes_fa": "کنترل‌پذیری با قابلیت عملی ساخت کنترل‌کننده محدود یا مقاوم فرق دارد.",
+    "context_en": "Controllability is assessed from the state matrices."
+  },
+  {
+    "id": "cp-active-power",
+    "domain": "power",
+    "term_en": "Active power",
+    "aliases_en": [
+      "real power",
+      "true power"
+    ],
+    "preferred_fa": [
+      "توان اکتیو",
+      "توان حقیقی"
+    ],
+    "alternatives_fa": [
+      "توان فعال"
+    ],
+    "definition_en": "Average instantaneous electrical power transferred over a specified interval, typically a full AC period.",
+    "notes_fa": "در AC سینوسی P=VI cosφ با مقادیر مؤثر؛ در غیرسینوسی تعریف متوسط عمومی‌تر است.",
+    "context_en": "Active power is measured in watts."
+  },
+  {
+    "id": "cp-reactive-power",
+    "domain": "power",
+    "term_en": "Reactive power",
+    "aliases_en": [
+      "var"
+    ],
+    "preferred_fa": [
+      "توان راکتیو"
+    ],
+    "alternatives_fa": [
+      "توان واکنشی"
+    ],
+    "definition_en": "In sinusoidal steady state, the quadrature component of complex power associated with periodic energy exchange.",
+    "notes_fa": "var واحد است و در متن چندمعنایی ممکن است مخفف متغیر باشد.",
+    "context_en": "The capacitor bank supplies reactive power."
+  },
+  {
+    "id": "cp-apparent-power",
+    "domain": "power",
+    "term_en": "Apparent power",
+    "aliases_en": [
+      "volt-ampere"
+    ],
+    "preferred_fa": [
+      "توان ظاهری"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "The product of RMS voltage and RMS current for a specified single-phase load.",
+    "notes_fa": "در سیستم سه‌فاز قرارداد اندازه‌گیری و عدم تعادل اهمیت دارد.",
+    "context_en": "Apparent power is expressed in volt-amperes."
+  },
+  {
+    "id": "cp-power-factor",
+    "domain": "power",
+    "term_en": "Power factor",
+    "aliases_en": [
+      "PF"
+    ],
+    "preferred_fa": [
+      "ضریب توان"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "Ratio of active power to apparent power, subject to the chosen system and measurement conventions.",
+    "notes_fa": "برای موج سینوسی با cosφ برابر است؛ اعوجاج نیز ضریب توان را تغییر می‌دهد.",
+    "context_en": "Harmonic currents reduce the true power factor."
+  },
+  {
+    "id": "cp-rms",
+    "domain": "power",
+    "term_en": "Root mean square",
+    "aliases_en": [
+      "RMS",
+      "rms value"
+    ],
+    "preferred_fa": [
+      "مقدار مؤثر",
+      "جذر میانگین مربعات"
+    ],
+    "alternatives_fa": [
+      "آر‌ام‌اس"
+    ],
+    "definition_en": "Square root of the average of the squared quantity over a specified interval.",
+    "notes_fa": "در AC معمولاً مقدار مؤثر؛ برای خطاهای آماری از عبارت جذر میانگین مربعات استفاده می‌شود.",
+    "context_en": "The RMS current determines resistive heating."
+  },
+  {
+    "id": "cp-harmonic",
+    "domain": "power",
+    "term_en": "Harmonic",
+    "aliases_en": [
+      "harmonic component"
+    ],
+    "preferred_fa": [
+      "هارمونیک",
+      "مؤلفهٔ هماهنگ"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "A periodic signal component at an integer multiple of its fundamental frequency.",
+    "notes_fa": "هارمونیک با مؤلفه فرکانسی غیرصحیح‌مضاعف یا نویز یکسان نیست.",
+    "context_en": "The third harmonic is visible in the current spectrum."
+  },
+  {
+    "id": "cp-thd",
+    "domain": "power",
+    "term_en": "Total harmonic distortion",
+    "aliases_en": [
+      "THD"
+    ],
+    "preferred_fa": [
+      "اعوجاج هارمونیکی کل"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "A ratio of the RMS harmonic content to a specified reference, commonly the RMS fundamental.",
+    "notes_fa": "مرجع دقیق و مرتبه هارمونیک‌ها طبق روش اندازه‌گیری ذکر شود.",
+    "context_en": "THD is calculated from the harmonic spectrum."
+  },
+  {
+    "id": "cp-transformer",
+    "domain": "power",
+    "term_en": "Transformer",
+    "aliases_en": [
+      "power transformer"
+    ],
+    "preferred_fa": [
+      "ترانسفورماتور"
+    ],
+    "alternatives_fa": [
+      "ترانس"
+    ],
+    "definition_en": "An electromagnetic device that transfers alternating electrical energy between windings by magnetic coupling.",
+    "notes_fa": "ترانسفورماتور در حالت پایدار DC کارکرد معمول القایی ندارد.",
+    "context_en": "The transformer isolates the two AC circuits."
+  },
+  {
+    "id": "cp-rectifier",
+    "domain": "power",
+    "term_en": "Rectifier",
+    "aliases_en": [
+      "AC-DC converter"
+    ],
+    "preferred_fa": [
+      "یکسوساز"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "A circuit that converts alternating electrical input into unidirectional output.",
+    "notes_fa": "یکسوساز الزاماً خروجی کاملاً صاف DC ندارد.",
+    "context_en": "The bridge rectifier feeds a smoothing capacitor."
+  },
+  {
+    "id": "cp-inverter",
+    "domain": "power",
+    "term_en": "Inverter",
+    "aliases_en": [
+      "DC-AC inverter"
+    ],
+    "preferred_fa": [
+      "اینورتر",
+      "مبدل DC به AC"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "In power electronics, a converter that produces an alternating output from a DC source.",
+    "notes_fa": "در منطق دیجیتال inverter به وارونگر منطقی اشاره دارد، نه مبدل توان.",
+    "context_en": "The inverter supplies the three-phase motor."
+  },
+  {
+    "id": "cp-buck-converter",
+    "domain": "power",
+    "term_en": "Buck converter",
+    "aliases_en": [
+      "step-down converter"
+    ],
+    "preferred_fa": [
+      "مبدل کاهنده"
+    ],
+    "alternatives_fa": [
+      "مبدل باک"
+    ],
+    "definition_en": "A switching DC converter whose canonical ideal steady-state output voltage is lower than its input.",
+    "notes_fa": "حالت هدایت و توپولوژی بر رابطه بهره اثر دارد.",
+    "context_en": "The buck converter reduces the DC-bus voltage."
+  },
+  {
+    "id": "cp-boost-converter",
+    "domain": "power",
+    "term_en": "Boost converter",
+    "aliases_en": [
+      "step-up converter"
+    ],
+    "preferred_fa": [
+      "مبدل افزاینده"
+    ],
+    "alternatives_fa": [
+      "مبدل بوست"
+    ],
+    "definition_en": "A switching DC converter that raises voltage in its standard operating configuration.",
+    "notes_fa": "نباید با تقویت‌کننده خطی سیگنال اشتباه شود.",
+    "context_en": "The boost converter charges the output capacitor."
+  },
+  {
+    "id": "cp-duty-cycle",
+    "domain": "power",
+    "term_en": "Duty cycle",
+    "aliases_en": [
+      "duty ratio"
+    ],
+    "preferred_fa": [
+      "چرخهٔ کاری",
+      "نسبت وظیفه"
+    ],
+    "alternatives_fa": [
+      "ضریب وظیفه"
+    ],
+    "definition_en": "Fraction of a switching period during which a specified switch or signal is active.",
+    "notes_fa": "معلوم کنید زمان روشن کدام کلید یا سطح منطقی مدنظر است.",
+    "context_en": "The controller changes the duty cycle."
+  },
+  {
+    "id": "cp-pwm",
+    "domain": "power",
+    "term_en": "Pulse-width modulation",
+    "aliases_en": [
+      "PWM",
+      "pulse width modulation"
+    ],
+    "preferred_fa": [
+      "مدولاسیون پهنای پالس"
+    ],
+    "alternatives_fa": [
+      "مدوله‌سازی عرض پالس"
+    ],
+    "definition_en": "Modulation in which pulse duration varies to control an average quantity or encode information.",
+    "notes_fa": "با مدولاسیون فرکانس پالس یکی نیست.",
+    "context_en": "PWM regulates the average motor voltage."
+  },
+  {
+    "id": "cp-switching-loss",
+    "domain": "power",
+    "term_en": "Switching loss",
+    "aliases_en": [
+      "commutation loss"
+    ],
+    "preferred_fa": [
+      "تلفات کلیدزنی"
+    ],
+    "alternatives_fa": [
+      "تلفات سوئیچینگ"
+    ],
+    "definition_en": "Energy dissipated per transition or average power associated with switching events and their frequency.",
+    "notes_fa": "واحد ژول برای انرژی هر رخداد و وات برای توان متوسط جداگانه است.",
+    "context_en": "Switching losses increase at higher switching frequency."
+  },
+  {
+    "id": "cp-conduction-loss",
+    "domain": "power",
+    "term_en": "Conduction loss",
+    "aliases_en": [
+      "on-state loss"
+    ],
+    "preferred_fa": [
+      "تلفات هدایت"
+    ],
+    "alternatives_fa": [
+      "تلفات حالت روشن"
+    ],
+    "definition_en": "Power dissipated while a device carries current in its conducting state.",
+    "notes_fa": "مدل افت ولتاژ یا مقاومت روشن برحسب نوع افزاره متفاوت است.",
+    "context_en": "Conduction loss depends on RMS current."
+  },
+  {
+    "id": "cp-dead-time",
+    "domain": "power",
+    "term_en": "Dead time",
+    "aliases_en": [
+      "deadtime"
+    ],
+    "preferred_fa": [
+      "زمان مرده"
+    ],
+    "alternatives_fa": [
+      "وقفهٔ کلیدزنی"
+    ],
+    "definition_en": "A deliberately inserted interval in complementary switching commands during which neither commanded switch is on.",
+    "notes_fa": "در کنترل فرایند dead time ممکن است به تأخیر خالص فرایند اشاره کند.",
+    "context_en": "Dead time prevents overlap of complementary gate commands."
+  },
+  {
+    "id": "cp-dc-link",
+    "domain": "power",
+    "term_en": "DC link",
+    "aliases_en": [
+      "DC bus",
+      "DC intermediate circuit"
+    ],
+    "preferred_fa": [
+      "پیوند DC",
+      "گذرگاه DC"
+    ],
+    "alternatives_fa": [
+      "باس DC"
+    ],
+    "definition_en": "An intermediate direct-voltage connection between converter stages.",
+    "notes_fa": "bus در این بافت شینه یا گذرگاه توان است، نه گذرگاه داده.",
+    "context_en": "The DC-link capacitor buffers energy."
+  },
+  {
+    "id": "cp-ripple",
+    "domain": "power",
+    "term_en": "Ripple",
+    "aliases_en": [
+      "voltage ripple",
+      "current ripple"
+    ],
+    "preferred_fa": [
+      "ریپل",
+      "موجک"
+    ],
+    "alternatives_fa": [
+      "نوسان باقیمانده"
+    ],
+    "definition_en": "Periodic variation superimposed on an otherwise nominally steady electrical quantity.",
+    "notes_fa": "موجک در پردازش سیگنال همچنین wavelet است؛ در مبدل توان «ریپل» کم‌ابهام‌تر است.",
+    "context_en": "The output voltage ripple is measured peak to peak."
+  },
+  {
+    "id": "cp-short-circuit",
+    "domain": "power",
+    "term_en": "Short circuit",
+    "aliases_en": [
+      "short-circuit fault"
+    ],
+    "preferred_fa": [
+      "اتصال کوتاه"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "An unintended or intentional low-impedance path between points of different nominal potential.",
+    "notes_fa": "در حفاظت قدرت short circuit با اتصال زمین همیشه مترادف نیست.",
+    "context_en": "The relay detects a short-circuit fault."
+  },
+  {
+    "id": "cp-circuit-breaker",
+    "domain": "power",
+    "term_en": "Circuit breaker",
+    "aliases_en": [
+      "breaker"
+    ],
+    "preferred_fa": [
+      "کلید قدرت"
+    ],
+    "alternatives_fa": [
+      "دژنکتور",
+      "قطع‌کنندهٔ مدار"
+    ],
+    "definition_en": "A switching device designed to interrupt normal and specified fault currents.",
+    "notes_fa": "با جداکننده بی‌بار (disconnector) اشتباه نشود.",
+    "context_en": "The circuit breaker opens after a protection command."
+  },
+  {
+    "id": "cp-ground-fault",
+    "domain": "power",
+    "term_en": "Ground fault",
+    "aliases_en": [
+      "earth fault"
+    ],
+    "preferred_fa": [
+      "خطای اتصال به زمین"
+    ],
+    "alternatives_fa": [
+      "اتصالی زمین"
+    ],
+    "definition_en": "An unintended conductive path between an energized part and earth or a grounded reference.",
+    "notes_fa": "earth و ground در بعضی مدارهای الکترونیکی معادل دقیق نیستند.",
+    "context_en": "Ground-fault protection monitors the residual current."
+  },
+  {
+    "id": "cp-electric-field",
+    "domain": "electromagnetics",
+    "term_en": "Electric field",
+    "aliases_en": [
+      "E field",
+      "electric field strength"
+    ],
+    "preferred_fa": [
+      "میدان الکتریکی"
+    ],
+    "alternatives_fa": [
+      "شدت میدان الکتریکی"
+    ],
+    "definition_en": "Vector field giving the electrostatic force per unit positive test charge at a point, generalized to time-dependent fields.",
+    "notes_fa": "با میدان جابه‌جایی D یا ولتاژ یکسان نیست؛ واحد معمول V/m است.",
+    "context_en": "The electric field is normal to the conductor surface."
+  },
+  {
+    "id": "cp-electric-displacement",
+    "domain": "electromagnetics",
+    "term_en": "Electric displacement field",
+    "aliases_en": [
+      "D field",
+      "electric flux density"
+    ],
+    "preferred_fa": [
+      "میدان جابه‌جایی الکتریکی"
+    ],
+    "alternatives_fa": [
+      "چگالی شار الکتریکی"
+    ],
+    "definition_en": "Macroscopic electric field quantity D that accounts for polarization and relates to free charge through Gauss's law.",
+    "notes_fa": "در محیط خطی همسانگرد D=εE؛ در حالت کلی رابطه متفاوت است.",
+    "context_en": "The normal component of electric displacement changes with free surface charge."
+  },
+  {
+    "id": "cp-magnetic-flux",
+    "domain": "electromagnetics",
+    "term_en": "Magnetic flux",
+    "aliases_en": [
+      "flux"
+    ],
+    "preferred_fa": [
+      "شار مغناطیسی"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "Surface integral of magnetic flux density through a specified oriented surface.",
+    "notes_fa": "flux بدون بافت ممکن است شار عمومی ذره، انرژی یا جرم باشد.",
+    "context_en": "Magnetic flux is measured in webers."
+  },
+  {
+    "id": "cp-flux-density",
+    "domain": "electromagnetics",
+    "term_en": "Magnetic flux density",
+    "aliases_en": [
+      "B field",
+      "magnetic induction"
+    ],
+    "preferred_fa": [
+      "چگالی شار مغناطیسی"
+    ],
+    "alternatives_fa": [
+      "القای مغناطیسی"
+    ],
+    "definition_en": "Vector quantity B appearing in the magnetic force law and magnetic flux.",
+    "notes_fa": "با شدت میدان مغناطیسی H اشتباه نشود؛ واحد تسلا است.",
+    "context_en": "Magnetic flux density peaks near the core gap."
+  },
+  {
+    "id": "cp-field-intensity",
+    "domain": "electromagnetics",
+    "term_en": "Magnetic field intensity",
+    "aliases_en": [
+      "H field",
+      "magnetizing field"
+    ],
+    "preferred_fa": [
+      "شدت میدان مغناطیسی"
+    ],
+    "alternatives_fa": [
+      "میدان مغناطیس‌کننده"
+    ],
+    "definition_en": "Macroscopic vector quantity H related to free current in Ampère's law.",
+    "notes_fa": "در مواد مغناطیسی B و H مستقل از تعریف ماده قابل جایگزینی نیستند.",
+    "context_en": "The H field is expressed in amperes per meter."
+  },
+  {
+    "id": "cp-permittivity",
+    "domain": "electromagnetics",
+    "term_en": "Permittivity",
+    "aliases_en": [
+      "electric permittivity"
+    ],
+    "preferred_fa": [
+      "گذردهی الکتریکی"
+    ],
+    "alternatives_fa": [
+      "پرمیتیویته"
+    ],
+    "definition_en": "Material parameter or tensor relating electric displacement and electric field under stated conditions.",
+    "notes_fa": "گذردهی مطلق با گذردهی نسبی بی‌بُعد فرق دارد.",
+    "context_en": "The substrate permittivity affects wave velocity."
+  },
+  {
+    "id": "cp-permeability",
+    "domain": "electromagnetics",
+    "term_en": "Permeability",
+    "aliases_en": [
+      "magnetic permeability"
+    ],
+    "preferred_fa": [
+      "تراوایی مغناطیسی"
+    ],
+    "alternatives_fa": [
+      "پرمابیلیته"
+    ],
+    "definition_en": "Material parameter or tensor describing the relation between magnetic flux density and field intensity under stated conditions.",
+    "notes_fa": "تراوایی به فرکانس، میدان و ماده وابسته است؛ نفوذپذیری سیال اصطلاح دیگری است.",
+    "context_en": "Core permeability decreases as saturation is approached."
+  },
+  {
+    "id": "cp-polarization",
+    "domain": "electromagnetics",
+    "term_en": "Polarization",
+    "aliases_en": [
+      "electric polarization",
+      "wave polarization"
+    ],
+    "preferred_fa": [
+      "قطبش"
+    ],
+    "alternatives_fa": [
+      "قطبیدگی"
+    ],
+    "definition_en": "In dielectrics, dipole moment density; in waves, the orientation and evolution of the transverse field components.",
+    "notes_fa": "قطبش ماده و قطبش موج دو مفهوم مرتبط اما متفاوت‌اند؛ از بافت تشخیص دهید.",
+    "context_en": "Circular polarization describes a rotating transverse electric field."
+  },
+  {
+    "id": "cp-magnetization",
+    "domain": "electromagnetics",
+    "term_en": "Magnetization",
+    "aliases_en": [
+      "magnetic polarization"
+    ],
+    "preferred_fa": [
+      "مغناطش"
+    ],
+    "alternatives_fa": [
+      "مغناطیسی‌شدن"
+    ],
+    "definition_en": "Magnetic dipole moment per unit volume in a material.",
+    "notes_fa": "در بعضی قراردادها magnetic polarization با μ0M تعریف می‌شود؛ نماد و واحد متن را بررسی کنید.",
+    "context_en": "Magnetization remains nonzero at zero applied field."
+  },
+  {
+    "id": "cp-poynting-vector",
+    "domain": "electromagnetics",
+    "term_en": "Poynting vector",
+    "aliases_en": [
+      "Poynting flux"
+    ],
+    "preferred_fa": [
+      "بردار پوینتینگ"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "Vector describing electromagnetic energy flux density, commonly written E × H.",
+    "notes_fa": "برای میدان هارمونیک، متوسط زمانی با قرارداد فازور و مزدوج مختلط تعیین می‌شود.",
+    "context_en": "The Poynting vector points along energy flow."
+  },
+  {
+    "id": "cp-skin-effect",
+    "domain": "electromagnetics",
+    "term_en": "Skin effect",
+    "aliases_en": [
+      "skin-depth effect"
+    ],
+    "preferred_fa": [
+      "اثر پوستی"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "Redistribution of alternating current toward the surface of a conductor as frequency increases under typical conditions.",
+    "notes_fa": "با اثر مجاورت هادی‌های دیگر تفاوت دارد.",
+    "context_en": "Skin effect increases AC conductor resistance."
+  },
+  {
+    "id": "cp-skin-depth",
+    "domain": "electromagnetics",
+    "term_en": "Skin depth",
+    "aliases_en": [
+      "penetration depth"
+    ],
+    "preferred_fa": [
+      "عمق پوستی"
+    ],
+    "alternatives_fa": [
+      "عمق نفوذ"
+    ],
+    "definition_en": "Characteristic distance over which a field amplitude decays to 1/e of its surface value in the standard conductor model.",
+    "notes_fa": "penetration depth در مواد ابررسانا و جذب نوری معانی دیگری دارد.",
+    "context_en": "Skin depth decreases with frequency in a good conductor."
+  },
+  {
+    "id": "cp-waveguide",
+    "domain": "electromagnetics",
+    "term_en": "Waveguide",
+    "aliases_en": [
+      "guided-wave structure"
+    ],
+    "preferred_fa": [
+      "موج‌بر"
+    ],
+    "alternatives_fa": [
+      "موجبر"
+    ],
+    "definition_en": "A structure that confines and guides electromagnetic waves along a defined direction.",
+    "notes_fa": "موج‌بر فلزی، دی‌الکتریک و نوری به‌لحاظ مدها و مرزها متفاوت‌اند.",
+    "context_en": "The rectangular waveguide supports a dominant mode."
+  },
+  {
+    "id": "cp-mode",
+    "domain": "electromagnetics",
+    "term_en": "Mode",
+    "aliases_en": [
+      "propagation mode"
+    ],
+    "preferred_fa": [
+      "مد"
+    ],
+    "alternatives_fa": [
+      "حالت انتشار"
+    ],
+    "definition_en": "A characteristic field pattern consistent with a structure's governing equations and boundary conditions.",
+    "notes_fa": "در کنترل mode می‌تواند وضعیت کاری یا مد ویژه دینامیکی باشد.",
+    "context_en": "The lowest-order propagation mode is excited."
+  },
+  {
+    "id": "cp-cutoff-frequency",
+    "domain": "electromagnetics",
+    "term_en": "Cutoff frequency",
+    "aliases_en": [
+      "cut-off frequency"
+    ],
+    "preferred_fa": [
+      "فرکانس قطع"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "A frequency marking a specified transition, such as propagation onset in a waveguide or a filter attenuation criterion.",
+    "notes_fa": "فرکانس قطع موج‌بر تعریف متفاوتی از −۳ dB فیلتر دارد.",
+    "context_en": "Below cutoff the selected waveguide mode is evanescent."
+  },
+  {
+    "id": "cp-evanescent",
+    "domain": "electromagnetics",
+    "term_en": "Evanescent wave",
+    "aliases_en": [
+      "evanescent field"
+    ],
+    "preferred_fa": [
+      "موج میرا"
+    ],
+    "alternatives_fa": [
+      "میدان ناپاینده",
+      "موج اوانسنت"
+    ],
+    "definition_en": "A field pattern that decays exponentially in a specified spatial direction rather than propagating there in the usual sense.",
+    "notes_fa": "موج میرا الزاماً اتلاف انرژی در ماده ندارد؛ میدان نزدیک می‌تواند بدون جذب وجود داشته باشد.",
+    "context_en": "Evanescent fields extend into the lower-index region."
+  },
+  {
+    "id": "cp-reflection-coefficient",
+    "domain": "electromagnetics",
+    "term_en": "Reflection coefficient",
+    "aliases_en": [
+      "reflection factor",
+      "gamma"
+    ],
+    "preferred_fa": [
+      "ضریب بازتاب"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "Ratio of reflected to incident wave amplitude at a defined reference plane and normalization.",
+    "notes_fa": "ضریب دامنه مختلط Γ با نسبت توان بازتابی |Γ|² در شرایط مناسب متفاوت است.",
+    "context_en": "The reflection coefficient is measured at the port."
+  },
+  {
+    "id": "cp-impedance-matching",
+    "domain": "electromagnetics",
+    "term_en": "Impedance matching",
+    "aliases_en": [
+      "matched impedance"
+    ],
+    "preferred_fa": [
+      "تطبیق امپدانس"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "Selection or transformation of impedances to achieve a stated objective such as reduced reflection or maximum power transfer.",
+    "notes_fa": "تطبیق مزدوج و تطبیق امپدانس مشخصه همیشه یکسان نیستند.",
+    "context_en": "Impedance matching reduces transmission-line reflections."
+  },
+  {
+    "id": "cp-standing-wave",
+    "domain": "electromagnetics",
+    "term_en": "Standing wave",
+    "aliases_en": [
+      "stationary wave"
+    ],
+    "preferred_fa": [
+      "موج ایستاده"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "A spatial field pattern with fixed nodes or extrema due to superposed counter-propagating waves.",
+    "notes_fa": "برای دامنه‌های نامساوی، گره کامل الزاماً ایجاد نمی‌شود.",
+    "context_en": "A standing wave forms between reflective boundaries."
+  },
+  {
+    "id": "cp-radiation-pattern",
+    "domain": "electromagnetics",
+    "term_en": "Radiation pattern",
+    "aliases_en": [
+      "antenna pattern"
+    ],
+    "preferred_fa": [
+      "الگوی تابش"
+    ],
+    "alternatives_fa": [
+      "نمودار تشعشع"
+    ],
+    "definition_en": "Angular distribution of an antenna's radiated field or power at specified frequency and polarization.",
+    "notes_fa": "نرمال‌سازی و نوع الگو (دامنه، توان، بهره) باید مشخص باشد.",
+    "context_en": "The radiation pattern has a broad main lobe."
+  },
+  {
+    "id": "cp-boundary-condition",
+    "domain": "electromagnetics",
+    "term_en": "Boundary condition",
+    "aliases_en": [
+      "interface condition"
+    ],
+    "preferred_fa": [
+      "شرط مرزی"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "A constraint on field values or their relations at a surface or interface, used to define a field solution.",
+    "notes_fa": "مرز ماده ممکن است به شروط تداوم و چگالی بار/جریان سطحی نیاز داشته باشد.",
+    "context_en": "Boundary conditions determine the permitted cavity modes."
+  },
+  {
+    "id": "cp-displacement-current",
+    "domain": "electromagnetics",
+    "term_en": "Displacement current",
+    "aliases_en": [
+      "displacement-current density"
+    ],
+    "preferred_fa": [
+      "جریان جابه‌جایی"
+    ],
+    "alternatives_fa": [
+      "چگالی جریان جابه‌جایی"
+    ],
+    "definition_en": "Contribution from time variation of electric displacement to the Ampère–Maxwell equation.",
+    "notes_fa": "جریان جابه‌جایی لزوماً عبور حامل آزاد از عایق نیست؛ اگر density آمده واحد سطح حفظ شود.",
+    "context_en": "Displacement current closes the field equation across the capacitor gap."
+  },
+  {
+    "id": "cp-measurement",
+    "domain": "measurement",
+    "term_en": "Measurement",
+    "aliases_en": [
+      "measurement process"
+    ],
+    "preferred_fa": [
+      "اندازه‌گیری"
+    ],
+    "alternatives_fa": [
+      "سنجش"
+    ],
+    "definition_en": "Experimental process of obtaining one or more values attributable to a quantity.",
+    "notes_fa": "نتیجه اندازه‌گیری به روش، شرایط و برآورد عدم قطعیت وابسته است.",
+    "context_en": "The measurement is repeated under controlled conditions."
+  },
+  {
+    "id": "cp-measurand",
+    "domain": "measurement",
+    "term_en": "Measurand",
+    "aliases_en": [
+      "quantity intended to be measured"
+    ],
+    "preferred_fa": [
+      "کمیت مورد اندازه‌گیری"
+    ],
+    "alternatives_fa": [
+      "اندازه‌ده"
+    ],
+    "definition_en": "The quantity specifically intended to be measured.",
+    "notes_fa": "اندازه‌گیر یا حسگر نیست؛ تعریف دقیق کمیت و شرایط ضروری است.",
+    "context_en": "The measurand is the average film thickness over the defined area."
+  },
+  {
+    "id": "cp-calibration",
+    "domain": "measurement",
+    "term_en": "Calibration",
+    "aliases_en": [
+      "instrument calibration"
+    ],
+    "preferred_fa": [
+      "کالیبراسیون",
+      "واسنجی"
+    ],
+    "alternatives_fa": [
+      "درجه‌بندی"
+    ],
+    "definition_en": "Establishing a relation between reference quantity values and instrument indications under specified conditions.",
+    "notes_fa": "کالیبراسیون الزاماً تنظیم یا تعمیر دستگاه نیست.",
+    "context_en": "Calibration uses a traceable voltage reference."
+  },
+  {
+    "id": "cp-adjustment",
+    "domain": "measurement",
+    "term_en": "Adjustment",
+    "aliases_en": [
+      "instrument adjustment"
+    ],
+    "preferred_fa": [
+      "تنظیم دستگاه"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "An operation that changes instrument behavior so indications better meet specified requirements.",
+    "notes_fa": "بعد از تنظیم ممکن است کالیبراسیون مجدد لازم باشد.",
+    "context_en": "The zero adjustment was performed before calibration."
+  },
+  {
+    "id": "cp-accuracy",
+    "domain": "measurement",
+    "term_en": "Measurement accuracy",
+    "aliases_en": [
+      "accuracy"
+    ],
+    "preferred_fa": [
+      "درستی اندازه‌گیری"
+    ],
+    "alternatives_fa": [
+      "صحت اندازه‌گیری"
+    ],
+    "definition_en": "Closeness between a measured quantity value and a reference or true quantity value in the intended conceptual sense.",
+    "notes_fa": "accuracy با precision فرق دارد و معمولاً یک ویژگی کیفی است؛ مشخصه سازنده را مطابق تعریفش نقل کنید.",
+    "context_en": "Accuracy is limited by systematic effects."
+  },
+  {
+    "id": "cp-precision",
+    "domain": "measurement",
+    "term_en": "Measurement precision",
+    "aliases_en": [
+      "precision"
+    ],
+    "preferred_fa": [
+      "دقت تکرارپذیری",
+      "دقت اندازه‌گیری"
+    ],
+    "alternatives_fa": [
+      "همخوانی اندازه‌گیری"
+    ],
+    "definition_en": "Closeness of agreement among repeated indications under stated measurement conditions.",
+    "notes_fa": "مقادیر بسیار همخوان ممکن است همگی بایاس داشته باشند؛ برابر accuracy نیست.",
+    "context_en": "Precision improves when short-term noise decreases."
+  },
+  {
+    "id": "cp-bias",
+    "domain": "measurement",
+    "term_en": "Measurement bias",
+    "aliases_en": [
+      "systematic bias"
+    ],
+    "preferred_fa": [
+      "اریبی اندازه‌گیری"
+    ],
+    "alternatives_fa": [
+      "بایاس اندازه‌گیری"
+    ],
+    "definition_en": "An estimate of systematic measurement error relative to a stated reference.",
+    "notes_fa": "در الکترونیک bias به ولتاژ/جریان بایاس نیز اشاره دارد.",
+    "context_en": "A temperature-dependent bias appears in the readings."
+  },
+  {
+    "id": "cp-uncertainty",
+    "domain": "measurement",
+    "term_en": "Measurement uncertainty",
+    "aliases_en": [
+      "uncertainty"
+    ],
+    "preferred_fa": [
+      "عدم قطعیت اندازه‌گیری"
+    ],
+    "alternatives_fa": [
+      "نااطمینانی اندازه‌گیری"
+    ],
+    "definition_en": "Nonnegative description of the dispersion of values attributed to a measurand based on available information.",
+    "notes_fa": "عدم قطعیت با خطای شناخته‌شده یا صرفاً انحراف معیار یکسان نیست.",
+    "context_en": "The reported uncertainty includes calibration contributions."
+  },
+  {
+    "id": "cp-standard-uncertainty",
+    "domain": "measurement",
+    "term_en": "Standard uncertainty",
+    "aliases_en": [
+      "standard measurement uncertainty"
+    ],
+    "preferred_fa": [
+      "عدم قطعیت استاندارد"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "Measurement uncertainty expressed as a standard deviation.",
+    "notes_fa": "استاندارد در این عبارت شکل آماری بیان کمیت است، نه استاندارد رسمی دستگاه.",
+    "context_en": "The standard uncertainty is propagated through the model."
+  },
+  {
+    "id": "cp-expanded-uncertainty",
+    "domain": "measurement",
+    "term_en": "Expanded uncertainty",
+    "aliases_en": [
+      "expanded measurement uncertainty"
+    ],
+    "preferred_fa": [
+      "عدم قطعیت گسترده"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "Combined standard uncertainty multiplied by a stated coverage factor.",
+    "notes_fa": "ضریب پوشش k و فرض پوشش را همراه مقدار بیان کنید.",
+    "context_en": "The expanded uncertainty uses a coverage factor of two."
+  },
+  {
+    "id": "cp-resolution",
+    "domain": "measurement",
+    "term_en": "Resolution",
+    "aliases_en": [
+      "instrument resolution",
+      "display resolution"
+    ],
+    "preferred_fa": [
+      "تفکیک‌پذیری"
+    ],
+    "alternatives_fa": [
+      "وضوح"
+    ],
+    "definition_en": "Smallest change in a measured quantity producing a perceptible or distinguishable change in indication under stated conditions.",
+    "notes_fa": "تفکیک‌پذیری نمایشگر یا ADC معادل درستی اندازه‌گیری نیست.",
+    "context_en": "The digital meter resolution is one microvolt."
+  },
+  {
+    "id": "cp-sensitivity",
+    "domain": "measurement",
+    "term_en": "Sensitivity",
+    "aliases_en": [
+      "measurement sensitivity"
+    ],
+    "preferred_fa": [
+      "حساسیت"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "Ratio of change in indication to corresponding change in the measured quantity, locally or over a specified range.",
+    "notes_fa": "حساسیت با آشکارسازی کمترین سیگنال یا تفکیک‌پذیری مترادف نیست.",
+    "context_en": "The sensor sensitivity is given in volts per pascal."
+  },
+  {
+    "id": "cp-repeatability",
+    "domain": "measurement",
+    "term_en": "Repeatability",
+    "aliases_en": [
+      "measurement repeatability"
+    ],
+    "preferred_fa": [
+      "تکرارپذیری"
+    ],
+    "alternatives_fa": [],
+    "definition_en": "Precision under closely repeated conditions such as method, instrument, operator and short time interval.",
+    "notes_fa": "تجدیدپذیری شرایط متفاوتی را پوشش می‌دهد.",
+    "context_en": "Repeatability is determined from repeated readings."
+  },
+  {
+    "id": "cp-reproducibility",
+    "domain": "measurement",
+    "term_en": "Reproducibility",
+    "aliases_en": [
+      "measurement reproducibility"
+    ],
+    "preferred_fa": [
+      "بازتولیدپذیری"
+    ],
+    "alternatives_fa": [
+      "تجدیدپذیری"
+    ],
+    "definition_en": "Precision evaluated under stated changed conditions, such as different laboratories or operators.",
+    "notes_fa": "در محاسبات علمی reproducibility ممکن است به بازاجرای کد و داده اشاره کند.",
+    "context_en": "The interlaboratory study evaluates reproducibility."
+  },
+  {
+    "id": "cp-traceability",
+    "domain": "measurement",
+    "term_en": "Metrological traceability",
+    "aliases_en": [
+      "measurement traceability",
+      "traceability"
+    ],
+    "preferred_fa": [
+      "ردیابی‌پذیری اندازه‌شناختی"
+    ],
+    "alternatives_fa": [
+      "ردیابی اندازه‌گیری"
+    ],
+    "definition_en": "Property of a result related to a reference through a documented unbroken calibration chain contributing uncertainty.",
+    "notes_fa": "ردیابی‌پذیری اندازه‌شناختی با رهگیری شماره سریال یا تاریخچه فایل فرق دارد.",
+    "context_en": "The result is traceable through the calibration chain."
+  },
+  {
+    "id": "cp-offset",
+    "domain": "measurement",
+    "term_en": "Offset",
+    "aliases_en": [
+      "zero offset"
+    ],
+    "preferred_fa": [
+      "آفست",
+      "انحراف نقطهٔ صفر"
+    ],
+    "alternatives_fa": [
+      "انحراف صفر"
+    ],
+    "definition_en": "Additive difference between an expected baseline and the indicated output, under defined conditions.",
+    "notes_fa": "offset در پردازش تصویر یا فایل می‌تواند جابه‌جایی مکانی یا بایتی باشد.",
+    "context_en": "The sensor offset is measured with zero input."
+  },
+  {
+    "id": "cp-drift",
+    "domain": "measurement",
+    "term_en": "Drift",
+    "aliases_en": [
+      "instrument drift",
+      "zero drift"
+    ],
+    "preferred_fa": [
+      "رانش"
+    ],
+    "alternatives_fa": [
+      "دریفت"
+    ],
+    "definition_en": "Gradual change in indication or instrument characteristics over time or conditions without the corresponding measurand change.",
+    "notes_fa": "رانش زمانی دستگاه با ناحیه رانش نیمه‌هادی متفاوت است.",
+    "context_en": "Long-term thermal drift shifts the baseline."
+  },
+  {
+    "id": "cp-hysteresis",
+    "domain": "measurement",
+    "term_en": "Hysteresis",
+    "aliases_en": [
+      "sensor hysteresis"
+    ],
+    "preferred_fa": [
+      "پسماند"
+    ],
+    "alternatives_fa": [
+      "هیسترزیس"
+    ],
+    "definition_en": "Dependence of a system or sensor indication on the history or direction of the input.",
+    "notes_fa": "پسماند حسگر با حلقه مغناطیسی یا خطای بازگشت مکانیکی بافت‌های مختلف دارد.",
+    "context_en": "The up-sweep and down-sweep curves reveal hysteresis."
+  },
+  {
+    "id": "cp-linearity",
+    "domain": "measurement",
+    "term_en": "Linearity",
+    "aliases_en": [
+      "sensor linearity"
+    ],
+    "preferred_fa": [
+      "خطی‌بودن"
+    ],
+    "alternatives_fa": [
+      "خطینگی"
+    ],
+    "definition_en": "Degree to which a specified input-output relation follows a straight-line model over a range.",
+    "notes_fa": "خطای غیرخطی‌بودن به خط مرجع انتخاب‌شده وابسته است.",
+    "context_en": "Linearity is assessed over the specified pressure range."
+  },
+  {
+    "id": "cp-bandwidth",
+    "domain": "measurement",
+    "term_en": "Measurement bandwidth",
+    "aliases_en": [
+      "instrument bandwidth",
+      "bandwidth"
+    ],
+    "preferred_fa": [
+      "پهنای باند اندازه‌گیری"
+    ],
+    "alternatives_fa": [
+      "پهنای باند"
+    ],
+    "definition_en": "Frequency interval over which a stated response or measurement performance criterion is met.",
+    "notes_fa": "بازه فرکانسی با نرخ نمونه‌برداری و نرخ انتقال داده یکی نیست.",
+    "context_en": "The probe bandwidth limits fast-edge measurements."
+  },
+  {
+    "id": "cp-sampling-rate",
+    "domain": "measurement",
+    "term_en": "Sampling rate",
+    "aliases_en": [
+      "sample rate",
+      "sampling frequency"
+    ],
+    "preferred_fa": [
+      "نرخ نمونه‌برداری"
+    ],
+    "alternatives_fa": [
+      "فرکانس نمونه‌برداری"
+    ],
+    "definition_en": "Number of samples taken per unit time for a regularly sampled signal.",
+    "notes_fa": "نرخ نمونه‌برداری لزوماً پهنای باند آنالوگ نیست.",
+    "context_en": "The sampling rate is set above the required signal bandwidth."
+  },
+  {
+    "id": "cp-aliasing",
+    "domain": "measurement",
+    "term_en": "Aliasing",
+    "aliases_en": [
+      "frequency aliasing"
+    ],
+    "preferred_fa": [
+      "علیاسینگ"
+    ],
+    "alternatives_fa": [
+      "هم‌پوشانی طیفی",
+      "تاخوردگی طیفی"
+    ],
+    "definition_en": "Indistinguishability of signal components that map to the same sampled sequence under a given sampling arrangement.",
+    "notes_fa": "فیلتر ضدعلیاس و نرخ مناسب پیش از نمونه‌برداری اهمیت دارند.",
+    "context_en": "An anti-alias filter reduces high-frequency components."
+  }
+]

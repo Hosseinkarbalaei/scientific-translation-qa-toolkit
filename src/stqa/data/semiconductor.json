@@ -1,0 +1,2250 @@
+[
+  {
+    "id": "semi-pn-junction",
+    "domain": "semiconductor",
+    "term_en": "p–n junction",
+    "aliases_en": [
+      "p-n junction",
+      "PN junction"
+    ],
+    "preferred_fa": [
+      "پیوند پی–ان",
+      "پیوند p–n"
+    ],
+    "alternatives_fa": [
+      "اتصال پی–ان"
+    ],
+    "definition_en": "An interface between p-type and n-type semiconductor regions.",
+    "notes_fa": "پیوند با اتصال فلزی یکسان نیست؛ در متن‌های ساخت نیز کاربرد دارد.",
+    "context_en": "Diodes, junction electrostatics."
+  },
+  {
+    "id": "semi-depletion-region",
+    "domain": "semiconductor",
+    "term_en": "depletion region",
+    "aliases_en": [
+      "depletion layer",
+      "space-charge region"
+    ],
+    "preferred_fa": [
+      "ناحیهٔ تهی",
+      "لایهٔ تهی"
+    ],
+    "alternatives_fa": [
+      "ناحیهٔ تخلیه",
+      "ناحیهٔ بار فضایی"
+    ],
+    "definition_en": "A region where mobile carrier density is reduced and fixed charge can sustain an electric field.",
+    "notes_fa": "بار فضایی معنای عام‌تری دارد؛ «تهی» به معنی نبود مطلق حامل یا ماده نیست.",
+    "context_en": "Junctions and MOS electrostatics."
+  },
+  {
+    "id": "semi-carrier",
+    "domain": "semiconductor",
+    "term_en": "charge carrier",
+    "aliases_en": [
+      "carrier",
+      "electronic carrier"
+    ],
+    "preferred_fa": [
+      "حامل بار"
+    ],
+    "alternatives_fa": [
+      "حامل"
+    ],
+    "definition_en": "An electron or hole that participates in electrical charge transport.",
+    "notes_fa": "در متن حمل‌ونقل یا ارتباطات، carrier معنای دیگری دارد.",
+    "context_en": "Transport in semiconductors."
+  },
+  {
+    "id": "semi-hole",
+    "domain": "semiconductor",
+    "term_en": "hole",
+    "aliases_en": [
+      "electron hole"
+    ],
+    "preferred_fa": [
+      "حفره"
+    ],
+    "alternatives_fa": [
+      "حفرهٔ الکترونی"
+    ],
+    "definition_en": "A description of a missing valence-band electron that behaves as a positively charged carrier.",
+    "notes_fa": "با سوراخ هندسی یا حفرهٔ مکانیکی اشتباه نشود.",
+    "context_en": "Band transport."
+  },
+  {
+    "id": "semi-donor",
+    "domain": "semiconductor",
+    "term_en": "donor",
+    "aliases_en": [
+      "donor impurity",
+      "donor dopant"
+    ],
+    "preferred_fa": [
+      "دهندهٔ الکترون",
+      "ناخالصی دهنده"
+    ],
+    "alternatives_fa": [
+      "دهنده"
+    ],
+    "definition_en": "A dopant capable of supplying an electron to semiconductor carrier states.",
+    "notes_fa": "در شیمی عمومی ممکن است دهندهٔ گروه یا لیگاند باشد.",
+    "context_en": "Doping."
+  },
+  {
+    "id": "semi-acceptor",
+    "domain": "semiconductor",
+    "term_en": "acceptor",
+    "aliases_en": [
+      "acceptor impurity",
+      "acceptor dopant"
+    ],
+    "preferred_fa": [
+      "پذیرندهٔ الکترون",
+      "ناخالصی پذیرنده"
+    ],
+    "alternatives_fa": [
+      "پذیرنده"
+    ],
+    "definition_en": "A dopant that can accept an electron and thereby introduce a hole.",
+    "notes_fa": "معادل در فیزیک نیمه‌رسانا با کاربردهای شیمیایی متفاوت است.",
+    "context_en": "Doping."
+  },
+  {
+    "id": "semi-doping",
+    "domain": "semiconductor",
+    "term_en": "doping",
+    "aliases_en": [
+      "dopant introduction"
+    ],
+    "preferred_fa": [
+      "آلایش",
+      "دوپینگ"
+    ],
+    "alternatives_fa": [
+      "آلوده‌سازی کنترل‌شده"
+    ],
+    "definition_en": "Intentional introduction of impurities to modify semiconductor electrical properties.",
+    "notes_fa": "«آلودگی» به تنهایی معمولاً contamination ناخواسته است، نه آلایش طراحی‌شده.",
+    "context_en": "Semiconductor materials and process integration."
+  },
+  {
+    "id": "semi-intrinsic-semiconductor",
+    "domain": "semiconductor",
+    "term_en": "intrinsic semiconductor",
+    "aliases_en": [
+      "intrinsic material"
+    ],
+    "preferred_fa": [
+      "نیمه‌رسانای ذاتی"
+    ],
+    "alternatives_fa": [
+      "نیمه‌هادی ذاتی"
+    ],
+    "definition_en": "A semiconductor whose carrier populations are governed by intrinsic generation rather than dominant intentional doping.",
+    "notes_fa": "«ذاتی» به معنی نبود کامل همهٔ ناخالصی‌های واقعی نیست.",
+    "context_en": "Carrier statistics."
+  },
+  {
+    "id": "semi-extrinsic-semiconductor",
+    "domain": "semiconductor",
+    "term_en": "extrinsic semiconductor",
+    "aliases_en": [
+      "extrinsic material",
+      "doped semiconductor"
+    ],
+    "preferred_fa": [
+      "نیمه‌رسانای غیرذاتی",
+      "نیمه‌رسانای آلاییده"
+    ],
+    "alternatives_fa": [
+      "نیمه‌هادی غیرذاتی"
+    ],
+    "definition_en": "A semiconductor in which impurities materially influence carrier populations.",
+    "notes_fa": "هر مادهٔ دارای ناخالصی لزوماً در همهٔ دماها رفتار غیرذاتی ندارد.",
+    "context_en": "Carrier statistics."
+  },
+  {
+    "id": "semi-fermi-level",
+    "domain": "semiconductor",
+    "term_en": "Fermi level",
+    "aliases_en": [
+      "Fermi energy"
+    ],
+    "preferred_fa": [
+      "تراز فرمی"
+    ],
+    "alternatives_fa": [
+      "سطح فرمی",
+      "انرژی فرمی"
+    ],
+    "definition_en": "An equilibrium electronic chemical potential, expressed relative to an energy reference.",
+    "notes_fa": "در شرایط غیرتعادلی ترازهای شبه‌فرمی باید جداگانه تعریف شوند.",
+    "context_en": "Band diagrams."
+  },
+  {
+    "id": "semi-quasi-fermi-level",
+    "domain": "semiconductor",
+    "term_en": "quasi-Fermi level",
+    "aliases_en": [
+      "quasi Fermi level"
+    ],
+    "preferred_fa": [
+      "تراز شبه‌فرمی"
+    ],
+    "alternatives_fa": [
+      "سطح شبه‌فرمی"
+    ],
+    "definition_en": "A carrier-specific chemical potential used to describe nonequilibrium populations.",
+    "notes_fa": "برای الکترون و حفره ممکن است دو تراز متفاوت وجود داشته باشد.",
+    "context_en": "Nonequilibrium transport."
+  },
+  {
+    "id": "semi-bandgap",
+    "domain": "semiconductor",
+    "term_en": "band gap",
+    "aliases_en": [
+      "bandgap",
+      "forbidden energy gap"
+    ],
+    "preferred_fa": [
+      "گاف انرژی",
+      "شکاف نواری"
+    ],
+    "alternatives_fa": [
+      "شکاف باند"
+    ],
+    "definition_en": "The energy separation between valence-band maximum and conduction-band minimum.",
+    "notes_fa": "«گپ» در ساخت هندسی ممکن است فاصله باشد نه گاف انرژی.",
+    "context_en": "Electronic structure."
+  },
+  {
+    "id": "semi-conduction-band",
+    "domain": "semiconductor",
+    "term_en": "conduction band",
+    "aliases_en": [
+      "CB",
+      "conduction-band"
+    ],
+    "preferred_fa": [
+      "نوار رسانش"
+    ],
+    "alternatives_fa": [
+      "باند رسانش"
+    ],
+    "definition_en": "A range of electronic states whose occupied states can contribute to conduction.",
+    "notes_fa": "با کانال رسانا یا نوار فلزی یکی نیست.",
+    "context_en": "Band diagrams."
+  },
+  {
+    "id": "semi-valence-band",
+    "domain": "semiconductor",
+    "term_en": "valence band",
+    "aliases_en": [
+      "VB",
+      "valence-band"
+    ],
+    "preferred_fa": [
+      "نوار ظرفیت"
+    ],
+    "alternatives_fa": [
+      "باند ظرفیت"
+    ],
+    "definition_en": "A range of electronic states typically occupied by bonding electrons at low temperature in a semiconductor.",
+    "notes_fa": "capacity در مدار نیز ظرفیت ترجمه می‌شود؛ قرینهٔ band مهم است.",
+    "context_en": "Band diagrams."
+  },
+  {
+    "id": "semi-effective-mass",
+    "domain": "semiconductor",
+    "term_en": "effective mass",
+    "aliases_en": [
+      "carrier effective mass"
+    ],
+    "preferred_fa": [
+      "جرم مؤثر"
+    ],
+    "alternatives_fa": [
+      "جرم موثر"
+    ],
+    "definition_en": "A parameter describing carrier response to forces through local energy–momentum dispersion.",
+    "notes_fa": "جرم سکون معمولی ذره نیست؛ ممکن است تانسوری و وابسته به جهت باشد.",
+    "context_en": "Transport and band structure."
+  },
+  {
+    "id": "semi-mobility",
+    "domain": "semiconductor",
+    "term_en": "carrier mobility",
+    "aliases_en": [
+      "mobility",
+      "electron mobility",
+      "hole mobility"
+    ],
+    "preferred_fa": [
+      "تحرک حامل"
+    ],
+    "alternatives_fa": [
+      "موبیلیتی حامل"
+    ],
+    "definition_en": "A coefficient relating carrier drift velocity to electric field in an appropriate field regime.",
+    "notes_fa": "با سرعت حامل یا ضریب نفوذ یکسان نیست.",
+    "context_en": "Carrier transport."
+  },
+  {
+    "id": "semi-drift-velocity",
+    "domain": "semiconductor",
+    "term_en": "drift velocity",
+    "aliases_en": [
+      "average drift velocity"
+    ],
+    "preferred_fa": [
+      "سرعت رانش"
+    ],
+    "alternatives_fa": [
+      "سرعت دریفت"
+    ],
+    "definition_en": "Mean directed carrier velocity resulting from an applied field.",
+    "notes_fa": "حرکت حرارتی تصادفی و سرعت رانش دو مفهوم متفاوت‌اند.",
+    "context_en": "Carrier transport."
+  },
+  {
+    "id": "semi-diffusion",
+    "domain": "semiconductor",
+    "term_en": "carrier diffusion",
+    "aliases_en": [
+      "diffusion"
+    ],
+    "preferred_fa": [
+      "نفوذ حامل"
+    ],
+    "alternatives_fa": [
+      "پخش حامل"
+    ],
+    "definition_en": "Carrier transport driven by spatial variation of carrier density.",
+    "notes_fa": "در ساخت، diffusion می‌تواند نفوذ اتم‌های آلاینده باشد؛ متن تعیین‌کننده است.",
+    "context_en": "Transport."
+  },
+  {
+    "id": "semi-diffusion-coefficient",
+    "domain": "semiconductor",
+    "term_en": "diffusion coefficient",
+    "aliases_en": [
+      "diffusivity",
+      "diffusion constant"
+    ],
+    "preferred_fa": [
+      "ضریب نفوذ"
+    ],
+    "alternatives_fa": [
+      "ضریب پخش"
+    ],
+    "definition_en": "A coefficient linking a flux to a concentration gradient within a diffusion model.",
+    "notes_fa": "نماد D می‌تواند در زمینه‌های دیگر معنای دیگری داشته باشد.",
+    "context_en": "Carrier or impurity diffusion."
+  },
+  {
+    "id": "semi-recombination",
+    "domain": "semiconductor",
+    "term_en": "recombination",
+    "aliases_en": [
+      "carrier recombination"
+    ],
+    "preferred_fa": [
+      "بازترکیب"
+    ],
+    "alternatives_fa": [
+      "بازترکیب حامل‌ها"
+    ],
+    "definition_en": "A process that removes an electron–hole pair from mobile carrier populations.",
+    "notes_fa": "سازوکارهای پرتوزا و غیرپرتوزا زیرمجموعه‌های متفاوت‌اند.",
+    "context_en": "Carrier dynamics."
+  },
+  {
+    "id": "semi-generation",
+    "domain": "semiconductor",
+    "term_en": "carrier generation",
+    "aliases_en": [
+      "electron–hole pair generation"
+    ],
+    "preferred_fa": [
+      "تولید حامل"
+    ],
+    "alternatives_fa": [
+      "زایش حامل"
+    ],
+    "definition_en": "A process that creates mobile electrons and holes.",
+    "notes_fa": "generation در تاریخ فناوری می‌تواند نسل باشد.",
+    "context_en": "Carrier dynamics."
+  },
+  {
+    "id": "semi-lifetime",
+    "domain": "semiconductor",
+    "term_en": "carrier lifetime",
+    "aliases_en": [
+      "minority carrier lifetime",
+      "excess carrier lifetime"
+    ],
+    "preferred_fa": [
+      "عمر حامل"
+    ],
+    "alternatives_fa": [
+      "زمان عمر حامل"
+    ],
+    "definition_en": "A characteristic time for an excess carrier population to decay under specified conditions.",
+    "notes_fa": "با عمر مفید افزاره یا زمان کارکرد محصول اشتباه نشود.",
+    "context_en": "Recombination."
+  },
+  {
+    "id": "semi-built-in-potential",
+    "domain": "semiconductor",
+    "term_en": "built-in potential",
+    "aliases_en": [
+      "built-in voltage",
+      "built in potential"
+    ],
+    "preferred_fa": [
+      "پتانسیل داخلی",
+      "پتانسیل درونی"
+    ],
+    "alternatives_fa": [
+      "ولتاژ داخلی"
+    ],
+    "definition_en": "The equilibrium electrostatic potential difference associated with an internal junction or interface.",
+    "notes_fa": "با ولتاژ خارجی اعمال‌شده یا ولتاژ روشن‌شدن یکی نیست.",
+    "context_en": "Junction electrostatics."
+  },
+  {
+    "id": "semi-reverse-bias",
+    "domain": "semiconductor",
+    "term_en": "reverse bias",
+    "aliases_en": [
+      "reverse-bias",
+      "reverse biased"
+    ],
+    "preferred_fa": [
+      "بایاس معکوس"
+    ],
+    "alternatives_fa": [
+      "ولتاژدهی معکوس"
+    ],
+    "definition_en": "Applied polarity that tends to widen a rectifying junction depletion region.",
+    "notes_fa": "برای نوع پیوند یا افزاره و قرارداد قطبیت بررسی شود.",
+    "context_en": "Junction bias."
+  },
+  {
+    "id": "semi-forward-bias",
+    "domain": "semiconductor",
+    "term_en": "forward bias",
+    "aliases_en": [
+      "forward-bias",
+      "forward biased"
+    ],
+    "preferred_fa": [
+      "بایاس مستقیم"
+    ],
+    "alternatives_fa": [
+      "ولتاژدهی مستقیم"
+    ],
+    "definition_en": "Applied polarity that generally lowers a rectifying junction barrier.",
+    "notes_fa": "نشانهٔ مثبت/منفی به مرجع ولتاژ و نوع پیوند وابسته است.",
+    "context_en": "Junction bias."
+  },
+  {
+    "id": "semi-schottky-barrier",
+    "domain": "semiconductor",
+    "term_en": "Schottky barrier",
+    "aliases_en": [
+      "Schottky contact",
+      "Schottky junction"
+    ],
+    "preferred_fa": [
+      "سد شاتکی",
+      "پیوند شاتکی"
+    ],
+    "alternatives_fa": [
+      "تماس شاتکی"
+    ],
+    "definition_en": "A carrier-energy barrier associated with a rectifying metal–semiconductor interface.",
+    "notes_fa": "contact به تماس اشاره دارد و barrier به سد انرژی؛ هم‌معنی مطلق نیستند.",
+    "context_en": "Metal–semiconductor interfaces."
+  },
+  {
+    "id": "semi-ohmic-contact",
+    "domain": "semiconductor",
+    "term_en": "ohmic contact",
+    "aliases_en": [
+      "nonrectifying contact"
+    ],
+    "preferred_fa": [
+      "تماس اهمی"
+    ],
+    "alternatives_fa": [
+      "اتصال اهمی"
+    ],
+    "definition_en": "A contact designed to inject and collect current with approximately nonrectifying characteristics.",
+    "notes_fa": "«اهمی» به معنی مقاومت صفر نیست.",
+    "context_en": "Electrical contacts."
+  },
+  {
+    "id": "semi-breakdown",
+    "domain": "semiconductor",
+    "term_en": "breakdown",
+    "aliases_en": [
+      "electrical breakdown",
+      "reverse breakdown"
+    ],
+    "preferred_fa": [
+      "شکست الکتریکی"
+    ],
+    "alternatives_fa": [
+      "شکست معکوس"
+    ],
+    "definition_en": "A strong rise in current or loss of insulation after a critical electrical condition is reached.",
+    "notes_fa": "شکست ممکن است قابل برگشت یا مخرب باشد؛ مکانیسم را از متن تعیین کنید.",
+    "context_en": "Junctions and dielectrics."
+  },
+  {
+    "id": "semi-avalanche-breakdown",
+    "domain": "semiconductor",
+    "term_en": "avalanche breakdown",
+    "aliases_en": [
+      "avalanche multiplication"
+    ],
+    "preferred_fa": [
+      "شکست بهمنی",
+      "تکثیر بهمنی"
+    ],
+    "alternatives_fa": [
+      "شکست آبشاری"
+    ],
+    "definition_en": "A breakdown mechanism associated with carrier multiplication by impact ionization.",
+    "notes_fa": "تکثیر بهمنی الزاماً به آستانهٔ شکست نرسیده است.",
+    "context_en": "High-field junction transport."
+  },
+  {
+    "id": "semi-tunneling",
+    "domain": "semiconductor",
+    "term_en": "quantum tunneling",
+    "aliases_en": [
+      "tunnelling",
+      "tunneling"
+    ],
+    "preferred_fa": [
+      "تونل‌زنی کوانتومی",
+      "تونل‌زنی"
+    ],
+    "alternatives_fa": [
+      "اثر تونلی"
+    ],
+    "definition_en": "Quantum transmission through an energy barrier even when classical passage is forbidden.",
+    "notes_fa": "با نفوذ کلاسیک یا جریان نشتی عمومی یکسان نیست.",
+    "context_en": "Junction and dielectric transport."
+  },
+  {
+    "id": "semi-mosfet",
+    "domain": "semiconductor",
+    "term_en": "metal–oxide–semiconductor field-effect transistor",
+    "aliases_en": [
+      "metal-oxide-semiconductor field-effect transistor",
+      "MOSFET",
+      "MOS transistor"
+    ],
+    "preferred_fa": [
+      "ترانزیستور اثر میدان فلز–اکسید–نیمه‌رسانا",
+      "ماسفت"
+    ],
+    "alternatives_fa": [
+      "ترانزیستور MOS"
+    ],
+    "definition_en": "A field-effect transistor whose gate controls the channel through an insulating layer.",
+    "notes_fa": "نام تاریخی MOS الزاماً ترکیب دقیق مواد هر افزارهٔ مدرن را تعیین نمی‌کند.",
+    "context_en": "Transistor physics."
+  },
+  {
+    "id": "semi-source-terminal",
+    "domain": "semiconductor",
+    "term_en": "source terminal",
+    "aliases_en": [
+      "source electrode",
+      "source"
+    ],
+    "preferred_fa": [
+      "پایانهٔ سورس",
+      "سورس"
+    ],
+    "alternatives_fa": [
+      "پایانهٔ منبع"
+    ],
+    "definition_en": "A field-effect transistor terminal supplying carriers to the conduction channel under the defined bias.",
+    "notes_fa": "source در منابع، نور یا تغذیه معمولاً «منبع» است؛ قرینهٔ ترانزیستور لازم است.",
+    "context_en": "FET terminal names."
+  },
+  {
+    "id": "semi-drain-terminal",
+    "domain": "semiconductor",
+    "term_en": "drain terminal",
+    "aliases_en": [
+      "drain electrode",
+      "drain"
+    ],
+    "preferred_fa": [
+      "پایانهٔ درین",
+      "درین"
+    ],
+    "alternatives_fa": [
+      "زهکش",
+      "پایانهٔ زهکشی"
+    ],
+    "definition_en": "A field-effect transistor terminal collecting carriers from the conduction channel under the defined bias.",
+    "notes_fa": "drain در تأسیسات به خروجی یا زهکشی گفته می‌شود؛ درین افزاره را تفکیک کنید.",
+    "context_en": "FET terminal names."
+  },
+  {
+    "id": "semi-gate-terminal",
+    "domain": "semiconductor",
+    "term_en": "gate terminal",
+    "aliases_en": [
+      "gate electrode",
+      "control gate",
+      "gate"
+    ],
+    "preferred_fa": [
+      "پایانهٔ گیت",
+      "گیت"
+    ],
+    "alternatives_fa": [
+      "الکترود دروازه"
+    ],
+    "definition_en": "The control terminal that modulates channel electrostatics in a field-effect device.",
+    "notes_fa": "gate در منطق می‌تواند گیت منطقی و در تجهیزات شیر یا دریچه باشد.",
+    "context_en": "FET terminal names."
+  },
+  {
+    "id": "semi-body-terminal",
+    "domain": "semiconductor",
+    "term_en": "body terminal",
+    "aliases_en": [
+      "bulk terminal",
+      "body contact",
+      "substrate terminal"
+    ],
+    "preferred_fa": [
+      "پایانهٔ بدنه",
+      "تماس بدنه"
+    ],
+    "alternatives_fa": [
+      "پایانهٔ زیرلایه",
+      "پایانهٔ بالک"
+    ],
+    "definition_en": "An electrical terminal connected to the semiconductor body of a transistor.",
+    "notes_fa": "در ساختار SOI بدنه لزوماً همان زیرلایهٔ حامل نیست.",
+    "context_en": "MOSFET terminals."
+  },
+  {
+    "id": "semi-channel",
+    "domain": "semiconductor",
+    "term_en": "transistor channel",
+    "aliases_en": [
+      "conduction channel",
+      "channel"
+    ],
+    "preferred_fa": [
+      "کانال ترانزیستور",
+      "کانال رسانش"
+    ],
+    "alternatives_fa": [
+      "کانال"
+    ],
+    "definition_en": "The region providing a controlled conduction path between source and drain.",
+    "notes_fa": "کانال در ارتباطات یا میکروسیالات مفهوم دیگری دارد.",
+    "context_en": "FET device physics."
+  },
+  {
+    "id": "semi-threshold-voltage",
+    "domain": "semiconductor",
+    "term_en": "threshold voltage",
+    "aliases_en": [
+      "Vth",
+      "V_T",
+      "VT"
+    ],
+    "preferred_fa": [
+      "ولتاژ آستانه"
+    ],
+    "alternatives_fa": [
+      "ولتاژ حد آستانه"
+    ],
+    "definition_en": "A gate voltage defined by a chosen criterion for onset of channel conduction.",
+    "notes_fa": "تعریف استخراج وابسته به روش اندازه‌گیری و مدل است؛ یک آستانهٔ مطلق نیست.",
+    "context_en": "MOSFET characterization."
+  },
+  {
+    "id": "semi-subthreshold",
+    "domain": "semiconductor",
+    "term_en": "subthreshold conduction",
+    "aliases_en": [
+      "subthreshold region",
+      "weak inversion"
+    ],
+    "preferred_fa": [
+      "رسانش زیرآستانه",
+      "ناحیهٔ زیرآستانه"
+    ],
+    "alternatives_fa": [
+      "وارونگی ضعیف"
+    ],
+    "definition_en": "Current or operation below a stated threshold criterion, often associated with weak inversion.",
+    "notes_fa": "وارونگی ضعیف و زیرآستانه در هر مدل دقیقاً مترادف نیستند.",
+    "context_en": "MOSFET transfer curves."
+  },
+  {
+    "id": "semi-subthreshold-swing",
+    "domain": "semiconductor",
+    "term_en": "subthreshold swing",
+    "aliases_en": [
+      "subthreshold slope",
+      "SS"
+    ],
+    "preferred_fa": [
+      "شیب زیرآستانه",
+      "نوسان زیرآستانه"
+    ],
+    "alternatives_fa": [
+      "سوئینگ زیرآستانه"
+    ],
+    "definition_en": "The magnitude of gate-voltage change associated with one decade change in subthreshold current.",
+    "notes_fa": "برخی متون slope را شیب معکوس تعریف می‌کنند؛ واحد mV/dec یا dec/V را بررسی کنید.",
+    "context_en": "MOSFET characterization."
+  },
+  {
+    "id": "semi-transconductance",
+    "domain": "semiconductor",
+    "term_en": "transconductance",
+    "aliases_en": [
+      "gm",
+      "g_m"
+    ],
+    "preferred_fa": [
+      "ترارسانایی"
+    ],
+    "alternatives_fa": [
+      "رسانایی انتقالی"
+    ],
+    "definition_en": "The incremental change in output current per change in control voltage at specified bias.",
+    "notes_fa": "با رسانندگی ماده و conductance ساده تفاوت دارد.",
+    "context_en": "Small-signal device behavior."
+  },
+  {
+    "id": "semi-output-conductance",
+    "domain": "semiconductor",
+    "term_en": "output conductance",
+    "aliases_en": [
+      "gds",
+      "g_ds"
+    ],
+    "preferred_fa": [
+      "رسانایی خروجی"
+    ],
+    "alternatives_fa": [
+      "هدایت خروجی"
+    ],
+    "definition_en": "The small-signal change in output current per change in output voltage with other biases held fixed.",
+    "notes_fa": "شرایط بایاس و تعریف مشتق ضروری است.",
+    "context_en": "Small-signal transistor model."
+  },
+  {
+    "id": "semi-linear-region",
+    "domain": "semiconductor",
+    "term_en": "linear region",
+    "aliases_en": [
+      "triode region",
+      "ohmic region"
+    ],
+    "preferred_fa": [
+      "ناحیهٔ خطی"
+    ],
+    "alternatives_fa": [
+      "ناحیهٔ تریود",
+      "ناحیهٔ اهمی"
+    ],
+    "definition_en": "A FET operating regime in which drain current varies appreciably with a relatively small drain bias.",
+    "notes_fa": "linear در مدار تقویت‌کننده معنای عام‌تری دارد.",
+    "context_en": "MOSFET output curves."
+  },
+  {
+    "id": "semi-saturation-region",
+    "domain": "semiconductor",
+    "term_en": "saturation region",
+    "aliases_en": [
+      "current saturation"
+    ],
+    "preferred_fa": [
+      "ناحیهٔ اشباع"
+    ],
+    "alternatives_fa": [
+      "اشباع جریان"
+    ],
+    "definition_en": "A FET operating regime in which drain current is comparatively insensitive to drain voltage.",
+    "notes_fa": "اشباع BJT معادل اشباع جریان FET نیست.",
+    "context_en": "Transistor operation."
+  },
+  {
+    "id": "semi-pinch-off",
+    "domain": "semiconductor",
+    "term_en": "pinch-off",
+    "aliases_en": [
+      "pinch off"
+    ],
+    "preferred_fa": [
+      "تنگ‌شدگی کانال",
+      "پینچ‌آف"
+    ],
+    "alternatives_fa": [
+      "قطع‌شدگی کانال"
+    ],
+    "definition_en": "A condition in which the conducting channel becomes strongly depleted locally near a terminal.",
+    "notes_fa": "به معنای خاموش‌شدن کامل جریان در MOSFET نیست.",
+    "context_en": "FET saturation."
+  },
+  {
+    "id": "semi-short-channel-effects",
+    "domain": "semiconductor",
+    "term_en": "short-channel effects",
+    "aliases_en": [
+      "short channel effects",
+      "SCE"
+    ],
+    "preferred_fa": [
+      "اثرات کانال‌کوتاه"
+    ],
+    "alternatives_fa": [
+      "پدیده‌های کانال کوتاه"
+    ],
+    "definition_en": "Departures from long-channel behavior caused by increased influence of lateral device boundaries.",
+    "notes_fa": "نام جمعی چند پدیده است؛ سازوکار خاص را جداگانه مشخص کنید.",
+    "context_en": "Scaled transistor physics."
+  },
+  {
+    "id": "semi-dibl",
+    "domain": "semiconductor",
+    "term_en": "drain-induced barrier lowering",
+    "aliases_en": [
+      "drain induced barrier lowering",
+      "DIBL"
+    ],
+    "preferred_fa": [
+      "کاهش سد القاشده توسط درین"
+    ],
+    "alternatives_fa": [
+      "کاهش سد ناشی از درین"
+    ],
+    "definition_en": "Lowering of the source-side transport barrier as drain bias changes.",
+    "notes_fa": "با پانچ‌ترو حجمی یا صرفاً افزایش جریان نشتی یکی نیست.",
+    "context_en": "Short-channel electrostatics."
+  },
+  {
+    "id": "semi-punch-through",
+    "domain": "semiconductor",
+    "term_en": "punch-through",
+    "aliases_en": [
+      "punchthrough",
+      "bulk punch-through"
+    ],
+    "preferred_fa": [
+      "پانچ‌ترو",
+      "نفوذ متقابل نواحی تهی"
+    ],
+    "alternatives_fa": [
+      "رخنهٔ حجمی"
+    ],
+    "definition_en": "A leakage condition linked to interaction or merging of source and drain depletion regions.",
+    "notes_fa": "با شکست بهمنی و تونل‌زنی یکسان نیست؛ معادل فارسی وابسته به سنت آموزشی است.",
+    "context_en": "Short-channel devices."
+  },
+  {
+    "id": "semi-channel-length-modulation",
+    "domain": "semiconductor",
+    "term_en": "channel-length modulation",
+    "aliases_en": [
+      "channel length modulation",
+      "CLM"
+    ],
+    "preferred_fa": [
+      "مدولاسیون طول کانال"
+    ],
+    "alternatives_fa": [
+      "تغییر طول مؤثر کانال"
+    ],
+    "definition_en": "Variation of effective conducting channel length as drain bias changes.",
+    "notes_fa": "با تغییر هندسی طول گیت در ساخت اشتباه نشود.",
+    "context_en": "MOSFET saturation model."
+  },
+  {
+    "id": "semi-velocity-saturation",
+    "domain": "semiconductor",
+    "term_en": "velocity saturation",
+    "aliases_en": [
+      "carrier velocity saturation"
+    ],
+    "preferred_fa": [
+      "اشباع سرعت حامل"
+    ],
+    "alternatives_fa": [
+      "اشباع سرعت"
+    ],
+    "definition_en": "A high-field regime in which carrier drift velocity grows weakly with increasing field.",
+    "notes_fa": "با اشباع جریان یا سرعت حدی نسبیتی یکی نیست.",
+    "context_en": "High-field transport."
+  },
+  {
+    "id": "semi-gate-oxide",
+    "domain": "semiconductor",
+    "term_en": "gate oxide",
+    "aliases_en": [
+      "gate oxide layer",
+      "gate dielectric"
+    ],
+    "preferred_fa": [
+      "اکسید گیت"
+    ],
+    "alternatives_fa": [
+      "عایق اکسیدی گیت"
+    ],
+    "definition_en": "An insulating layer separating the transistor gate from the semiconductor body.",
+    "notes_fa": "gate dielectric عام‌تر از oxide است؛ در ترجمهٔ مادهٔ غیر اکسیدی «اکسید» نادرست است.",
+    "context_en": "MOS structure."
+  },
+  {
+    "id": "semi-eot",
+    "domain": "semiconductor",
+    "term_en": "equivalent oxide thickness",
+    "aliases_en": [
+      "EOT"
+    ],
+    "preferred_fa": [
+      "ضخامت معادل اکسید"
+    ],
+    "alternatives_fa": [
+      "ضخامت اکسید معادل"
+    ],
+    "definition_en": "The thickness of a reference silicon dioxide layer with equivalent capacitance per area in the stated comparison.",
+    "notes_fa": "با ضخامت فیزیکی لایهٔ high-k یکسان نیست.",
+    "context_en": "Gate-stack metrics."
+  },
+  {
+    "id": "semi-high-k",
+    "domain": "semiconductor",
+    "term_en": "high-k dielectric",
+    "aliases_en": [
+      "high-κ dielectric",
+      "high permittivity dielectric"
+    ],
+    "preferred_fa": [
+      "دی‌الکتریک با ثابت دی‌الکتریک زیاد"
+    ],
+    "alternatives_fa": [
+      "دی‌الکتریک high-k"
+    ],
+    "definition_en": "An insulating material whose permittivity is high relative to a stated reference.",
+    "notes_fa": "نسبت «زیاد» به مرجع وابسته است؛ k در انتقال حرارت معنای متفاوتی دارد.",
+    "context_en": "Gate dielectric materials."
+  },
+  {
+    "id": "semi-work-function",
+    "domain": "semiconductor",
+    "term_en": "work function",
+    "aliases_en": [
+      "electron work function"
+    ],
+    "preferred_fa": [
+      "تابع کار"
+    ],
+    "alternatives_fa": [
+      "انرژی تابع کار"
+    ],
+    "definition_en": "The energy required to remove an electron from an electronic chemical potential to vacuum at a surface.",
+    "notes_fa": "با تابع ریاضی کار مکانیکی یا میل الکترونی اشتباه نشود.",
+    "context_en": "Interface energy alignment."
+  },
+  {
+    "id": "semi-surface-potential",
+    "domain": "semiconductor",
+    "term_en": "surface potential",
+    "aliases_en": [
+      "semiconductor surface potential"
+    ],
+    "preferred_fa": [
+      "پتانسیل سطح"
+    ],
+    "alternatives_fa": [
+      "پتانسیل سطحی"
+    ],
+    "definition_en": "Electrostatic potential at a material surface relative to a chosen reference.",
+    "notes_fa": "مرجع و قرارداد علامت مهم است؛ با انرژی سد تفاوت دارد.",
+    "context_en": "MOS electrostatics."
+  },
+  {
+    "id": "semi-flat-band",
+    "domain": "semiconductor",
+    "term_en": "flat-band voltage",
+    "aliases_en": [
+      "flatband voltage",
+      "V_FB"
+    ],
+    "preferred_fa": [
+      "ولتاژ نوار تخت"
+    ],
+    "alternatives_fa": [
+      "ولتاژ تخت‌باند"
+    ],
+    "definition_en": "Gate voltage at which semiconductor bands are ideally flat at the interface for a specified structure.",
+    "notes_fa": "بارها و قرارداد مرجع می‌توانند مقدار آن را تغییر دهند.",
+    "context_en": "MOS capacitor."
+  },
+  {
+    "id": "semi-accumulation",
+    "domain": "semiconductor",
+    "term_en": "accumulation layer",
+    "aliases_en": [
+      "accumulation regime",
+      "accumulation"
+    ],
+    "preferred_fa": [
+      "لایهٔ انباشت",
+      "ناحیهٔ انباشت"
+    ],
+    "alternatives_fa": [
+      "تجمع حامل‌ها"
+    ],
+    "definition_en": "A surface regime with increased majority-carrier population under an applied field.",
+    "notes_fa": "انباشت داده یا لایهٔ رسوب‌شده نیست.",
+    "context_en": "MOS electrostatics."
+  },
+  {
+    "id": "semi-inversion",
+    "domain": "semiconductor",
+    "term_en": "inversion layer",
+    "aliases_en": [
+      "inversion regime",
+      "inversion"
+    ],
+    "preferred_fa": [
+      "لایهٔ وارونگی",
+      "ناحیهٔ وارونگی"
+    ],
+    "alternatives_fa": [
+      "وارونگی نوع حامل"
+    ],
+    "definition_en": "A surface regime in which minority carriers become dominant relative to majority carriers.",
+    "notes_fa": "وارونگی منطقی یا هندسی معنای متفاوت دارد.",
+    "context_en": "MOS electrostatics."
+  },
+  {
+    "id": "semi-cmos",
+    "domain": "semiconductor",
+    "term_en": "complementary MOS",
+    "aliases_en": [
+      "CMOS",
+      "complementary metal-oxide-semiconductor"
+    ],
+    "preferred_fa": [
+      "ماس مکمل",
+      "MOS مکمل",
+      "فلز–اکسید–نیمه‌رسانای مکمل (CMOS)"
+    ],
+    "alternatives_fa": [
+      "فلز–اکسید–نیمه‌رسانای مکمل"
+    ],
+    "definition_en": "Circuits or technology combining complementary n-channel and p-channel field-effect devices.",
+    "notes_fa": "نام یک خانواده فناوری است؛ نمونهٔ خاص گیت را از متن تعیین کنید.",
+    "context_en": "Digital integrated circuits."
+  },
+  {
+    "id": "semi-latch-up",
+    "domain": "semiconductor",
+    "term_en": "latch-up",
+    "aliases_en": [
+      "latchup",
+      "parasitic latch-up"
+    ],
+    "preferred_fa": [
+      "لچ‌آپ"
+    ],
+    "alternatives_fa": [
+      "قفل‌شدگی انگلی"
+    ],
+    "definition_en": "An unintended regenerative conduction state in susceptible integrated circuit structures.",
+    "notes_fa": "با latch منطقی یا گیرکردن مکانیکی یکسان نیست.",
+    "context_en": "CMOS reliability."
+  },
+  {
+    "id": "semi-dynamic-memory",
+    "domain": "semiconductor",
+    "term_en": "dynamic random-access memory",
+    "aliases_en": [
+      "DRAM",
+      "dynamic RAM"
+    ],
+    "preferred_fa": [
+      "حافظهٔ دسترسی تصادفی پویا",
+      "حافظهٔ دسترسی تصادفی پویا (DRAM)"
+    ],
+    "alternatives_fa": [
+      "حافظهٔ پویا"
+    ],
+    "definition_en": "A memory technology storing state in charge-based cells requiring periodic refresh under normal operation.",
+    "notes_fa": "«پویا» نشانهٔ سازوکار نگهداری داده است نه صرفاً سرعت.",
+    "context_en": "Memory devices."
+  },
+  {
+    "id": "semi-static-memory",
+    "domain": "semiconductor",
+    "term_en": "static random-access memory",
+    "aliases_en": [
+      "SRAM",
+      "static RAM"
+    ],
+    "preferred_fa": [
+      "حافظهٔ دسترسی تصادفی ایستا",
+      "حافظهٔ دسترسی تصادفی ایستا (SRAM)"
+    ],
+    "alternatives_fa": [
+      "حافظهٔ ایستا"
+    ],
+    "definition_en": "A memory technology retaining state through powered bistable circuit operation without periodic cell refresh.",
+    "notes_fa": "با حافظهٔ غیرفرار یکی نیست.",
+    "context_en": "Memory devices."
+  },
+  {
+    "id": "semi-floating-gate",
+    "domain": "semiconductor",
+    "term_en": "floating gate",
+    "aliases_en": [
+      "floating-gate"
+    ],
+    "preferred_fa": [
+      "گیت شناور"
+    ],
+    "alternatives_fa": [
+      "دروازهٔ شناور"
+    ],
+    "definition_en": "An electrically isolated conductive gate used to store charge in a device structure.",
+    "notes_fa": "شناور یعنی نبود تماس الکتریکی مستقیم؛ الزاماً معلق مکانیکی نیست.",
+    "context_en": "Nonvolatile memory."
+  },
+  {
+    "id": "semi-charge-trap",
+    "domain": "semiconductor",
+    "term_en": "charge trapping",
+    "aliases_en": [
+      "charge trap",
+      "charge-trap memory"
+    ],
+    "preferred_fa": [
+      "به‌دام‌اندازی بار",
+      "تلهٔ بار"
+    ],
+    "alternatives_fa": [
+      "گیراندازی بار"
+    ],
+    "definition_en": "Capture of carriers in localized states in a material or interface.",
+    "notes_fa": "charge trap خود محل تله است؛ charge trapping فرایند به‌دام‌اندازی.",
+    "context_en": "Memory and reliability."
+  },
+  {
+    "id": "semi-retention",
+    "domain": "semiconductor",
+    "term_en": "data retention",
+    "aliases_en": [
+      "retention time",
+      "charge retention"
+    ],
+    "preferred_fa": [
+      "ماندگاری داده",
+      "زمان ماندگاری"
+    ],
+    "alternatives_fa": [
+      "حفظ بار"
+    ],
+    "definition_en": "The ability or duration for a storage device to retain a written state under specified conditions.",
+    "notes_fa": "retention time را بدون دما، شرایط بایاس و معیار خطا تعمیم ندهید.",
+    "context_en": "Memory characterization."
+  },
+  {
+    "id": "semi-endurance",
+    "domain": "semiconductor",
+    "term_en": "program-erase endurance",
+    "aliases_en": [
+      "memory endurance",
+      "endurance"
+    ],
+    "preferred_fa": [
+      "دوام چرخهٔ برنامه‌ریزی–پاک‌کردن"
+    ],
+    "alternatives_fa": [
+      "تحمل چرخه‌ای"
+    ],
+    "definition_en": "The number or extent of repeated write/erase operations a memory can tolerate under a defined criterion.",
+    "notes_fa": "با ماندگاری داده یا عمر مطلق یکسان نیست.",
+    "context_en": "Nonvolatile memory reliability."
+  },
+  {
+    "id": "semi-soi",
+    "domain": "semiconductor",
+    "term_en": "silicon on insulator",
+    "aliases_en": [
+      "silicon-on-insulator",
+      "SOI"
+    ],
+    "preferred_fa": [
+      "سیلیکون روی عایق",
+      "سیلیکون روی عایق (SOI)"
+    ],
+    "alternatives_fa": [
+      "سیلیسیوم روی عایق"
+    ],
+    "definition_en": "A substrate or device arrangement with an active silicon layer separated by insulating material from a support.",
+    "notes_fa": "به جنس، لایه و هدف ساختار مشخص توجه شود.",
+    "context_en": "Substrate and transistor isolation."
+  },
+  {
+    "id": "semi-tft",
+    "domain": "semiconductor",
+    "term_en": "thin-film transistor",
+    "aliases_en": [
+      "TFT",
+      "thin film transistor"
+    ],
+    "preferred_fa": [
+      "ترانزیستور لایه‌نازک",
+      "ترانزیستور لایه‌نازک (TFT)"
+    ],
+    "alternatives_fa": [
+      "ترانزیستور فیلم نازک"
+    ],
+    "definition_en": "A transistor formed using a deposited or otherwise prepared thin semiconductor film as its active region.",
+    "notes_fa": "هر ترانزیستور دارای یک لایهٔ نازک لزوماً TFT نیست.",
+    "context_en": "Display and thin-film electronics."
+  },
+  {
+    "id": "semi-power-mosfet",
+    "domain": "semiconductor",
+    "term_en": "power MOSFET",
+    "aliases_en": [
+      "power metal-oxide-semiconductor field-effect transistor"
+    ],
+    "preferred_fa": [
+      "ماسفت قدرت"
+    ],
+    "alternatives_fa": [
+      "ترانزیستور قدرت MOSFET"
+    ],
+    "definition_en": "A MOS-controlled transistor designed for application regimes involving power switching or delivery.",
+    "notes_fa": "power در این کاربرد «قدرت» است، نه برق؛ توان نامی وابسته به شرایط است.",
+    "context_en": "Power semiconductor devices."
+  },
+  {
+    "id": "semi-on-resistance",
+    "domain": "semiconductor",
+    "term_en": "on-state resistance",
+    "aliases_en": [
+      "on resistance",
+      "R_DS(on)",
+      "RDS(on)"
+    ],
+    "preferred_fa": [
+      "مقاومت حالت روشن"
+    ],
+    "alternatives_fa": [
+      "مقاومت روشن درین–سورس"
+    ],
+    "definition_en": "Effective device resistance measured while conducting under defined gate, current and temperature conditions.",
+    "notes_fa": "با مقاومت ورقه‌ای مواد یا مقاومت خاموش یکسان نیست.",
+    "context_en": "Power switch characterization."
+  },
+  {
+    "id": "semi-wafer",
+    "domain": "fabrication",
+    "term_en": "semiconductor wafer",
+    "aliases_en": [
+      "wafer",
+      "silicon wafer"
+    ],
+    "preferred_fa": [
+      "ویفر نیمه‌رسانا",
+      "ویفر"
+    ],
+    "alternatives_fa": [
+      "برگهٔ نیمه‌رسانا"
+    ],
+    "definition_en": "A typically thin, flat semiconductor substrate used for device fabrication.",
+    "notes_fa": "wafer در غذا به ویفر خوراکی گفته می‌شود؛ قرینهٔ فب ضروری است.",
+    "context_en": "Substrates and fabrication."
+  },
+  {
+    "id": "semi-ingot",
+    "domain": "fabrication",
+    "term_en": "single-crystal ingot",
+    "aliases_en": [
+      "ingot",
+      "crystal boule"
+    ],
+    "preferred_fa": [
+      "شمش تک‌بلور",
+      "شمش بلوری"
+    ],
+    "alternatives_fa": [
+      "بول بلوری"
+    ],
+    "definition_en": "A bulk crystal body from which wafers can be prepared.",
+    "notes_fa": "boule در بعضی مواد شکل یا اندازهٔ خاصی دارد؛ تک‌بلور بودن همواره فرض نشود.",
+    "context_en": "Crystal growth and wafer preparation."
+  },
+  {
+    "id": "semi-cz-growth",
+    "domain": "fabrication",
+    "term_en": "Czochralski growth",
+    "aliases_en": [
+      "Czochralski method",
+      "CZ growth"
+    ],
+    "preferred_fa": [
+      "رشد چوخرالسکی"
+    ],
+    "alternatives_fa": [
+      "روش کشش بلور از مذاب"
+    ],
+    "definition_en": "A crystal-growth method using a seed withdrawn from a melt under controlled conditions.",
+    "notes_fa": "نام فرایند است؛ شرایط عملیاتی به ماده و تجهیزات وابسته‌اند.",
+    "context_en": "Crystal preparation."
+  },
+  {
+    "id": "semi-float-zone",
+    "domain": "fabrication",
+    "term_en": "float-zone growth",
+    "aliases_en": [
+      "float zone",
+      "FZ growth"
+    ],
+    "preferred_fa": [
+      "رشد ناحیهٔ شناور"
+    ],
+    "alternatives_fa": [
+      "روش منطقهٔ مذاب شناور"
+    ],
+    "definition_en": "A crystal-growth or purification approach using a moving localized molten zone without a crucible around that zone.",
+    "notes_fa": "با رشد چوخرالسکی یکی نیست.",
+    "context_en": "Silicon wafer manufacturing."
+  },
+  {
+    "id": "semi-crystal-orientation",
+    "domain": "fabrication",
+    "term_en": "crystallographic orientation",
+    "aliases_en": [
+      "wafer orientation",
+      "crystal orientation"
+    ],
+    "preferred_fa": [
+      "جهت‌گیری بلوری",
+      "جهت‌گیری ویفر"
+    ],
+    "alternatives_fa": [
+      "راستای بلوری"
+    ],
+    "definition_en": "The relationship of a crystal lattice to a defined surface or external coordinate frame.",
+    "notes_fa": "صفحه (hkl)، راستا [uvw] و جهت notch مفاهیم متفاوت‌اند.",
+    "context_en": "Wafer specifications."
+  },
+  {
+    "id": "semi-miller-index",
+    "domain": "fabrication",
+    "term_en": "Miller indices",
+    "aliases_en": [
+      "Miller index",
+      "plane indices"
+    ],
+    "preferred_fa": [
+      "شاخص‌های میلر"
+    ],
+    "alternatives_fa": [
+      "اندیس‌های میلر"
+    ],
+    "definition_en": "A notation for crystallographic planes and related lattice directions using integer indices.",
+    "notes_fa": "پرانتز (hkl) برای صفحه و کروشه [uvw] برای راستا استفاده می‌شود؛ خانواده‌ها نشانهٔ جدا دارند.",
+    "context_en": "Crystallography."
+  },
+  {
+    "id": "semi-segregation-coefficient",
+    "domain": "fabrication",
+    "term_en": "segregation coefficient",
+    "aliases_en": [
+      "partition coefficient",
+      "distribution coefficient"
+    ],
+    "preferred_fa": [
+      "ضریب جدایش"
+    ],
+    "alternatives_fa": [
+      "ضریب توزیع"
+    ],
+    "definition_en": "A ratio of impurity concentrations between designated phases or regions, often solid and liquid at an interface.",
+    "notes_fa": "ترتیب صورت و مخرج و حالت تعادل را بررسی کنید.",
+    "context_en": "Crystal growth and impurity distribution."
+  },
+  {
+    "id": "semi-ttv",
+    "domain": "fabrication",
+    "term_en": "total thickness variation",
+    "aliases_en": [
+      "TTV",
+      "total-thickness variation"
+    ],
+    "preferred_fa": [
+      "تغییرات کلی ضخامت",
+      "تغییرات کلی ضخامت (TTV)"
+    ],
+    "alternatives_fa": [
+      "اختلاف بیشینه و کمینهٔ ضخامت"
+    ],
+    "definition_en": "The difference between maximum and minimum substrate thickness within a specified measured region.",
+    "notes_fa": "با bow یا warp یکی نیست؛ تعریف ناحیه و حذف لبه مهم است.",
+    "context_en": "Wafer metrology."
+  },
+  {
+    "id": "semi-bow",
+    "domain": "fabrication",
+    "term_en": "wafer bow",
+    "aliases_en": [
+      "bow"
+    ],
+    "preferred_fa": [
+      "خمیدگی ویفر"
+    ],
+    "alternatives_fa": [
+      "خمش ویفر"
+    ],
+    "definition_en": "A measure of center displacement of a wafer reference surface relative to a specified reference plane.",
+    "notes_fa": "bow در مکانیک عمومی خمش است؛ جهت علامت و مرجع در استانداردهای متروژی تعیین می‌شود.",
+    "context_en": "Wafer shape measurement."
+  },
+  {
+    "id": "semi-warp",
+    "domain": "fabrication",
+    "term_en": "wafer warp",
+    "aliases_en": [
+      "warp"
+    ],
+    "preferred_fa": [
+      "تابیدگی ویفر"
+    ],
+    "alternatives_fa": [
+      "وارپ ویفر"
+    ],
+    "definition_en": "The range of deviations of a specified wafer surface from a reference plane under defined measurement conditions.",
+    "notes_fa": "با ضخامت و زبری سطح یکسان نیست؛ روش مرجع‌گیری مهم است.",
+    "context_en": "Wafer flatness and handling."
+  },
+  {
+    "id": "semi-roughness",
+    "domain": "fabrication",
+    "term_en": "surface roughness",
+    "aliases_en": [
+      "roughness",
+      "microroughness"
+    ],
+    "preferred_fa": [
+      "زبری سطح"
+    ],
+    "alternatives_fa": [
+      "ناهمواری سطح"
+    ],
+    "definition_en": "Small-scale variation in surface height over a specified measurement area and spatial bandwidth.",
+    "notes_fa": "با انحنای کلی و تابیدگی متفاوت است؛ Ra و Rq یکسان نیستند.",
+    "context_en": "Surface metrology."
+  },
+  {
+    "id": "semi-resistivity",
+    "domain": "fabrication",
+    "term_en": "electrical resistivity",
+    "aliases_en": [
+      "resistivity",
+      "bulk resistivity"
+    ],
+    "preferred_fa": [
+      "مقاومت ویژهٔ الکتریکی"
+    ],
+    "alternatives_fa": [
+      "مقاومت مخصوص"
+    ],
+    "definition_en": "An intrinsic or effective material property relating electric field to current density in an appropriate model.",
+    "notes_fa": "با resistance یا sheet resistance یکسان نیست؛ واحد را بررسی کنید.",
+    "context_en": "Materials and wafer QC."
+  },
+  {
+    "id": "semi-sheet-resistance",
+    "domain": "fabrication",
+    "term_en": "sheet resistance",
+    "aliases_en": [
+      "sheet resistivity",
+      "R_s"
+    ],
+    "preferred_fa": [
+      "مقاومت ورقه‌ای"
+    ],
+    "alternatives_fa": [
+      "مقاومت صفحه‌ای"
+    ],
+    "definition_en": "Resistance per square of a thin conducting layer in a specified measurement geometry.",
+    "notes_fa": "مقاومت ورقه‌ای با مقاومت ویژهٔ حجمی تفاوت دارد؛ Ω/□ را با Ω·m اشتباه نگیرید.",
+    "context_en": "Thin-film metrology."
+  },
+  {
+    "id": "semi-cleanroom",
+    "domain": "fabrication",
+    "term_en": "cleanroom",
+    "aliases_en": [
+      "clean room",
+      "controlled cleanroom"
+    ],
+    "preferred_fa": [
+      "اتاق تمیز",
+      "کلین‌روم"
+    ],
+    "alternatives_fa": [
+      "فضای پاک"
+    ],
+    "definition_en": "A controlled environment designed to limit specified contamination levels.",
+    "notes_fa": "کلاس هوابرد لزوماً پاکی مولکولی یا سطحی را تضمین نمی‌کند.",
+    "context_en": "Fabrication facilities."
+  },
+  {
+    "id": "semi-particle-count",
+    "domain": "fabrication",
+    "term_en": "airborne particle count",
+    "aliases_en": [
+      "particle counting",
+      "particle concentration"
+    ],
+    "preferred_fa": [
+      "شمارش ذرات هوابرد",
+      "غلظت تعدادی ذرات"
+    ],
+    "alternatives_fa": [
+      "شمار ذرات"
+    ],
+    "definition_en": "A measurement of the number of particles within a defined volume and size criterion.",
+    "notes_fa": "count ممکن است تعداد خام یا غلظت باشد؛ حجم نمونه و آستانه اندازه ضروری است.",
+    "context_en": "Cleanroom monitoring."
+  },
+  {
+    "id": "semi-esd",
+    "domain": "fabrication",
+    "term_en": "electrostatic discharge",
+    "aliases_en": [
+      "ESD"
+    ],
+    "preferred_fa": [
+      "تخلیهٔ الکترواستاتیکی",
+      "تخلیهٔ الکترواستاتیکی (ESD)"
+    ],
+    "alternatives_fa": [
+      "تخلیهٔ بار ساکن"
+    ],
+    "definition_en": "A transient discharge caused by accumulated electric charge between objects at different potentials.",
+    "notes_fa": "با ESA یا میدان الکترواستاتیکی پایا یکسان نیست.",
+    "context_en": "Contamination and device handling."
+  },
+  {
+    "id": "semi-ffu",
+    "domain": "fabrication",
+    "term_en": "fan filter unit",
+    "aliases_en": [
+      "fan-filter unit",
+      "FFU"
+    ],
+    "preferred_fa": [
+      "واحد فن و فیلتر",
+      "واحد فن و فیلتر (FFU)"
+    ],
+    "alternatives_fa": [
+      "فن فیلتر"
+    ],
+    "definition_en": "A modular fan-and-filter assembly circulating or supplying filtered air.",
+    "notes_fa": "نام تجهیز است؛ نرخ هوا و کارایی به مدل و شرایط وابسته‌اند.",
+    "context_en": "Cleanroom airflow."
+  },
+  {
+    "id": "semi-upw",
+    "domain": "fabrication",
+    "term_en": "ultrapure water",
+    "aliases_en": [
+      "ultra-pure water",
+      "UPW"
+    ],
+    "preferred_fa": [
+      "آب فوق‌خالص",
+      "آب فوق‌خالص (UPW)"
+    ],
+    "alternatives_fa": [
+      "آب با خلوص بسیار بالا"
+    ],
+    "definition_en": "Water processed to meet stringent, specified impurity criteria for sensitive applications.",
+    "notes_fa": "DI water یا آب دیونیزه لزوماً همهٔ معیارهای UPW را برآورده نمی‌کند.",
+    "context_en": "Fabrication utilities."
+  },
+  {
+    "id": "semi-lithography",
+    "domain": "fabrication",
+    "term_en": "lithography",
+    "aliases_en": [
+      "photolithography",
+      "optical lithography"
+    ],
+    "preferred_fa": [
+      "لیتوگرافی",
+      "طرح‌نگاری"
+    ],
+    "alternatives_fa": [
+      "نقش‌نگاری"
+    ],
+    "definition_en": "A pattern-definition process that creates a spatially structured mask or resist image for processing.",
+    "notes_fa": "photolithography نوری است؛ e-beam lithography الزاماً نوری نیست. «سنگ‌چاپ» برای چاپ سنتی است.",
+    "context_en": "Microfabrication patterning."
+  },
+  {
+    "id": "semi-photoresist",
+    "domain": "fabrication",
+    "term_en": "photoresist",
+    "aliases_en": [
+      "photo-sensitive resist",
+      "resist"
+    ],
+    "preferred_fa": [
+      "فوتورزیست",
+      "مقاوم نوری"
+    ],
+    "alternatives_fa": [
+      "رزین حساس به نور"
+    ],
+    "definition_en": "A light-sensitive material whose exposure changes its development behavior.",
+    "notes_fa": "resist می‌تواند مادهٔ مقاوم حساس به الکترون نیز باشد؛ photo نوع نوری را تعیین می‌کند.",
+    "context_en": "Optical lithography."
+  },
+  {
+    "id": "semi-positive-resist",
+    "domain": "fabrication",
+    "term_en": "positive-tone resist",
+    "aliases_en": [
+      "positive photoresist",
+      "positive resist"
+    ],
+    "preferred_fa": [
+      "فوتورزیست مثبت"
+    ],
+    "alternatives_fa": [
+      "مقاوم نوری با تون مثبت"
+    ],
+    "definition_en": "A resist in which exposed regions are preferentially removed during the specified development process.",
+    "notes_fa": "تصویر نهایی انتقال الگو به ماسک و فرایند پس از ظهور نیز وابسته است.",
+    "context_en": "Lithography."
+  },
+  {
+    "id": "semi-negative-resist",
+    "domain": "fabrication",
+    "term_en": "negative-tone resist",
+    "aliases_en": [
+      "negative photoresist",
+      "negative resist"
+    ],
+    "preferred_fa": [
+      "فوتورزیست منفی"
+    ],
+    "alternatives_fa": [
+      "مقاوم نوری با تون منفی"
+    ],
+    "definition_en": "A resist in which exposed regions become preferentially retained during the specified development process.",
+    "notes_fa": "لازم نیست سازوکار شیمیایی در همهٔ مواد یکسان باشد.",
+    "context_en": "Lithography."
+  },
+  {
+    "id": "semi-spin-coating",
+    "domain": "fabrication",
+    "term_en": "spin coating",
+    "aliases_en": [
+      "spin-coating",
+      "spin coat"
+    ],
+    "preferred_fa": [
+      "پوشش‌دهی چرخشی"
+    ],
+    "alternatives_fa": [
+      "لایه‌نشانی چرخشی"
+    ],
+    "definition_en": "Formation of a coating by spreading a liquid over a rotating substrate.",
+    "notes_fa": "با sputtering یا deposition بخاری متفاوت است.",
+    "context_en": "Resist coating."
+  },
+  {
+    "id": "semi-alignment",
+    "domain": "fabrication",
+    "term_en": "lithographic alignment",
+    "aliases_en": [
+      "mask alignment",
+      "wafer alignment",
+      "alignment"
+    ],
+    "preferred_fa": [
+      "هم‌ترازی لیتوگرافی",
+      "هم‌ترازی ماسک"
+    ],
+    "alternatives_fa": [
+      "تنظیم موقعیت"
+    ],
+    "definition_en": "Determining and adjusting relative positions of a pattern and a substrate or reference marks.",
+    "notes_fa": "overlay نتیجهٔ ثبت نسبی لایه‌هاست؛ alignment مرحلهٔ تنظیم است.",
+    "context_en": "Lithography."
+  },
+  {
+    "id": "semi-overlay",
+    "domain": "fabrication",
+    "term_en": "lithographic overlay",
+    "aliases_en": [
+      "overlay error",
+      "layer-to-layer overlay"
+    ],
+    "preferred_fa": [
+      "هم‌پوشانی لیتوگرافی",
+      "خطای ثبت لایه‌ها"
+    ],
+    "alternatives_fa": [
+      "اورلی"
+    ],
+    "definition_en": "The relative placement accuracy or measured misregistration between patterned layers.",
+    "notes_fa": "در برخی متن‌ها overlap هندسی و overlay متروژی متفاوت‌اند.",
+    "context_en": "Lithography metrology."
+  },
+  {
+    "id": "semi-critical-dimension",
+    "domain": "fabrication",
+    "term_en": "critical dimension",
+    "aliases_en": [
+      "CD",
+      "critical-feature dimension"
+    ],
+    "preferred_fa": [
+      "بعد بحرانی",
+      "بعد بحرانی (CD)"
+    ],
+    "alternatives_fa": [
+      "اندازهٔ مشخصهٔ بحرانی"
+    ],
+    "definition_en": "A specified feature dimension used to assess patterning or process performance.",
+    "notes_fa": "CD هر الگو الزاماً طول گیت نیست؛ نام گره فناوری نیز نیست.",
+    "context_en": "Pattern metrology."
+  },
+  {
+    "id": "semi-depth-of-focus",
+    "domain": "fabrication",
+    "term_en": "depth of focus",
+    "aliases_en": [
+      "DOF",
+      "depth-of-focus"
+    ],
+    "preferred_fa": [
+      "عمق فوکوس"
+    ],
+    "alternatives_fa": [
+      "دامنهٔ عمق کانونی"
+    ],
+    "definition_en": "A range of substrate or image-plane positions over which imaging meets a specified criterion.",
+    "notes_fa": "با depth of field یا فاصلهٔ کانونی یکی نیست؛ قرارداد بازهٔ کامل/نیم‌بازه را بررسی کنید.",
+    "context_en": "Lithographic imaging."
+  },
+  {
+    "id": "semi-numerical-aperture",
+    "domain": "fabrication",
+    "term_en": "numerical aperture",
+    "aliases_en": [
+      "NA"
+    ],
+    "preferred_fa": [
+      "گشودگی عددی"
+    ],
+    "alternatives_fa": [
+      "دهانهٔ عددی"
+    ],
+    "definition_en": "An optical collecting or focusing parameter relating refractive index and ray-angle extent.",
+    "notes_fa": "NA در آلایش می‌تواند N_A غلظت پذیرنده باشد؛ زمینهٔ اپتیکی لازم است.",
+    "context_en": "Projection optics."
+  },
+  {
+    "id": "semi-reticle",
+    "domain": "fabrication",
+    "term_en": "reticle",
+    "aliases_en": [
+      "photomask",
+      "projection mask"
+    ],
+    "preferred_fa": [
+      "رتیکل",
+      "ماسک الگو"
+    ],
+    "alternatives_fa": [
+      "ماسک نوری"
+    ],
+    "definition_en": "A patterned object imaged by a lithographic exposure system.",
+    "notes_fa": "reticle معمولاً ماسک در سامانهٔ projection است؛ همهٔ ماسک‌ها reticle نیستند.",
+    "context_en": "Lithographic tools."
+  },
+  {
+    "id": "semi-etching",
+    "domain": "fabrication",
+    "term_en": "etching",
+    "aliases_en": [
+      "etch",
+      "material etching"
+    ],
+    "preferred_fa": [
+      "اچ‌کردن",
+      "اچ"
+    ],
+    "alternatives_fa": [
+      "حکاکی",
+      "برداشت ماده"
+    ],
+    "definition_en": "Selective or nonselective material removal using chemical or physical processes.",
+    "notes_fa": "با دایسینگ، پولیش یا حکاکی صرفاً مکانیکی یکسان نیست.",
+    "context_en": "Pattern transfer."
+  },
+  {
+    "id": "semi-anisotropic-etch",
+    "domain": "fabrication",
+    "term_en": "anisotropic etching",
+    "aliases_en": [
+      "anisotropic etch",
+      "directional etch"
+    ],
+    "preferred_fa": [
+      "اچ ناهمسانگرد"
+    ],
+    "alternatives_fa": [
+      "اچ جهت‌دار"
+    ],
+    "definition_en": "An etching process whose removal behavior depends on direction.",
+    "notes_fa": "جهت‌داری پلاسمایی و وابستگی به صفحات بلوری می‌توانند سازوکارهای متفاوت داشته باشند.",
+    "context_en": "Etch profile control."
+  },
+  {
+    "id": "semi-selectivity",
+    "domain": "fabrication",
+    "term_en": "etch selectivity",
+    "aliases_en": [
+      "etching selectivity",
+      "selectivity"
+    ],
+    "preferred_fa": [
+      "انتخاب‌پذیری اچ"
+    ],
+    "alternatives_fa": [
+      "گزینش‌پذیری"
+    ],
+    "definition_en": "The ratio of removal rates for specified materials under a given etch process.",
+    "notes_fa": "صورت و مخرج نسبت و شرایط فرایند را بررسی کنید؛ selectivity در رسوب معنای دیگری دارد.",
+    "context_en": "Etch process characterization."
+  },
+  {
+    "id": "semi-deposition",
+    "domain": "fabrication",
+    "term_en": "thin-film deposition",
+    "aliases_en": [
+      "film deposition",
+      "deposition"
+    ],
+    "preferred_fa": [
+      "لایه‌نشانی",
+      "رسوب‌دهی فیلم نازک"
+    ],
+    "alternatives_fa": [
+      "نشاندن لایه"
+    ],
+    "definition_en": "Addition of material to form a film on a substrate.",
+    "notes_fa": "رشد اکسید حرارتی بخشی از زیرلایه را مصرف می‌کند و با لایه‌نشانی ساده متفاوت است.",
+    "context_en": "Thin-film processing."
+  },
+  {
+    "id": "semi-pvd",
+    "domain": "fabrication",
+    "term_en": "physical vapor deposition",
+    "aliases_en": [
+      "PVD",
+      "physical vapour deposition"
+    ],
+    "preferred_fa": [
+      "لایه‌نشانی فیزیکی از فاز بخار",
+      "لایه‌نشانی فیزیکی از فاز بخار (PVD)"
+    ],
+    "alternatives_fa": [
+      "رسوب‌دهی فیزیکی بخار"
+    ],
+    "definition_en": "A family of processes transferring material from a physical source to a substrate through a vapor-phase route.",
+    "notes_fa": "نام خانواده است و نوع تبخیر یا sputtering باید مشخص شود.",
+    "context_en": "Thin-film equipment."
+  },
+  {
+    "id": "semi-sputtering",
+    "domain": "fabrication",
+    "term_en": "sputtering",
+    "aliases_en": [
+      "sputter deposition",
+      "magnetron sputtering"
+    ],
+    "preferred_fa": [
+      "کندوپاش",
+      "اسپاترینگ"
+    ],
+    "alternatives_fa": [
+      "پاشش یونی"
+    ],
+    "definition_en": "Ejection of target material by energetic particle bombardment, often used for deposition.",
+    "notes_fa": "magnetron sputtering زیرگونه‌ای از sputtering است؛ با spray coating یکسان نیست.",
+    "context_en": "Physical vapor deposition."
+  },
+  {
+    "id": "semi-cvd",
+    "domain": "fabrication",
+    "term_en": "chemical vapor deposition",
+    "aliases_en": [
+      "CVD",
+      "chemical vapour deposition"
+    ],
+    "preferred_fa": [
+      "لایه‌نشانی شیمیایی از فاز بخار",
+      "لایه‌نشانی شیمیایی از فاز بخار (CVD)"
+    ],
+    "alternatives_fa": [
+      "رسوب‌دهی شیمیایی بخار"
+    ],
+    "definition_en": "Film growth through chemical reactions involving gaseous precursors.",
+    "notes_fa": "CVD خانوادهٔ روش‌هاست؛ شرایط و نرخ رشد وابسته به فرایند است.",
+    "context_en": "Thin-film processing."
+  },
+  {
+    "id": "semi-ald",
+    "domain": "fabrication",
+    "term_en": "atomic layer deposition",
+    "aliases_en": [
+      "ALD"
+    ],
+    "preferred_fa": [
+      "لایه‌نشانی لایه‌اتمی",
+      "لایه‌نشانی لایه‌اتمی (ALD)"
+    ],
+    "alternatives_fa": [
+      "رسوب‌دهی لایهٔ اتمی"
+    ],
+    "definition_en": "Film growth through separated, sequential surface reactions with self-limiting behavior in an appropriate process window.",
+    "notes_fa": "هر چرخه الزاماً یک تک‌لایهٔ هندسی کامل نمی‌سازد.",
+    "context_en": "Thin-film processing."
+  },
+  {
+    "id": "semi-conformality",
+    "domain": "fabrication",
+    "term_en": "film conformality",
+    "aliases_en": [
+      "conformal coating",
+      "conformal deposition"
+    ],
+    "preferred_fa": [
+      "هم‌ریختی پوشش",
+      "هم‌شکلی پوشش"
+    ],
+    "alternatives_fa": [
+      "پوشش‌دهی هم‌شکل"
+    ],
+    "definition_en": "The degree to which a film follows three-dimensional surface contours with comparable local thickness.",
+    "notes_fa": "با یکنواختی ضخامت در صفحهٔ ویفر یکی نیست؛ «همسانگرد» بدون تعریف هندسی ممکن است مبهم باشد.",
+    "context_en": "Thin-film step coverage."
+  },
+  {
+    "id": "semi-step-coverage",
+    "domain": "fabrication",
+    "term_en": "step coverage",
+    "aliases_en": [
+      "sidewall coverage",
+      "bottom coverage"
+    ],
+    "preferred_fa": [
+      "پوشش پله",
+      "پوشش دیواره"
+    ],
+    "alternatives_fa": [
+      "پوشش ناهمواری"
+    ],
+    "definition_en": "A thickness comparison between locations on a topographical feature and a reference surface.",
+    "notes_fa": "sidewall و bottom دو نسبت جدا هستند؛ تعریف باید مشخص شود.",
+    "context_en": "Thin-film topology."
+  },
+  {
+    "id": "semi-film-uniformity",
+    "domain": "fabrication",
+    "term_en": "film thickness uniformity",
+    "aliases_en": [
+      "thickness uniformity",
+      "film uniformity"
+    ],
+    "preferred_fa": [
+      "یکنواختی ضخامت لایه"
+    ],
+    "alternatives_fa": [
+      "یکنواختی فیلم"
+    ],
+    "definition_en": "Spatial consistency of a specified film property over a defined area.",
+    "notes_fa": "یکنواختی ضخامت، ترکیب و مقاومت ورقه‌ای لزوماً هم‌معنی نیستند.",
+    "context_en": "Thin-film metrology."
+  },
+  {
+    "id": "semi-implantation",
+    "domain": "fabrication",
+    "term_en": "ion implantation",
+    "aliases_en": [
+      "ion implant",
+      "implantation"
+    ],
+    "preferred_fa": [
+      "کاشت یونی"
+    ],
+    "alternatives_fa": [
+      "تزریق یون"
+    ],
+    "definition_en": "Introduction of energetic ions into a material to modify composition or other properties.",
+    "notes_fa": "implantation با injection حامل‌ها در عملکرد افزاره فرق دارد.",
+    "context_en": "Dopant processing."
+  },
+  {
+    "id": "semi-annealing",
+    "domain": "fabrication",
+    "term_en": "annealing",
+    "aliases_en": [
+      "thermal anneal",
+      "post-implant anneal"
+    ],
+    "preferred_fa": [
+      "بازپخت"
+    ],
+    "alternatives_fa": [
+      "آنیل"
+    ],
+    "definition_en": "A thermal treatment used to modify material structure, defects or electrical properties.",
+    "notes_fa": "الزاماً برای فعال‌سازی آلایش نیست؛ هدف فرایند را از متن تعیین کنید.",
+    "context_en": "Thermal processing."
+  },
+  {
+    "id": "semi-dopant-activation",
+    "domain": "fabrication",
+    "term_en": "dopant activation",
+    "aliases_en": [
+      "electrical activation",
+      "activation anneal"
+    ],
+    "preferred_fa": [
+      "فعال‌سازی آلاینده"
+    ],
+    "alternatives_fa": [
+      "فعال‌سازی الکتریکی دوپانت"
+    ],
+    "definition_en": "Conversion of introduced dopant atoms into configurations that contribute to the intended electrical behavior.",
+    "notes_fa": "غلظت کل آلاینده و غلظت فعال برابر فرض نشوند.",
+    "context_en": "Semiconductor process integration."
+  },
+  {
+    "id": "semi-thermal-oxidation",
+    "domain": "fabrication",
+    "term_en": "thermal oxidation",
+    "aliases_en": [
+      "silicon oxidation",
+      "oxide growth"
+    ],
+    "preferred_fa": [
+      "اکسیداسیون حرارتی",
+      "رشد اکسید"
+    ],
+    "alternatives_fa": [
+      "اکسایش حرارتی"
+    ],
+    "definition_en": "Formation of an oxide by reaction of substrate material with an oxidizing environment at elevated temperature.",
+    "notes_fa": "oxidation و deposition اکسید از نظر مصرف زیرلایه تفاوت دارند.",
+    "context_en": "Thermal processing."
+  },
+  {
+    "id": "semi-cmp",
+    "domain": "fabrication",
+    "term_en": "chemical mechanical planarization",
+    "aliases_en": [
+      "chemical mechanical polishing",
+      "CMP"
+    ],
+    "preferred_fa": [
+      "هموارسازی شیمیایی–مکانیکی",
+      "هموارسازی شیمیایی–مکانیکی (CMP)"
+    ],
+    "alternatives_fa": [
+      "پولیش شیمیایی–مکانیکی"
+    ],
+    "definition_en": "Material removal through combined chemical action and mechanical polishing to control surface topography.",
+    "notes_fa": "planarization هدف هموارسازی و polishing عمل پولیش را برجسته می‌کند.",
+    "context_en": "Wafer processing."
+  },
+  {
+    "id": "semi-metrology",
+    "domain": "fabrication",
+    "term_en": "process metrology",
+    "aliases_en": [
+      "semiconductor metrology",
+      "metrology"
+    ],
+    "preferred_fa": [
+      "متروژی فرایند",
+      "اندازه‌شناسی"
+    ],
+    "alternatives_fa": [
+      "اندازه‌گیری فرایند"
+    ],
+    "definition_en": "Measurement methods and associated uncertainty used to assess materials, dimensions or process results.",
+    "notes_fa": "metrology صرفاً بازرسی بصری نیست؛ معیار و عدم قطعیت مهم‌اند.",
+    "context_en": "Fabrication quality control."
+  },
+  {
+    "id": "semi-yield",
+    "domain": "fabrication",
+    "term_en": "manufacturing yield",
+    "aliases_en": [
+      "die yield",
+      "wafer yield",
+      "yield"
+    ],
+    "preferred_fa": [
+      "بازده ساخت",
+      "بازده تولید"
+    ],
+    "alternatives_fa": [
+      "ییلد"
+    ],
+    "definition_en": "The fraction of evaluated items meeting a defined acceptance criterion.",
+    "notes_fa": "با بازده انرژی یا ظرفیت تولید یکی نیست؛ واحد پذیرش die، wafer یا lot مشخص شود.",
+    "context_en": "Manufacturing quality."
+  },
+  {
+    "id": "semi-dicing",
+    "domain": "fabrication",
+    "term_en": "wafer dicing",
+    "aliases_en": [
+      "die singulation",
+      "dicing"
+    ],
+    "preferred_fa": [
+      "برش ویفر",
+      "جداسازی دای"
+    ],
+    "alternatives_fa": [
+      "دایسینگ"
+    ],
+    "definition_en": "Separation of processed wafer regions into individual dies.",
+    "notes_fa": "با pattern etching یا بریدن ویفر از شمش اشتباه نشود.",
+    "context_en": "Back-end processing."
+  },
+  {
+    "id": "semi-packaging",
+    "domain": "fabrication",
+    "term_en": "semiconductor packaging",
+    "aliases_en": [
+      "chip packaging",
+      "IC packaging"
+    ],
+    "preferred_fa": [
+      "بسته‌بندی نیمه‌رسانا",
+      "بسته‌بندی تراشه"
+    ],
+    "alternatives_fa": [
+      "پکیجینگ"
+    ],
+    "definition_en": "Assembly providing device protection, connections and other functions required by the application.",
+    "notes_fa": "package می‌تواند مجموعهٔ بسته یا محفظه باشد؛ بسته‌بندی فقط ظاهری نیست.",
+    "context_en": "Back-end integration."
+  },
+  {
+    "id": "semi-wire-bonding",
+    "domain": "fabrication",
+    "term_en": "wire bonding",
+    "aliases_en": [
+      "wire bond",
+      "bond wire"
+    ],
+    "preferred_fa": [
+      "اتصال سیمی",
+      "وایرباندینگ"
+    ],
+    "alternatives_fa": [
+      "سیم‌باندینگ"
+    ],
+    "definition_en": "Formation of fine wire interconnections between designated conductive pads.",
+    "notes_fa": "bond wire خود سیم و wire bonding فرایند اتصال است.",
+    "context_en": "Packaging and assembly."
+  },
+  {
+    "id": "semi-mems",
+    "domain": "fabrication",
+    "term_en": "microelectromechanical systems",
+    "aliases_en": [
+      "MEMS",
+      "micro-electro-mechanical systems"
+    ],
+    "preferred_fa": [
+      "سامانه‌های میکروالکترومکانیکی",
+      "سامانه‌های میکروالکترومکانیکی (MEMS)"
+    ],
+    "alternatives_fa": [
+      "سامانه‌های ریزالکترومکانیکی"
+    ],
+    "definition_en": "Miniature systems integrating mechanical structures and electrical functionality or transduction.",
+    "notes_fa": "هر افزارهٔ الکترونیکی کوچک MEMS نیست؛ عملکرد مکانیکی یا تبدیل لازم است.",
+    "context_en": "Microsystems."
+  },
+  {
+    "id": "semi-sacrificial-layer",
+    "domain": "fabrication",
+    "term_en": "sacrificial layer",
+    "aliases_en": [
+      "release layer",
+      "sacrificial film"
+    ],
+    "preferred_fa": [
+      "لایهٔ قربانی"
+    ],
+    "alternatives_fa": [
+      "لایهٔ فداشونده"
+    ],
+    "definition_en": "A temporary material intentionally removed to create a gap or free a structure.",
+    "notes_fa": "release layer همیشه دقیقاً sacrificial نیست؛ عملکرد مکانیکی و نوع ماده را بررسی کنید.",
+    "context_en": "Surface micromachining."
+  },
+  {
+    "id": "semi-lift-off",
+    "domain": "fabrication",
+    "term_en": "lift-off",
+    "aliases_en": [
+      "liftoff",
+      "metal lift-off"
+    ],
+    "preferred_fa": [
+      "لیفت‌آف",
+      "برداشت لایهٔ اضافی"
+    ],
+    "alternatives_fa": [
+      "برداشت الگوی رسوبی"
+    ],
+    "definition_en": "A patterning method removing a temporary underlying mask together with unwanted overlying material.",
+    "notes_fa": "با release سازهٔ MEMS یا اچ مستقیم لایهٔ هدف یکی نیست.",
+    "context_en": "Pattern transfer."
+  }
+]
