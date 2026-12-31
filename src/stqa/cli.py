@@ -114,6 +114,28 @@ def segment_cmd(args):
           f"{result['summary']['protected_count']} protected nodes).")
     return 0
 
+def job_cmd(args):
+    from .jobs import create_job,validate_job
+    if args.job_action=="init":
+        from .segments import segment_docx
+        source=Path(args.input);dest=Path(args.out)
+        if source.suffix.lower()!=".docx":raise ValueError("DOCX input required to start a translation job.")
+        _ensure_distinct([dest],[source],args.force)
+        job=create_job(segment_docx(source),args.source_language,args.target_language)
+        _write(dest,_json(job),args.force)
+        print(f"Translation job written: {dest.name} ({len(job['segments'])} segments to translate).")
+        return 0
+    source=Path(args.input);dest=Path(args.out)
+    _ensure_distinct([dest],[source],args.force)
+    job=json.loads(source.read_text(encoding="utf-8"))
+    if not isinstance(job,dict):raise ValueError("Translation job must be a JSON object.")
+    result=validate_job(job)
+    _write(dest,_json(result),args.force)
+    s=result["summary"]
+    print(f"Job validation: {s['translated_count']}/{s['segment_count']} translated, "
+          f"{s['error_count']} error(s), {s['warning_count']} warning(s).")
+    return 0 if result["valid"] else 1
+
 def web_cmd(args):
     from .web import serve
     return serve(args.port)
@@ -136,6 +158,10 @@ def parser():
     q=g.add_parser("check");q.add_argument("source");q.add_argument("target");q.add_argument("--out",required=True);q.add_argument("--domain",action="append");q.add_argument("--force",action="store_true");q.add_argument("--glossary-file");q.set_defaults(func=glossary_cmd)
     q=s.add_parser("segment",help="Inventory DOCX paragraph/run segments and protected nodes, without translating")
     q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--force",action="store_true");q.set_defaults(func=segment_cmd)
+    q=s.add_parser("job",help="Create and validate editable translation jobs from DOCX segments")
+    g=q.add_subparsers(dest="job_action",required=True)
+    q=g.add_parser("init");q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--source-language",default="en");q.add_argument("--target-language",default="fa");q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
+    q=g.add_parser("validate");q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
     q=s.add_parser("serve",help="Launch optional local-only QA workspace, not translation")
     q.add_argument("--port",type=int,default=8765);q.set_defaults(func=web_cmd)
     return p
