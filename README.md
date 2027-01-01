@@ -12,7 +12,7 @@
 
 [English](#purpose) · [راهنمای فارسی](README.fa.md) · [Architecture](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md)
 
-**Latest published: v0.2.0 · main: unreleased v0.3 work · Python 3.10+ · MIT**
+**Latest published: v0.2.0 · main: v0.3.0 release-ready, tag pending · Python 3.10+ · MIT**
 
 [Download release](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/tag/v0.2.0) · [Current product direction](docs/PRODUCT.md) · [Main CI](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/runs/52964403706)
 
@@ -45,11 +45,11 @@ Formal translation can accidentally change a minus sign, exponent, physical unit
 | Editable engineering term bank | [CSV](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/Engineering-Term-Bank-v0.2.0.csv) |
 | Integrity | [SHA256SUMS.txt](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/SHA256SUMS.txt) |
 
-The latest published tag is v0.2.0 (commit `9f1c69c`). Its examples and release notes describe the earlier QA workflow. The verified main code baseline `70b47c50` contains additional DOCX segmentation and editable-job validation and passed the [hosted test workflow](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/runs/52964403706); these changes are **not** yet a v0.3 release, and package metadata still reports 0.2.0.
+The latest published tag is v0.2.0 (commit `9f1c69c`). Its examples and release notes describe the earlier QA workflow. The verified main code baseline `70b47c50` contains additional DOCX segmentation and editable-job validation and passed the [hosted test workflow](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/runs/52964403706); package metadata on main now reports 0.3.0 and the v0.3 package is qualified for release, but no v0.3.0 tag or GitHub Release has been published yet.
 
 ## Quick start
 
-Python 3.10+; install the downloaded v0.2.0 wheel for the released feature set, or install from this repository for currently merged unreleased features:
+Python 3.10+; install the downloaded v0.2.0 wheel for the released feature set, or install from this repository for the release-ready v0.3.0 feature set:
 
 ```bash
 python -m venv .venv
@@ -73,7 +73,7 @@ The demonstration intentionally includes a donor-density discrepancy, differing 
 
 ### Main-only experimental DOCX job workflow (unreleased)
 
-After installing from current main rather than the v0.2.0 wheel:
+After installing v0.3.0 from current main rather than the v0.2.0 wheel:
 
 ```bash
 stqa segment fixtures/source.docx --out out/segments.json

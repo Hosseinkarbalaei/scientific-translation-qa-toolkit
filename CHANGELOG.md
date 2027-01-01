@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 — 2027-01-02
 - Added `stqa segment`: non-destructive DOCX paragraph/run segmentation with stable location IDs, source SHA-256 pinning, placeholder text and a hashed protected-node inventory (equations, drawings, hyperlinks and fields). Segmentation only; no translation is performed.
 - Added editable translation jobs: `stqa job init` creates a reviewable job file from a DOCX, and `stqa job validate` checks coverage, protected-placeholder preservation and numeric-value changes without silently correcting them.
 - Added `docs/PRODUCT.md` defining the local-first scientific translation workbench, its users, workflow and milestones.
