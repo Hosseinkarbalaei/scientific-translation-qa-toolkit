@@ -7,7 +7,7 @@
 [![CI](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/workflows/ci.yml)
 
 
-آخرین نسخهٔ منتشرشده ۰٫۲٫۰ است. شاخهٔ main شامل قابلیت‌های آزمایشی جدید در مسیر ۰٫۳ است که هنوز به صورت Release جدید منتشر نشده‌اند؛ شمارهٔ بسته فعلاً ۰٫۲٫۰ باقی مانده است. این ابزار Python مستقل برای کنترل علمی و ساختاری ترجمهٔ اسناد است.
+آخرین نسخهٔ منتشرشده ۰٫۲٫۰ است. شاخهٔ main شامل نسخهٔ ۰٫۳٫۰ آمادهٔ انتشار است؛ شمارهٔ بسته ۰٫۳٫۰ شده ولی هنوز تگ و Release آن ساخته نشده است. این ابزار Python مستقل برای کنترل علمی و ساختاری ترجمهٔ اسناد است.
 
 ## چرا این پروژه را شروع کردم؟
 
@@ -29,7 +29,7 @@
 
 [Release v0.2.0](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/tag/v0.2.0) · [فایل نصب wheel](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/scientific_translation_qa-0.2.0-py3-none-any.whl) · [ZIP سورس](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/Scientific-Translation-QA-v0.2.0-source.zip) · [بانک اصطلاحات CSV](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/Engineering-Term-Bank-v0.2.0.csv) · [هش‌ها](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/SHA256SUMS.txt)
 
-نسخهٔ منتشرشده بر commit `9f1c69c` است. شاخهٔ main در commit `70b47c50` دارای قابلیت جدید بخش‌بندی DOCX و کار ترجمه است؛ [آزمون خودکار main](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/runs/52964403706) موفق بود، اما این قابلیت‌ها هنوز در wheel منتشرشده نیستند.
+نسخهٔ منتشرشده بر commit `9f1c69c` است. شاخهٔ main در commit `70b47c50` دارای قابلیت جدید بخش‌بندی DOCX و کار ترجمه است؛ [آزمون خودکار main](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/runs/52964403706) موفق بود، این قابلیت‌ها در بستهٔ ۰٫۳٫۰ آمادهٔ انتشارند ولی هنوز در wheel منتشرشدهٔ ۰٫۲٫۰ نیستند.
 
 ## اجرا
 
