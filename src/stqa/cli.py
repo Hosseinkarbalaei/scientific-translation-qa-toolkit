@@ -165,6 +165,19 @@ def job_cmd(args):
           f"{s['error_count']} error(s), {s['warning_count']} warning(s).")
     return 0 if result["valid"] else 1
 
+def lab_cmd(args):
+    from .lab import build_lab
+    source=Path(args.source);job_path=Path(args.job);dest=Path(args.out)
+    if source.suffix.lower()!=".docx":raise ValueError("DOCX source required for Paper-to-Lab.")
+    _ensure_distinct([dest],[source,job_path],args.force)
+    job=json.loads(job_path.read_text(encoding="utf-8"))
+    if not isinstance(job,dict):raise ValueError("Translation job must be a JSON object.")
+    result=build_lab(source,job,dest)
+    print(f"Paper-to-Lab written: {dest.name} ({result['segment_count']} segments, "
+          f"models: {', '.join(result['models_used']) or 'none detected'}, "
+          f"{result['glossary_terms']} glossary terms). Offline, no data sent.")
+    return 0
+
 def web_cmd(args):
     from .web import serve
     return serve(args.port)
@@ -193,6 +206,8 @@ def parser():
     q=g.add_parser("validate");q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
     q=g.add_parser("translate");q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--adapter",choices=["manual","glossary","file"],default="glossary");q.add_argument("--file");q.add_argument("--all",action="store_true",help="Also redo segments that already have target text");q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
     q=g.add_parser("apply");q.add_argument("source");q.add_argument("job");q.add_argument("--out",required=True);q.add_argument("--report");q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
+    q=s.add_parser("lab",help="Build an offline Paper-to-Lab HTML: translation beside live equation models")
+    q.add_argument("source");q.add_argument("job");q.add_argument("--out",required=True);q.add_argument("--force",action="store_true");q.set_defaults(func=lab_cmd)
     q=s.add_parser("serve",help="Launch optional local-only QA workspace, not translation")
     q.add_argument("--port",type=int,default=8765);q.set_defaults(func=web_cmd)
     return p
