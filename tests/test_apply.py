@@ -58,7 +58,9 @@ class ApplyTests(unittest.TestCase):
         self.assertEqual(1, report["summary"]["skipped_count"])
 
         result = read_docx(out)
-        self.assertEqual(1, result["audit"]["omml_equation_count"])
+        # The protected source equation plus the bare density expression,
+        # which is now converted to a real Word equation as well.
+        self.assertEqual(2, result["audit"]["omml_equation_count"])
         self.assertTrue(any("چگالی دهنده" in block for block in result["blocks"]))
         self.assertTrue(any("Synthetic cell" in block for block in result["blocks"]))
         rtl = [p for p in result["audit"]["paragraphs"] if p["arabic_script_text"]]

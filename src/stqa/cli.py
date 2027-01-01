@@ -149,7 +149,8 @@ def job_cmd(args):
         _ensure_distinct([dest,report],[source,job_path],args.force)
         job=json.loads(job_path.read_text(encoding="utf-8"))
         if not isinstance(job,dict):raise ValueError("Translation job must be a JSON object.")
-        result=apply_job(source,job,dest)
+        result=apply_job(source,job,dest,equation_digits=args.equation_digits,
+                         use_persian_digits=not args.latin_digits)
         if report:_write(report,_json(result),args.force)
         print(f"Translated DOCX written: {dest.name} ({result['summary']['applied_count']} applied, "
               f"{result['summary']['skipped_count']} skipped).")
@@ -205,7 +206,7 @@ def parser():
     q=g.add_parser("init");q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--source-language",default="en");q.add_argument("--target-language",default="fa");q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
     q=g.add_parser("validate");q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
     q=g.add_parser("translate");q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--adapter",choices=["manual","glossary","file"],default="glossary");q.add_argument("--file");q.add_argument("--all",action="store_true",help="Also redo segments that already have target text");q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
-    q=g.add_parser("apply");q.add_argument("source");q.add_argument("job");q.add_argument("--out",required=True);q.add_argument("--report");q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
+    q=g.add_parser("apply");q.add_argument("source");q.add_argument("job");q.add_argument("--out",required=True);q.add_argument("--report");q.add_argument("--equation-digits",choices=["fa","en"],default="fa",help="Digits inside Word equations (default: Persian)");q.add_argument("--latin-digits",action="store_true",help="Keep Latin digits in prose instead of Persian digits");q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
     q=s.add_parser("lab",help="Build an offline Paper-to-Lab HTML: translation beside live equation models")
     q.add_argument("source");q.add_argument("job");q.add_argument("--out",required=True);q.add_argument("--force",action="store_true");q.set_defaults(func=lab_cmd)
     q=s.add_parser("serve",help="Launch optional local-only QA workspace, not translation")

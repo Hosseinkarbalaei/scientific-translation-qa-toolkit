@@ -14,10 +14,29 @@ import re
 from pathlib import Path
 
 from .documents import _check_docx_archive
+from .equations import EquationError, build_equation, persian_digits, persian_typography, split_math
 from .jobs import validate_job
 from .segments import _PROTECTED_KINDS, _local_name, segment_docx
 
 _PLACEHOLDER = re.compile(r"\{\{protected:([^}]+)\}\}")
+_LABEL = re.compile(r"\{#eq:([A-Za-z0-9_-]+)\}")
+_EQREF = re.compile(r"\\eqref\{([A-Za-z0-9_-]+)\}")
+_DISPLAY = re.compile(r"\$\$.+?\$\$", re.DOTALL)
+
+
+def _equation_labels(job: dict) -> dict:
+    """Map display-equation labels to their numbers, in document order."""
+    labels, counter = {}, 0
+    for segment in job.get("segments", []):
+        text = segment.get("target_text", "")
+        events = [(m.start(), "display", None) for m in _DISPLAY.finditer(text)]
+        events += [(m.start(), "label", m.group(1)) for m in _LABEL.finditer(text)]
+        for _, kind, name in sorted(events):
+            if kind == "display":
+                counter += 1
+            elif counter:
+                labels[name] = counter
+    return labels
 _ARABIC = re.compile(r"[\u0600-\u06ff\u0750-\u077f\u08a0-\u08ff]")
 
 
@@ -50,7 +69,8 @@ def _set_rtl(paragraph) -> None:
     paragraph.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
 
 
-def _rewrite_paragraph(paragraph, location: str, target_text: str) -> None:
+def _rewrite_paragraph(paragraph, location: str, target_text: str, *, equation_digits: str = "fa",
+                       use_persian_digits: bool = True, stats: dict | None = None) -> None:
     from docx.oxml import OxmlElement
     from docx.oxml.ns import qn
 
@@ -66,9 +86,12 @@ def _rewrite_paragraph(paragraph, location: str, target_text: str) -> None:
         if _local_name(child) != "pPr":
             paragraph._p.remove(child)
 
-    def add_text(text: str) -> None:
+    def add_plain(text: str) -> None:
         if not text:
             return
+        text = persian_typography(text)
+        if use_persian_digits:
+            text = persian_digits(text)
         run = OxmlElement("w:r")
         if run_properties is not None:
             run.append(copy.deepcopy(run_properties))
@@ -77,6 +100,43 @@ def _rewrite_paragraph(paragraph, location: str, target_text: str) -> None:
         node.text = text
         run.append(node)
         paragraph._p.append(run)
+
+    def add_text(text: str) -> None:
+        if stats is not None:
+            def resolve_ref(match):
+                number = stats["labels"].get(match.group(1))
+                if number is None:
+                    stats["equation_warnings"].append(
+                        {"location": location, "formula": match.group(0),
+                         "message": f"Unknown equation label: {match.group(1)}"})
+                    return "(؟)"
+                return f"({number})"
+            text = _EQREF.sub(resolve_ref, text)
+        text = _LABEL.sub("", text)
+        for kind, chunk in split_math(text):
+            if kind == "text":
+                add_plain(chunk)
+                continue
+            try:
+                paragraph._p.append(build_equation(chunk, digits=equation_digits,
+                                                   display=kind == "display"))
+                if stats is not None:
+                    stats["equations_created"] += 1
+                    stats["equations"].append({"location": location, "kind": kind,
+                                               "formula": chunk, "status": "converted"})
+                    if kind == "display":
+                        stats["display_counter"] += 1
+                        number = stats["display_counter"]
+                        add_plain(f" ({number})")
+            except EquationError as exc:
+                # A malformed formula must not break the document.
+                if stats is not None:
+                    stats["equation_warnings"].append(
+                        {"location": location, "formula": chunk, "message": str(exc)})
+                    stats["equations"].append({"location": location, "kind": kind,
+                                               "formula": chunk, "status": "fallback",
+                                               "message": str(exc)})
+                add_plain(chunk)
 
     position = 0
     for match in _PLACEHOLDER.finditer(target_text):
@@ -100,7 +160,8 @@ def _rewrite_paragraph(paragraph, location: str, target_text: str) -> None:
         _set_rtl(paragraph)
 
 
-def apply_job(source_path, job: dict, out_path) -> dict:
+def apply_job(source_path, job: dict, out_path, *, equation_digits: str = "fa",
+              use_persian_digits: bool = True) -> dict:
     """Write a translated copy of ``source_path`` using a validated job."""
     from docx import Document
     from docx.table import Table
@@ -128,6 +189,8 @@ def apply_job(source_path, job: dict, out_path) -> dict:
 
     doc = Document(source_path)
     applied, skipped = [], []
+    stats = {"equations_created": 0, "equation_warnings": [], "equations": [],
+             "display_counter": 0, "labels": _equation_labels(job)}
     seen_cells: set = set()
 
     def visit_table(table, prefix: str) -> None:
@@ -148,7 +211,9 @@ def apply_job(source_path, job: dict, out_path) -> dict:
                 if segment is None:
                     continue
                 if segment.get("target_text", "").strip():
-                    _rewrite_paragraph(item, location, segment["target_text"])
+                    _rewrite_paragraph(item, location, segment["target_text"],
+                                       equation_digits=equation_digits,
+                                       use_persian_digits=use_persian_digits, stats=stats)
                     applied.append(segment["id"])
                 else:
                     skipped.append(segment["id"])
@@ -166,7 +231,12 @@ def apply_job(source_path, job: dict, out_path) -> dict:
         "output_filename": out_path.name,
         "applied_segment_ids": applied,
         "skipped_segment_ids": skipped,
-        "summary": {"applied_count": len(applied), "skipped_count": len(skipped)},
+        "summary": {"applied_count": len(applied), "skipped_count": len(skipped),
+                    "equations_created": stats["equations_created"],
+                    "equation_warning_count": len(stats["equation_warnings"])},
+        "equation_warnings": stats["equation_warnings"],
+        "equations": stats["equations"],
+        "equation_labels": stats["labels"],
         "validation": validation["summary"],
         "note": "Protected nodes were copied from the source; translation accuracy remains a human judgement.",
     }

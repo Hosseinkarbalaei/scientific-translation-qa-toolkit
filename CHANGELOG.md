@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0 — 2027-01-02
+- Real Word equations on apply: `$...$`, `\(...\)`, `$$...$$` and bare unambiguous expressions in target text become OMML (`m:oMath`/`m:oMathPara`) with fractions, powers, subscripts, roots, Greek letters and electrical symbols, instead of plain text. See `docs/EQUATIONS.md`.
+- Persian digits by default in translated prose and inside equations, with Persian decimal/thousands separators; `--equation-digits en` and `--latin-digits` opt out. Malformed formulas fall back to plain text with an apply-report warning instead of corrupting the document.
+
 ## 0.6.0 — 2027-01-02
 - Paper-to-Lab (`stqa lab`): builds one self-contained offline Persian HTML laboratory from a source DOCX and its translation job — segments beside translations, protected-node markers, live engineering equation models with sliders, charts and model-breakdown warnings, and the document's own bilingual glossary.
 - Five tested models: Shockley diode, parallel-plate capacitance, Ohm's law/Joule heating, LC resonance and p–n depletion width. Python and generated-JavaScript evaluations are cross-checked in tests.

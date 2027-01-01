@@ -1,2 +1,2 @@
 """Scientific Translation QA Toolkit. Local, evidence-oriented review assistance."""
-__version__ = "0.6.0"
+__version__ = "0.7.0"

@@ -26,6 +26,9 @@
 ## v0.6.0 — implemented on main, tag pending
 - Paper-to-Lab: offline interactive HTML from DOCX + job, with live tested equation models, breakdown warnings and document glossary.
 
+## v0.7.0 — implemented on main, tag pending
+- Real Word OMML equations generated from target formulas (`$...$`, display `$$...$$`, bare expressions) with fractions, powers, subscripts, roots and Greek/electrical symbols; Persian digits in prose and equations by default. See `docs/EQUATIONS.md`.
+
 ## Future work — NOT implemented
 See [technical book translation workspace design](TRANSLATION_WEB_ROADMAP.md). Priorities include non-destructive reconstruction/formatting/equation preservation, manually approved translation import, opt-in engine adapters, human review and validated downloadable translated Word. Additional directions: OCR, unit conversion with explicit dimensional validation, term-bank quality evaluation, actual Word/PDF layout tests and multilingual report accessibility.
 
