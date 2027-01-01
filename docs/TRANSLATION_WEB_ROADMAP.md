@@ -6,7 +6,9 @@ The project began with a graduate electrical-engineering textbook translation ne
 
 **Current v0.2.0 functionality:** local QA only. The user can review an existing translated DOCX against source PDF or DOCX, explore/edit terminology and export reports. The optional `stqa serve` endpoint runs the existing QA engine on loopback, accepts two files temporarily and returns HTML/JSON. It does not return a translated DOCX. No external LLM provider, OCR service, hosted upload, account or payment integration is enabled.
 
-## Target workflow (future)
+Current main (unreleased v0.3 work): DOCX segmentation and protected-node inventory, editable translation job JSON and structural/numeric validation are implemented. This is preparation for a human translation workflow, not a translation engine or a DOCX-output feature. See [product direction](PRODUCT.md).
+
+## Target workflow (future; steps already implemented on main are identified above)
 
 ```mermaid
 flowchart LR
@@ -29,8 +31,8 @@ flowchart LR
 6. **Validation gates:** package integrity, no missing/added protected objects, equation inventory and canonical XML hash equality, media/relationship consistency, numeric/unit/terminology advisory, visual page-by-page rendering comparison, layout overflow checks. For unsupported styles, floating figures, fonts, tables, footnotes or missing glyphs, mark unresolved instead of silently editing. A human approves the final translated DOCX; a clean heuristic report is not a certification.
 7. **Export:** return a new translated DOCX, optional change manifest with segment IDs/approvals and source hash, QA report and unresolved items. Delete temporary working files after download according to explicit retention policy. Do not expose user book content to public repositories.
 
-## Development milestones (not implemented yet)
-- v0.3: structured DOCX segmentation proof-of-concept and immutable protected-node inventory using original synthetic DOCX fixtures.
+## Development milestones
+- v0.3 (unreleased main work): structured DOCX segmentation, protected-node inventory, editable jobs and structural/numeric validation implemented with synthetic fixtures; package release qualification pending.
 - v0.4: manual translation-import adapter, protected-run patching, bilingual glossary conflicts, OMML and image preservation checks.
 - v0.5: opt-in translation adapter, token/cost disclosure, per-segment review and resumable local jobs.
 - v0.6: full local web UI with progress, glossary management, side-by-side layout review and downloadable translated DOCX.

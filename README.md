@@ -1,11 +1,20 @@
 # Scientific Translation QA Toolkit
 
+![Original conceptual project cover](docs/media/project-poster.svg)
+
+*Original conceptual cover; not an application screenshot.*
+
+[![CI](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/workflows/ci.yml)
+
+
 **Local, evidence-oriented quality assurance for scientific PDF/DOCX → DOCX technical translations.**  
 **ابزار کنترل کیفیت ترجمهٔ علمی، مستقل، محلی و مبتنی بر شواهد**
 
 [English](#purpose) · [راهنمای فارسی](README.fa.md) · [Architecture](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md)
 
-**v0.2.0 · Python 3.10+ · MIT**
+**Latest published: v0.2.0 · main: unreleased v0.3 work · Python 3.10+ · MIT**
+
+[Download release](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/tag/v0.2.0) · [Current product direction](docs/PRODUCT.md) · [Main CI](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/runs/52964403706)
 
 ## Why I started this project
 
@@ -27,9 +36,20 @@ Formal translation can accidentally change a minus sign, exponent, physical unit
 | SVG line art | Generates closed vector contour paths from thresholded raster; optional real SVG rendering and mask comparison |
 | Reporting | Structured JSON, offline HTML dashboard, batch manifest and local outputs |
 
+## Downloads and version scope
+
+| Published v0.2.0 asset | Download |
+| --- | --- |
+| Installable Python wheel | [wheel](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/scientific_translation_qa-0.2.0-py3-none-any.whl) |
+| Reproducible project with synthetic fixtures | [source ZIP](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/Scientific-Translation-QA-v0.2.0-source.zip) |
+| Editable engineering term bank | [CSV](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/Engineering-Term-Bank-v0.2.0.csv) |
+| Integrity | [SHA256SUMS.txt](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/SHA256SUMS.txt) |
+
+The latest published tag is v0.2.0 (commit `9f1c69c`). Its examples and release notes describe the earlier QA workflow. The verified main code baseline `70b47c50` contains additional DOCX segmentation and editable-job validation and passed the [hosted test workflow](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/runs/52964403706); these changes are **not** yet a v0.3 release, and package metadata still reports 0.2.0.
+
 ## Quick start
 
-Python 3.10+; install from this repository:
+Python 3.10+; install the downloaded v0.2.0 wheel for the released feature set, or install from this repository for currently merged unreleased features:
 
 ```bash
 python -m venv .venv
@@ -50,6 +70,19 @@ stqa compare fixtures/source.pdf fixtures/translation.docx \
 Open `out/review.html` locally in your browser. Use the category and search controls, then check source page/box or target paragraph/table location before editing. No server or API key is needed. See the pre-generated [sample report](examples/review.html) and [JSON evidence](examples/review.json).
 
 The demonstration intentionally includes a donor-density discrepancy, differing unit exponents, a changed temperature, a changed capacitance unit written in Persian, two misformatted paragraphs, a native OMML equation, and one image-only PDF page. A run on the supplied fixtures yields **7 token review candidates, 4 layout flags, 1 scan candidate, and 3 separate lexical term advisories**. Seven flags do not mean seven proven scientific errors.
+
+### Main-only experimental DOCX job workflow (unreleased)
+
+After installing from current main rather than the v0.2.0 wheel:
+
+```bash
+stqa segment fixtures/source.docx --out out/segments.json
+stqa job init fixtures/source.docx --out out/job.json --source-language en --target-language fa
+# Manually fill target_text for selected segments; retain all {{protected:...}} placeholders.
+stqa job validate out/job.json --out out/job-validation.json
+```
+
+Inspect stable source locations, protected placeholders and numerical warnings before approving translation. Coverage and pending counts are reported independently: a structurally valid job may still contain zero translated segments. The validator does not establish scientific/linguistic correctness, protect an edited DOCX by itself, translate text, or reconstruct an output DOCX. See [product direction](docs/PRODUCT.md). Jobs and reports can contain extracted source text; keep private documents and outputs local.
 
 ### Batch mode
 
