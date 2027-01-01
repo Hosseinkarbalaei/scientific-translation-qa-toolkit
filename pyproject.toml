@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "scientific-translation-qa"
-version = "0.3.0"
+version = "0.4.0"
 description = "Local engineering translation QA, bilingual term bank, RTL formatting and SVG tracing"
 readme = "README.md"
 requires-python = ">=3.10"

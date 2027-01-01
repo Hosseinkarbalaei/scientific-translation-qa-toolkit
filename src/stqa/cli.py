@@ -125,6 +125,19 @@ def job_cmd(args):
         _write(dest,_json(job),args.force)
         print(f"Translation job written: {dest.name} ({len(job['segments'])} segments to translate).")
         return 0
+    if args.job_action=="apply":
+        from .apply import apply_job
+        source=Path(args.source);job_path=Path(args.job);dest=Path(args.out)
+        report=Path(args.report) if args.report else None
+        if source.suffix.lower()!=".docx" or dest.suffix.lower()!=".docx":raise ValueError("Source and output DOCX required to apply a translation job.")
+        _ensure_distinct([dest,report],[source,job_path],args.force)
+        job=json.loads(job_path.read_text(encoding="utf-8"))
+        if not isinstance(job,dict):raise ValueError("Translation job must be a JSON object.")
+        result=apply_job(source,job,dest)
+        if report:_write(report,_json(result),args.force)
+        print(f"Translated DOCX written: {dest.name} ({result['summary']['applied_count']} applied, "
+              f"{result['summary']['skipped_count']} skipped).")
+        return 0
     source=Path(args.input);dest=Path(args.out)
     _ensure_distinct([dest],[source],args.force)
     job=json.loads(source.read_text(encoding="utf-8"))
@@ -162,6 +175,7 @@ def parser():
     g=q.add_subparsers(dest="job_action",required=True)
     q=g.add_parser("init");q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--source-language",default="en");q.add_argument("--target-language",default="fa");q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
     q=g.add_parser("validate");q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
+    q=g.add_parser("apply");q.add_argument("source");q.add_argument("job");q.add_argument("--out",required=True);q.add_argument("--report");q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
     q=s.add_parser("serve",help="Launch optional local-only QA workspace, not translation")
     q.add_argument("--port",type=int,default=8765);q.set_defaults(func=web_cmd)
     return p

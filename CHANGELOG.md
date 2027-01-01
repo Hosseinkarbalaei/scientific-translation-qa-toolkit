@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 — 2027-01-02
+- Added `stqa job apply`: writes a translated DOCX copy from a validated job, copying protected equations, drawings, hyperlinks and fields from the source at placeholder positions; the source is never modified and untranslated segments are reported as skipped.
+- Persian/Arabic-script paragraphs applied from a job receive RTL direction and full justification.
+
 ## 0.3.0 — 2027-01-02
 - Added `stqa segment`: non-destructive DOCX paragraph/run segmentation with stable location IDs, source SHA-256 pinning, placeholder text and a hashed protected-node inventory (equations, drawings, hyperlinks and fields). Segmentation only; no translation is performed.
 - Added editable translation jobs: `stqa job init` creates a reviewable job file from a DOCX, and `stqa job validate` checks coverage, protected-placeholder preservation and numeric-value changes without silently correcting them.
