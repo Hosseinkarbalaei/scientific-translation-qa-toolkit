@@ -2,6 +2,7 @@
 
 ## 0.7.0 — 2027-01-02
 - Real Word equations on apply: `$...$`, `\(...\)`, `$$...$$` and bare unambiguous expressions in target text become OMML (`m:oMath`/`m:oMathPara`) with fractions, powers, subscripts, roots, Greek letters and electrical symbols, instead of plain text. See `docs/EQUATIONS.md`.
+- Graphics: `--vectorize-figures` extracts and inventories figures, traces SVG copies and embeds each vector beside its original (`asvg:svgBlip`, originals kept); `--theme` colour themes for headings/equations/notes; `--cover-title` Persian book cover page plus standalone cover SVG. See `docs/GRAPHICS_AND_DEPLOYMENT.md` for the future hosting path (nothing published).
 - Persian digits by default in translated prose and inside equations, with Persian decimal/thousands separators; `--equation-digits en` and `--latin-digits` opt out. Malformed formulas fall back to plain text with an apply-report warning instead of corrupting the document.
 
 ## 0.6.0 — 2027-01-02

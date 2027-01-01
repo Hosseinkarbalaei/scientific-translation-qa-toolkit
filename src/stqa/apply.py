@@ -161,7 +161,10 @@ def _rewrite_paragraph(paragraph, location: str, target_text: str, *, equation_d
 
 
 def apply_job(source_path, job: dict, out_path, *, equation_digits: str = "fa",
-              use_persian_digits: bool = True) -> dict:
+              use_persian_digits: bool = True, theme: str = "none",
+              cover_title: str | None = None, cover_author: str = "",
+              cover_subject: str = "", vectorize_figures: bool = False,
+              figures_dir=None) -> dict:
     """Write a translated copy of ``source_path`` using a validated job."""
     from docx import Document
     from docx.table import Table
@@ -222,6 +225,37 @@ def apply_job(source_path, job: dict, out_path, *, equation_digits: str = "fa",
                 visit_table(item, prefix + f"/table[{table_no}]")
 
     visit_container(doc, "body")
+
+    graphics_report = {"theme": theme, "theme_counts": None, "cover": bool(cover_title),
+                       "figures": []}
+    if vectorize_figures:
+        from .graphics import embed_svg, extract_figures
+        figures_out = Path(figures_dir) if figures_dir else out_path.parent / (out_path.stem + "-figures")
+        figures = extract_figures(source_path, figures_out)
+        # Embed each vector copy in the paragraph that holds an original
+        # drawing, keeping the original figure untouched.
+        drawing_paragraphs = [p for p in doc.paragraphs
+                              if p._p.xpath(".//w:drawing | .//w:pict")]
+        svg_figures = [f for f in figures if f["svg_file"]]
+        for figure, paragraph in zip(svg_figures, drawing_paragraphs):
+            embed_svg(doc, paragraph, (figures_out / figure["svg_file"]).read_bytes())
+            figure["embedded_in"] = "paragraph with original figure"
+        graphics_report["figures"] = figures
+        graphics_report["figures_dir"] = str(figures_out)
+    if theme != "none":
+        from .graphics import apply_theme
+        graphics_report["theme_counts"] = apply_theme(doc, theme)
+    if cover_title:
+        from .graphics import add_cover_page, cover_svg
+        add_cover_page(doc, cover_title, cover_author, cover_subject,
+                       theme if theme != "none" else "ocean")
+        cover_path = out_path.parent / (out_path.stem + "-cover.svg")
+        cover_path.parent.mkdir(parents=True, exist_ok=True)
+        cover_path.write_text(cover_svg(cover_title, cover_author, cover_subject,
+                                        theme if theme != "none" else "ocean"),
+                              encoding="utf-8")
+        graphics_report["cover_svg"] = str(cover_path)
+
     out_path.parent.mkdir(parents=True, exist_ok=True)
     doc.save(out_path)
     return {
@@ -238,5 +272,6 @@ def apply_job(source_path, job: dict, out_path, *, equation_digits: str = "fa",
         "equations": stats["equations"],
         "equation_labels": stats["labels"],
         "validation": validation["summary"],
+        "graphics": graphics_report,
         "note": "Protected nodes were copied from the source; translation accuracy remains a human judgement.",
     }
