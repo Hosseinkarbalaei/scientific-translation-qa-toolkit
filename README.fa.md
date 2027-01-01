@@ -1,6 +1,13 @@
 # ابزار کنترل کیفیت ترجمهٔ علمی (STQA)
 
-نسخهٔ آزمایشی ۰٫۲٫۰، یک ابزار Python مستقل برای کنترل علمی و ساختاری ترجمهٔ اسناد است.
+![پوستر مفهومی اختصاصی پروژه](docs/media/project-poster.svg)
+
+*پوستر مفهومی اصیل، نه تصویر محیط اجرا.*
+
+[![CI](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/workflows/ci.yml)
+
+
+آخرین نسخهٔ منتشرشده ۰٫۲٫۰ است. شاخهٔ main شامل قابلیت‌های آزمایشی جدید در مسیر ۰٫۳ است که هنوز به صورت Release جدید منتشر نشده‌اند؛ شمارهٔ بسته فعلاً ۰٫۲٫۰ باقی مانده است. این ابزار Python مستقل برای کنترل علمی و ساختاری ترجمهٔ اسناد است.
 
 ## چرا این پروژه را شروع کردم؟
 
@@ -18,6 +25,12 @@
 - JSON، داشبورد HTML مستقل، و پردازش گروهی مبتنی بر manifest.
 - بانک اصطلاحات قابل گسترش انگلیسی‌ـ‌فارسی مهندسی برق با معادل‌های زمینه‌مند، جست‌وجو، خروجی CSV/JSON و بررسی واژگانی مشورتی.
 
+## دانلود نسخهٔ منتشرشده
+
+[Release v0.2.0](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/tag/v0.2.0) · [فایل نصب wheel](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/scientific_translation_qa-0.2.0-py3-none-any.whl) · [ZIP سورس](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/Scientific-Translation-QA-v0.2.0-source.zip) · [بانک اصطلاحات CSV](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/Engineering-Term-Bank-v0.2.0.csv) · [هش‌ها](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/download/v0.2.0/SHA256SUMS.txt)
+
+نسخهٔ منتشرشده بر commit `9f1c69c` است. شاخهٔ main در commit `70b47c50` دارای قابلیت جدید بخش‌بندی DOCX و کار ترجمه است؛ [آزمون خودکار main](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/runs/52964403706) موفق بود، اما این قابلیت‌ها هنوز در wheel منتشرشده نیستند.
+
 ## اجرا
 
 ```bash
@@ -30,6 +43,19 @@ stqa trace fixtures/line_art.png --out out/circuit.svg --metrics out/trace.json 
 گزارش HTML را با مرورگر محلی باز کنید و روی هر شواهد، شمارهٔ صفحه یا محل پاراگراف را با اصل سند تطبیق دهید. نمونهٔ PN/MOS کاملاً فرضی و برای تست طراحی شده است؛ عددها دادهٔ واقعی آزمایشگاهی نیستند. نمونهٔ خطی نیز یک مدار RC مستقل است، نه شکل استخراج‌شده از کتاب.
 
 در نمونه، ۷ مورد اختلاف توکن، ۴ پرچم قالب‌بندی، یک صفحهٔ نیازمند بررسی استخراج و ۳ شواهد واژگانی جداگانه دیده می‌شود. تشخیص توکن هرگز به معنی خطای قطعی نیست. `--verify` در صورت وجود Inkscape رندر مستقل بردار را با ماسک دودویی مرجع مقایسه می‌کند؛ نبود آن با وضعیت شفاف گزارش می‌شود.
+
+## قابلیت آزمایشی main: بخش‌بندی و کار ترجمه (هنوز منتشر نشده)
+
+پس از نصب از سورس current main، نه wheel نسخهٔ منتشرشده:
+
+```bash
+stqa segment fixtures/source.docx --out out/segments.json
+stqa job init fixtures/source.docx --out out/job.json --source-language en --target-language fa
+# فیلد target_text را دستی پر کنید و جای‌نگهدارهای protected را عیناً حفظ کنید.
+stqa job validate out/job.json --out out/job-validation.json
+```
+
+آزمون ساختاری موفق لزوماً به معنی تکمیل ترجمه نیست؛ تعداد بخش‌های ترجمه‌شده و در انتظار جداگانه گزارش می‌شوند. اعتبار علمی، ترجمهٔ خودکار یا ساخت Word ترجمه‌شده هنوز ارائه نمی‌شود. فایل کار و گزارش ممکن است حاوی متن خصوصی باشند؛ آن‌ها را محلی نگه دارید. [مسیر محصول](docs/PRODUCT.md).
 
 ## بانک اصطلاحات و محیط محلی
 
