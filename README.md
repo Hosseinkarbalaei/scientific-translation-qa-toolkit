@@ -12,7 +12,7 @@
 
 [English](#purpose) · [راهنمای فارسی](README.fa.md) · [Architecture](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md)
 
-**Latest published: v0.2.0 · main: v0.3.0 release-ready, tag pending · Python 3.10+ · MIT**
+**Latest published: v0.2.0 · main: v0.4.0, tags pending · Python 3.10+ · MIT**
 
 [Download release](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/releases/tag/v0.2.0) · [Current product direction](docs/PRODUCT.md) · [Main CI](https://github.com/Hosseinkarbalaei/scientific-translation-qa-toolkit/actions/runs/52964403706)
 

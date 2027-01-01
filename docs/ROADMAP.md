@@ -17,6 +17,9 @@
 - Package metadata reports 0.3.0. Qualification evidence (2027-01-02): 52 tests passed, 1 skipped; CLI smoke on synthetic fixtures (`segment`: 5 segments, 1 protected node; `job init`: 5 segments; `job validate`: no errors); wheel builds as `scientific_translation_qa-0.3.0-py3-none-any.whl`. A structurally valid pending job is not a completed translation.
 - Remaining: create the v0.3.0 tag and GitHub Release with built artifacts and checksums. See [product direction](PRODUCT.md).
 
+## v0.4.0 — implemented on main, tag pending
+- `stqa job apply` reconstructs a translated DOCX copy from a validated job while copying protected OMML/drawing/hyperlink/field nodes from the source; source-hash pinning and placeholder validation run before applying.
+
 ## Future work — NOT implemented
 See [technical book translation workspace design](TRANSLATION_WEB_ROADMAP.md). Priorities include non-destructive reconstruction/formatting/equation preservation, manually approved translation import, opt-in engine adapters, human review and validated downloadable translated Word. Additional directions: OCR, unit conversion with explicit dimensional validation, term-bank quality evaluation, actual Word/PDF layout tests and multilingual report accessibility.
 
