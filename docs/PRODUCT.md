@@ -32,7 +32,9 @@ keeps a human in control of meaning.
 5. Compare source and translation for numbers, equations, RTL layout and
    glossary consistency. (`stqa compare`)
 6. Apply reviewed translations back into a new DOCX without touching the
-   source. (planned)
+   source. (`stqa job apply`)
+7. Open the document as a living laboratory: translation beside live,
+   tested equation models with breakdown warnings. (`stqa lab`)
 
 ## Principles
 

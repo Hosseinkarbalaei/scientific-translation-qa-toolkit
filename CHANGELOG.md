@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0 — 2027-01-02
+- Paper-to-Lab (`stqa lab`): builds one self-contained offline Persian HTML laboratory from a source DOCX and its translation job — segments beside translations, protected-node markers, live engineering equation models with sliders, charts and model-breakdown warnings, and the document's own bilingual glossary.
+- Five tested models: Shockley diode, parallel-plate capacitance, Ohm's law/Joule heating, LC resonance and p–n depletion width. Python and generated-JavaScript evaluations are cross-checked in tests.
+- No external requests, tracking or server; translation accuracy remains a human judgement.
+
 ## 0.5.0 — 2027-01-02
 - Added opt-in translation adapters (`stqa job translate`): manual, offline glossary draft aid and local file import, each with explicit data/cost disclosure printed before running. No adapter sends data externally; external adapters are refused without confirmed disclosure.
 - Jobs are resumable: existing human translations are kept by default and adapter history is recorded in the job file.
