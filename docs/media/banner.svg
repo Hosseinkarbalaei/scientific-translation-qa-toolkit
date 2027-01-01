@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Scientific Translation QA Toolkit banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1e3a"/><stop offset=".55" stop-color="#0e4d64"/><stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#f43f5e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <g fill="none" stroke="#7dd3fc" stroke-opacity=".35">
+    <path d="M0 300 C240 220 360 340 640 260 S1080 180 1280 240"/>
+    <path d="M0 330 C260 260 420 360 700 290 S1100 220 1280 280"/>
+    <circle cx="1080" cy="90" r="120"/><circle cx="1080" cy="90" r="78"/><circle cx="1080" cy="90" r="38"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#e0f2fe" font-size="30" opacity=".9">
+    <text x="880" y="80">C = εA/d</text>
+    <text x="960" y="300">f₀ = 1/(2π√LC)</text>
+    <text x="760" y="180">I = Iₛ(e^(V/nVₜ) − 1)</text>
+  </g>
+  <text x="64" y="118" font-family="Verdana, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Scientific Translation</text>
+  <text x="64" y="182" font-family="Verdana, sans-serif" font-size="54" font-weight="700" fill="#ffffff">QA Toolkit</text>
+  <rect x="66" y="206" width="420" height="6" rx="3" fill="url(#accent)"/>
+  <text x="64" y="252" font-family="Verdana, sans-serif" font-size="24" fill="#bae6fd">Equations survive. Numbers stay true. Persian reads beautifully.</text>
+  <text x="64" y="296" font-family="Verdana, sans-serif" font-size="20" fill="#99f6e4">Local-first · Word OMML · Persian digits · Vector figures · Paper-to-Lab</text>
+</svg>

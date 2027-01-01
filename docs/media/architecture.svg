@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="STQA architecture diagram">
+  <rect width="1280" height="420" fill="#0b1e3a"/>
+  <text x="640" y="48" text-anchor="middle" font-family="Verdana, sans-serif" font-size="28" font-weight="700" fill="#ffffff">From source document to living laboratory</text>
+  <g font-family="Verdana, sans-serif" font-size="19" fill="#0b1e3a" text-anchor="middle">
+    <g><rect x="40" y="150" width="180" height="110" rx="16" fill="#bae6fd"/><text x="130" y="195">Source</text><text x="130" y="225">DOCX / PDF</text></g>
+    <g><rect x="280" y="150" width="180" height="110" rx="16" fill="#99f6e4"/><text x="370" y="195">Segment</text><text x="370" y="225">protected nodes</text></g>
+    <g><rect x="520" y="150" width="180" height="110" rx="16" fill="#fde68a"/><text x="610" y="195">Translate</text><text x="610" y="225">human review</text></g>
+    <g><rect x="760" y="80" width="200" height="110" rx="16" fill="#fecdd3"/><text x="860" y="125">Word output</text><text x="860" y="155">OMML · figures</text></g>
+    <g><rect x="760" y="240" width="200" height="110" rx="16" fill="#ddd6fe"/><text x="860" y="285">Paper-to-Lab</text><text x="860" y="315">live models</text></g>
+    <g><rect x="1020" y="150" width="200" height="110" rx="16" fill="#bbf7d0"/><text x="1120" y="195">Evidence</text><text x="1120" y="225">JSON + HTML</text></g>
+  </g>
+  <g stroke="#7dd3fc" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6 Z" fill="#7dd3fc"/></marker></defs>
+    <path d="M220 205 H272"/><path d="M460 205 H512"/><path d="M700 185 C730 160 730 140 752 135"/>
+    <path d="M700 225 C730 250 730 270 752 285"/><path d="M960 135 C1000 150 1000 180 1012 195"/>
+    <path d="M960 295 C1000 280 1000 240 1012 220"/>
+  </g>
+  <text x="640" y="392" text-anchor="middle" font-family="Verdana, sans-serif" font-size="18" fill="#bae6fd">Everything runs locally. No document leaves the machine.</text>
+</svg>
