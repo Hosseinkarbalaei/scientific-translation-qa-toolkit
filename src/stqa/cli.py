@@ -125,6 +125,22 @@ def job_cmd(args):
         _write(dest,_json(job),args.force)
         print(f"Translation job written: {dest.name} ({len(job['segments'])} segments to translate).")
         return 0
+    if args.job_action=="translate":
+        from .adapters import get_adapter,run_adapter
+        job_path=Path(args.input);dest=Path(args.out)
+        _ensure_distinct([dest],[job_path]+([Path(args.file)] if args.file else []),args.force)
+        job=json.loads(job_path.read_text(encoding="utf-8"))
+        if not isinstance(job,dict):raise ValueError("Translation job must be a JSON object.")
+        mapping=json.loads(Path(args.file).read_text(encoding="utf-8")) if args.file else None
+        adapter=get_adapter(args.adapter,mapping)
+        disclosure=adapter.disclosure()
+        print(f"Adapter {disclosure['adapter']}: sends data externally={disclosure['sends_data_externally']}; "
+              f"cost={disclosure['cost']}; data={disclosure['data_sent']}.")
+        result=run_adapter(job,adapter,only_pending=not args.all)
+        _write(dest,_json(job),args.force)
+        print(f"Draft translations filled: {result['filled_count']}; coverage {result['summary']['coverage_percent']}%. "
+              "Review every segment before applying.")
+        return 0
     if args.job_action=="apply":
         from .apply import apply_job
         source=Path(args.source);job_path=Path(args.job);dest=Path(args.out)
@@ -175,6 +191,7 @@ def parser():
     g=q.add_subparsers(dest="job_action",required=True)
     q=g.add_parser("init");q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--source-language",default="en");q.add_argument("--target-language",default="fa");q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
     q=g.add_parser("validate");q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
+    q=g.add_parser("translate");q.add_argument("input");q.add_argument("--out",required=True);q.add_argument("--adapter",choices=["manual","glossary","file"],default="glossary");q.add_argument("--file");q.add_argument("--all",action="store_true",help="Also redo segments that already have target text");q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
     q=g.add_parser("apply");q.add_argument("source");q.add_argument("job");q.add_argument("--out",required=True);q.add_argument("--report");q.add_argument("--force",action="store_true");q.set_defaults(func=job_cmd)
     q=s.add_parser("serve",help="Launch optional local-only QA workspace, not translation")
     q.add_argument("--port",type=int,default=8765);q.set_defaults(func=web_cmd)

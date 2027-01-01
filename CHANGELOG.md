@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0 — 2027-01-02
+- Added opt-in translation adapters (`stqa job translate`): manual, offline glossary draft aid and local file import, each with explicit data/cost disclosure printed before running. No adapter sends data externally; external adapters are refused without confirmed disclosure.
+- Jobs are resumable: existing human translations are kept by default and adapter history is recorded in the job file.
+
 ## 0.4.0 — 2027-01-02
 - Added `stqa job apply`: writes a translated DOCX copy from a validated job, copying protected equations, drawings, hyperlinks and fields from the source at placeholder positions; the source is never modified and untranslated segments are reported as skipped.
 - Persian/Arabic-script paragraphs applied from a job receive RTL direction and full justification.

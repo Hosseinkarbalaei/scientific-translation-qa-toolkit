@@ -20,6 +20,9 @@
 ## v0.4.0 — implemented on main, tag pending
 - `stqa job apply` reconstructs a translated DOCX copy from a validated job while copying protected OMML/drawing/hyperlink/field nodes from the source; source-hash pinning and placeholder validation run before applying.
 
+## v0.5.0 — implemented on main, tag pending
+- Opt-in adapters with data/cost disclosure: manual, offline glossary draft aid, local file import. No external service or data transfer. Resumable jobs keep human translations.
+
 ## Future work — NOT implemented
 See [technical book translation workspace design](TRANSLATION_WEB_ROADMAP.md). Priorities include non-destructive reconstruction/formatting/equation preservation, manually approved translation import, opt-in engine adapters, human review and validated downloadable translated Word. Additional directions: OCR, unit conversion with explicit dimensional validation, term-bank quality evaluation, actual Word/PDF layout tests and multilingual report accessibility.
 
